@@ -1,0 +1,215 @@
+{
+  "model": "plumb_bob",
+  "resolution": [
+    640,
+    360
+  ],
+  "k": [
+    [
+      319.54234351939317,
+      0.0,
+      318.1083156232155
+    ],
+    [
+      0.0,
+      319.2768039843751,
+      179.46251695628996
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "d": [
+    -0.0006974903911596444,
+    -0.005363655660017444,
+    -0.0002553808575958253,
+    -0.0014113898604145472,
+    0.009528690795274361
+  ],
+  "train_rms_px": 0.13286406536520443,
+  "train_images": [
+    "view_06",
+    "view_07",
+    "view_09",
+    "view_10",
+    "view_13",
+    "view_15",
+    "view_16",
+    "view_18",
+    "view_21",
+    "view_22"
+  ],
+  "rejected_train_images": [],
+  "holdout": [
+    {
+      "file": "view_03",
+      "rms_px": 0.10586292296648026,
+      "independent_corner_rms_px": 0.11921528726816177,
+      "pose_corners": 27,
+      "test_corners": 27,
+      "estimated_board_distance_m": 0.8839187933128926
+    },
+    {
+      "file": "view_12",
+      "rms_px": 0.14317138493061066,
+      "independent_corner_rms_px": 0.14476995170116425,
+      "pose_corners": 27,
+      "test_corners": 27,
+      "estimated_board_distance_m": 0.8402098974730415
+    },
+    {
+      "file": "view_19",
+      "rms_px": 0.11936602741479874,
+      "independent_corner_rms_px": 0.11868966370820999,
+      "pose_corners": 27,
+      "test_corners": 27,
+      "estimated_board_distance_m": 1.2883812236155834
+    }
+  ],
+  "train_view_rms_px": [
+    0.15560899718755644,
+    0.13685848025927516,
+    0.11344245145128548,
+    0.14101201893764373,
+    0.11608401069913692,
+    0.11196178792775421,
+    0.1131470104555338,
+    0.1321563508116316,
+    0.11805594292624182,
+    0.17497120780830663
+  ],
+  "intrinsics_stddev": [
+    0.6712296338115422,
+    0.6917250170856847,
+    0.5277477996966098,
+    0.3749534097449797,
+    0.004058672851660395,
+    0.016173952860966876,
+    0.00034883254858142555,
+    0.0005130664887951568,
+    0.01867256048277637,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "holdout_spatial_4x3": [
+    {
+      "cell_xy": [
+        0,
+        0
+      ],
+      "corners": 2,
+      "rms_px": 0.12368475645780563
+    },
+    {
+      "cell_xy": [
+        1,
+        0
+      ],
+      "corners": 10,
+      "rms_px": 0.09362531453371048
+    },
+    {
+      "cell_xy": [
+        2,
+        0
+      ],
+      "corners": 7,
+      "rms_px": 0.14410001039505005
+    },
+    {
+      "cell_xy": [
+        3,
+        0
+      ],
+      "corners": 0,
+      "rms_px": null
+    },
+    {
+      "cell_xy": [
+        0,
+        1
+      ],
+      "corners": 4,
+      "rms_px": 0.15893705189228058
+    },
+    {
+      "cell_xy": [
+        1,
+        1
+      ],
+      "corners": 21,
+      "rms_px": 0.15043781697750092
+    },
+    {
+      "cell_xy": [
+        2,
+        1
+      ],
+      "corners": 28,
+      "rms_px": 0.11775195598602295
+    },
+    {
+      "cell_xy": [
+        3,
+        1
+      ],
+      "corners": 3,
+      "rms_px": 0.07376441359519958
+    },
+    {
+      "cell_xy": [
+        0,
+        2
+      ],
+      "corners": 0,
+      "rms_px": null
+    },
+    {
+      "cell_xy": [
+        1,
+        2
+      ],
+      "corners": 1,
+      "rms_px": 0.05315759405493736
+    },
+    {
+      "cell_xy": [
+        2,
+        2
+      ],
+      "corners": 5,
+      "rms_px": 0.12858107686042786
+    },
+    {
+      "cell_xy": [
+        3,
+        2
+      ],
+      "corners": 0,
+      "rms_px": null
+    }
+  ],
+  "image_coverage_fraction_8x6": 0.5,
+  "estimated_training_range_m": [
+    0.8658494738207794,
+    1.232396125381708
+  ],
+  "estimated_tilt_deg": [
+    6.553828198832157,
+    25.45112316266746
+  ],
+  "quality_warnings": [],
+  "metric_validation_complete": false,
+  "warning": "Empirical central model, not explicit flat-port refraction. Holdout corner/pose checks are not independent metric-distance validation.",
+  "capture_evidence": "Isaac RTX rendered checkerboard meshes through actual OceanSim UW_Camera, not projected/synthetic corner observations.",
+  "source_camera_is_ideal_pinhole": true
+}

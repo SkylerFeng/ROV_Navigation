@@ -1,0 +1,31 @@
+{
+  "mode": "scene",
+  "legacy_light_present": true,
+  "authored_lights": [],
+  "config": {
+    "mode": "scene",
+    "intensity": 450.0,
+    "exposure": 0.0,
+    "color_rgb": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "radius_m": 0.025,
+    "cone_half_angle_deg": 50.0,
+    "cone_softness": 0.4,
+    "positions_body_m": [
+      [
+        0.36,
+        -0.24,
+        0.16
+      ],
+      [
+        0.36,
+        0.24,
+        0.16
+      ]
+    ],
+    "disable_scene_inspection_light": true
+  }
+}

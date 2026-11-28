@@ -1,0 +1,6 @@
+{
+  "logs/challenge_20261127_v1/occluded_service_bay/semantic/events.jsonl": "7134cecb9a470934d4f606e53c963f7706f4f12eb57c3bb0c7cd0316a9ef1d1e",
+  "logs/challenge_20261127_v1/occluded_service_bay/semantic/latest_sensor.npz": "04858e6fca19ed82bdbbc7aff639b5cb74f812780a4275341ced3bdf1e083684",
+  "logs/challenge_20261127_v1/occluded_service_bay/sim/run.json": "3ec88b06f1defe4f7d0bfb285b304eea1d87c375feeacb54ae0ffee97ed3cfb1",
+  "logs/challenge_20261127_v1/occluded_service_bay/manifest.json": "0f77bc29000daadaaf518ff2cb5827eccffd4273d795a1db8af8fe38a54be211"
+}

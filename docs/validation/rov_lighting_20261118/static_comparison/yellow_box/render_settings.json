@@ -1,0 +1,6 @@
+{
+  "/rtx/post/histogram/enabled": false,
+  "/rtx/post/tonemap/op": 6,
+  "/rtx/post/tonemap/exposure": null,
+  "/rtx/rendermode": "RaytracedLighting"
+}

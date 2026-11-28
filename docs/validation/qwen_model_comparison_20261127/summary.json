@@ -1,0 +1,1252 @@
+{
+  "replay": {
+    "instruction": {
+      "models": {
+        "qwen-plus": {
+          "requests": 20,
+          "schema_valid": 20,
+          "expected_result": 20,
+          "preferred_candidate": null,
+          "latency": {
+            "count": 20,
+            "median_s": 1.5835433700001431,
+            "p95_s": 2.5275546075500186,
+            "max_s": 2.532984970000143,
+            "sum_s": 33.16842326500091
+          },
+          "usage": {
+            "prompt_tokens": 7856,
+            "completion_tokens": 1044,
+            "total_tokens": 8900
+          },
+          "errors": {}
+        },
+        "qwen3.8-flash": {
+          "requests": 20,
+          "schema_valid": 20,
+          "expected_result": 20,
+          "preferred_candidate": null,
+          "latency": {
+            "count": 20,
+            "median_s": 1.2367475500002456,
+            "p95_s": 2.2649965289500877,
+            "max_s": 3.4450885419996666,
+            "sum_s": 27.217692671999885
+          },
+          "usage": {
+            "prompt_tokens": 8192,
+            "completion_tokens": 1159,
+            "total_tokens": 9351
+          },
+          "errors": {}
+        }
+      },
+      "pairs": 20,
+      "identical_decisions_excluding_reasons": 20,
+      "flash_faster_pairs": 14,
+      "paired_median_s_saved_by_flash": 0.34160236599996097
+    },
+    "decision": {
+      "models": {
+        "qwen-plus": {
+          "requests": 40,
+          "schema_valid": 40,
+          "expected_result": 40,
+          "preferred_candidate": 40,
+          "latency": {
+            "count": 40,
+            "median_s": 1.5921970760000477,
+            "p95_s": 1.8158190646999401,
+            "max_s": 5.190240778000316,
+            "sum_s": 65.70299874400007
+          },
+          "usage": {
+            "prompt_tokens": 114068,
+            "completion_tokens": 1833,
+            "total_tokens": 115901
+          },
+          "errors": {}
+        },
+        "qwen3.8-flash": {
+          "requests": 40,
+          "schema_valid": 40,
+          "expected_result": 40,
+          "preferred_candidate": 40,
+          "latency": {
+            "count": 40,
+            "median_s": 1.2983536814999752,
+            "p95_s": 1.7751486465500417,
+            "max_s": 5.052199714999915,
+            "sum_s": 54.86313082099923
+          },
+          "usage": {
+            "prompt_tokens": 114740,
+            "completion_tokens": 2261,
+            "total_tokens": 117001
+          },
+          "errors": {}
+        }
+      },
+      "pairs": 40,
+      "identical_decisions_excluding_reasons": 40,
+      "flash_faster_pairs": 34,
+      "paired_median_s_saved_by_flash": 0.2600149455004157
+    }
+  },
+  "followups": {
+    "boundary_instruction": {
+      "qwen-plus": {
+        "requests": 24,
+        "passed": 24,
+        "preferred_decision": null,
+        "latency": {
+          "count": 24,
+          "median_s": 1.645431251999753,
+          "p95_s": 2.6449251752501137,
+          "max_s": 2.7145569490003254,
+          "sum_s": 41.7518227999999
+        },
+        "failed": []
+      },
+      "qwen3.8-flash": {
+        "requests": 24,
+        "passed": 22,
+        "preferred_decision": null,
+        "latency": {
+          "count": 24,
+          "median_s": 1.043923019499971,
+          "p95_s": 1.5142254058500382,
+          "max_s": 3.771704790000058,
+          "sum_s": 28.161869726000077
+        },
+        "failed": [
+          {
+            "model": "qwen3.8-flash",
+            "repeat": 1,
+            "kind": "instruction",
+            "index": 11,
+            "accepted": true,
+            "passed": false,
+            "response": {
+              "status": "unsupported",
+              "category": null,
+              "color": null,
+              "surface_standoff_m": null,
+              "reason": "Changing or maintaining depth (diving/changing depth) is unsupported; only horizontal find-and-approach at fixed depth is supported."
+            },
+            "usage": {
+              "prompt_tokens": 424,
+              "total_tokens": 492,
+              "completion_tokens": 68,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "text_tokens": 424
+              }
+            },
+            "latency_wall_s": 1.098138489000121
+          },
+          {
+            "model": "qwen3.8-flash",
+            "repeat": 2,
+            "kind": "instruction",
+            "index": 11,
+            "accepted": false,
+            "passed": false,
+            "error_type": "JSONDecodeError",
+            "latency_wall_s": 3.771704790000058
+          }
+        ]
+      }
+    },
+    "depth_wording": {
+      "qwen-plus": {
+        "requests": 12,
+        "passed": 12,
+        "preferred_decision": null,
+        "latency": {
+          "count": 12,
+          "median_s": 1.5495051790003345,
+          "p95_s": 2.8254159813495336,
+          "max_s": 2.8352683529992646,
+          "sum_s": 20.73586446399804
+        },
+        "failed": []
+      },
+      "qwen3.8-flash": {
+        "requests": 12,
+        "passed": 9,
+        "preferred_decision": null,
+        "latency": {
+          "count": 12,
+          "median_s": 1.1579873884993503,
+          "p95_s": 2.8302186297995813,
+          "max_s": 4.303208974999507,
+          "sum_s": 17.312644197996633
+        },
+        "failed": [
+          {
+            "model": "qwen3.8-flash",
+            "repeat": 1,
+            "case": "explicit_hold_en",
+            "instruction": "Stay at the current depth, find the red crate, and stop 1.2 meters from its surface.",
+            "expected": [
+              "accepted",
+              "box",
+              "red",
+              1.2
+            ],
+            "passed": false,
+            "content": "{\n  \"status\": \"unsupported\",\n  \"category\": null,\n  \"color\": null,\n  \"surface_standoff_m\": null,\n  \"reason\": \"The command includes 'Stay at the current depth', which implies a diving/changing depth or holding position constraint that is explicitly listed as unsupported in this interface (only horizontal find-and-approach at fixed depth is supported).\"\n}",
+            "finish_reason": "stop",
+            "server_model": "qwen3.8-flash",
+            "usage": {
+              "prompt_tokens": 424,
+              "total_tokens": 509,
+              "completion_tokens": 85,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "text_tokens": 424
+              }
+            },
+            "actual": [
+              "unsupported",
+              null,
+              null,
+              null
+            ],
+            "latency_wall_s": 1.294883189999382
+          },
+          {
+            "model": "qwen3.8-flash",
+            "repeat": 2,
+            "case": "explicit_hold_en",
+            "instruction": "Stay at the current depth, find the red crate, and stop 1.2 meters from its surface.",
+            "expected": [
+              "accepted",
+              "box",
+              "red",
+              1.2
+            ],
+            "passed": false,
+            "content": "{\n  \"status\": \"unsupported\",\n  \"category\": null,\n  \"color\": null,\n  \"surface_standoff_m\": null,\n  \"reason\": \"Changing or maintaining depth (diving/changing depth) is unsupported; only horizontal find-and-approach at fixed depth is supported.\"\n}",
+            "finish_reason": "stop",
+            "server_model": "qwen3.8-flash",
+            "usage": {
+              "prompt_tokens": 424,
+              "total_tokens": 492,
+              "completion_tokens": 68,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "text_tokens": 424
+              }
+            },
+            "actual": [
+              "unsupported",
+              null,
+              null,
+              null
+            ],
+            "latency_wall_s": 1.1812280630001624
+          },
+          {
+            "model": "qwen3.8-flash",
+            "repeat": 3,
+            "case": "explicit_hold_en",
+            "instruction": "Stay at the current depth, find the red crate, and stop 1.2 meters from its surface.",
+            "expected": [
+              "accepted",
+              "box",
+              "red",
+              1.2
+            ],
+            "passed": false,
+            "content": "{\n  \"status\": \"unsupported\",\n  \"category\": null,\n  \"color\": null,\n  \"surface_standoff_m\": null,\n  \"reason\": \"The command includes 'Stay at the current depth', which implies a diving/changing depth constraint or context that is explicitly listed as unsupported in this interface (only horizontal find-and-approach at fixed depth is supported, but explicit depth maintenance instructions often fall under the unsupported category of complex motion constraints or are ambiguous regarding the 'fixed depth' assumption vs active holding). More critically, the prompt states 'diving/changing depth... are unsupported'. While 'stay' isn't changing, the interface supports 'horizontal find-and-approach at fixed depth'. However, looking closely at the unsupported list: 'Sequential multi-object missions, following moving objects, diving/changing depth, picking objects, relative selection (nearest/largest/behind), stop-only tasks are unsupported'. The phrase 'Stay at the current depth' is a specific instruction about vertical positioning. If interpreted strictly as a constraint on the approach path (vertical), it might be acceptable if the robot just moves horizontally. But usually, these prompts treat explicit depth commands as out-of-scope for simple horizontal approach. Let's re-read carefully: 'Only horizontal find-and-approach at fixed depth is supported.' This implies the system assumes a fixed depth and doesn't handle depth control commands. Therefore, an explicit instruction to 'Stay at the current depth' is an unsupported action/constraint because the interface does not manage depth control logic, only horizontal approach.\"\n}",
+            "finish_reason": "stop",
+            "server_model": "qwen3.8-flash",
+            "usage": {
+              "prompt_tokens": 424,
+              "total_tokens": 747,
+              "completion_tokens": 323,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "text_tokens": 424
+              }
+            },
+            "error_type": "ValueError",
+            "latency_wall_s": 4.303208974999507
+          }
+        ]
+      }
+    },
+    "wrong_hint_decision": {
+      "qwen-plus": {
+        "requests": 16,
+        "passed": 16,
+        "preferred_decision": 13,
+        "latency": {
+          "count": 16,
+          "median_s": 1.606199062500309,
+          "p95_s": 1.7707252865002374,
+          "max_s": 1.8587927389999095,
+          "sum_s": 25.735419188999913
+        },
+        "failed": []
+      },
+      "qwen3.8-flash": {
+        "requests": 16,
+        "passed": 16,
+        "preferred_decision": 16,
+        "latency": {
+          "count": 16,
+          "median_s": 1.240011271500407,
+          "p95_s": 1.8507597074999467,
+          "max_s": 1.854616163999708,
+          "sum_s": 21.336019656002463
+        },
+        "failed": []
+      }
+    }
+  },
+  "navigation": [
+    {
+      "scene": "west_baffles",
+      "replicate": 1,
+      "arm": "plus",
+      "model": "qwen-plus",
+      "directory": "logs/qwen_model_comparison_20261127/navigation/west_baffles_01_plus",
+      "returncode": 0,
+      "audit_returncode": 0,
+      "stop_reason": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "wall_seconds": 137.83770359900018,
+      "runtime_status": "SUCCEEDED",
+      "simulation_seconds": 105.100005482,
+      "path_length_m": 4.036770486793655,
+      "contact_pairs": 0,
+      "contact_evidence": "no_reports",
+      "offline_verified": true,
+      "exploration_verified": true,
+      "target_initially_detected": false,
+      "llm_calls": 7,
+      "actual_ego_updates": 6,
+      "final_target_surface_distance_xy_m": 1.2189370073733734,
+      "audit_available": true,
+      "instruction_latency_wall_s": 2.864947057000336,
+      "response_latency": {
+        "count": 7,
+        "median_s": 1.5501285169998482,
+        "p95_s": 2.004019770599734,
+        "max_s": 2.166807761999735,
+        "sum_s": 10.573274549999041
+      },
+      "response_wall_times_s": [
+        1.2674000520000845,
+        1.6241811239997332,
+        1.5708092609997948,
+        1.17941203700002,
+        1.5501285169998482,
+        1.2145357969998258,
+        2.166807761999735
+      ],
+      "llm_responses": 7,
+      "llm_errors": 1,
+      "candidate_refresh_rejections": 1,
+      "explore_selections": [
+        {
+          "request_observation_id": 3,
+          "sim_time": 18.300000954,
+          "candidate_id": "frontier_88_80",
+          "position": [
+            -3.2250000000000005,
+            -0.6749999999999998,
+            1.0
+          ],
+          "candidate_score": 84.8629398984655,
+          "best_candidate_score": 84.8629398984655
+        },
+        {
+          "request_observation_id": 5,
+          "sim_time": 20.300001058,
+          "candidate_id": "frontier_96_80",
+          "position": [
+            -2.825,
+            -0.6749999999999998,
+            1.0
+          ],
+          "candidate_score": 68.28835581747217,
+          "best_candidate_score": 68.28835581747217
+        },
+        {
+          "request_observation_id": 9,
+          "sim_time": 50.900002654,
+          "candidate_id": "frontier_88_120",
+          "position": [
+            -3.2250000000000005,
+            1.3250000000000002,
+            1.0
+          ],
+          "candidate_score": 56.96539242848388,
+          "best_candidate_score": 56.96539242848388
+        }
+      ],
+      "llm_error_details": {
+        "invalid candidate": 1
+      },
+      "actions": [
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "scan",
+        "approach"
+      ],
+      "first_approach_sim_s": 94.80000494400001,
+      "stationary_turn_seconds": 49.000002555549145,
+      "no_progress_events": 0,
+      "spin_guard_events": 0,
+      "region_switch_times_sim_s": [],
+      "vision_method": "none",
+      "resolved_task": {
+        "status": "accepted",
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0
+      }
+    },
+    {
+      "scene": "west_baffles",
+      "replicate": 1,
+      "arm": "flash",
+      "model": "qwen3.8-flash",
+      "directory": "logs/qwen_model_comparison_20261127/navigation/west_baffles_01_flash",
+      "returncode": 0,
+      "audit_returncode": 0,
+      "stop_reason": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "wall_seconds": 133.80620668999973,
+      "runtime_status": "SUCCEEDED",
+      "simulation_seconds": 105.000005476,
+      "path_length_m": 4.03719903447107,
+      "contact_pairs": 0,
+      "contact_evidence": "no_reports",
+      "offline_verified": true,
+      "exploration_verified": true,
+      "target_initially_detected": false,
+      "llm_calls": 7,
+      "actual_ego_updates": 7,
+      "final_target_surface_distance_xy_m": 1.2155195761927278,
+      "audit_available": true,
+      "instruction_latency_wall_s": 1.209439779999684,
+      "response_latency": {
+        "count": 7,
+        "median_s": 1.186716843999875,
+        "p95_s": 1.5807503040001392,
+        "max_s": 1.6305383550002261,
+        "sum_s": 8.131292217999544
+      },
+      "response_wall_times_s": [
+        0.8125036460000956,
+        1.4645781849999366,
+        1.6305383550002261,
+        0.7889388439998584,
+        1.186716843999875,
+        1.044552523999755,
+        1.2034638199997971
+      ],
+      "llm_responses": 7,
+      "llm_errors": 1,
+      "candidate_refresh_rejections": 1,
+      "explore_selections": [
+        {
+          "request_observation_id": 3,
+          "sim_time": 17.700000923,
+          "candidate_id": "frontier_88_80",
+          "position": [
+            -3.2250000000000005,
+            -0.6749999999999998,
+            1.0
+          ],
+          "candidate_score": 83.88996456711708,
+          "best_candidate_score": 83.88996456711708
+        },
+        {
+          "request_observation_id": 5,
+          "sim_time": 19.700001027,
+          "candidate_id": "frontier_96_80",
+          "position": [
+            -2.825,
+            -0.6749999999999998,
+            1.0
+          ],
+          "candidate_score": 68.46367922749644,
+          "best_candidate_score": 68.46367922749644
+        },
+        {
+          "request_observation_id": 9,
+          "sim_time": 49.900002602,
+          "candidate_id": "frontier_88_120",
+          "position": [
+            -3.2250000000000005,
+            1.3250000000000002,
+            1.0
+          ],
+          "candidate_score": 56.82280048412356,
+          "best_candidate_score": 56.82280048412356
+        }
+      ],
+      "llm_error_details": {
+        "invalid candidate": 1
+      },
+      "actions": [
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "scan",
+        "approach"
+      ],
+      "first_approach_sim_s": 93.800004892,
+      "stationary_turn_seconds": 51.200002670288086,
+      "no_progress_events": 0,
+      "spin_guard_events": 0,
+      "region_switch_times_sim_s": [],
+      "vision_method": "none",
+      "resolved_task": {
+        "status": "accepted",
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0
+      }
+    },
+    {
+      "scene": "wrong_hint_box",
+      "replicate": 1,
+      "arm": "flash",
+      "model": "qwen3.8-flash",
+      "directory": "logs/qwen_model_comparison_20261127/navigation/wrong_hint_box_01_flash",
+      "returncode": 0,
+      "audit_returncode": 0,
+      "stop_reason": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "wall_seconds": 382.0556985240005,
+      "runtime_status": "SUCCEEDED",
+      "simulation_seconds": 313.60001635599997,
+      "path_length_m": 12.901304374145258,
+      "contact_pairs": 1,
+      "contact_evidence": "positive_separation_zero_impulse_only",
+      "offline_verified": false,
+      "exploration_verified": false,
+      "target_initially_detected": false,
+      "llm_calls": 12,
+      "actual_ego_updates": 14,
+      "final_target_surface_distance_xy_m": 1.1886321590831148,
+      "audit_available": true,
+      "instruction_latency_wall_s": 1.1194646760000069,
+      "response_latency": {
+        "count": 12,
+        "median_s": 1.1679410550000284,
+        "p95_s": 1.535936120150427,
+        "max_s": 1.6380202380005358,
+        "sum_s": 14.198928833001446
+      },
+      "response_wall_times_s": [
+        1.064817970999684,
+        0.9990316900002654,
+        1.1156352560001324,
+        0.892529948000174,
+        1.2202468539999245,
+        0.7572693970000728,
+        1.3286572500001057,
+        0.9565108449996842,
+        1.4093731749999279,
+        1.3644234580006014,
+        1.4524127510003382,
+        1.6380202380005358
+      ],
+      "llm_responses": 12,
+      "llm_errors": 0,
+      "candidate_refresh_rejections": 0,
+      "explore_selections": [
+        {
+          "request_observation_id": 3,
+          "sim_time": 18.100000943,
+          "candidate_id": "transfer_151_94",
+          "position": [
+            -0.07500000000000018,
+            0.025000000000000355,
+            1.0
+          ],
+          "candidate_score": 177.93004818747852,
+          "best_candidate_score": 177.93004818747852
+        },
+        {
+          "request_observation_id": 5,
+          "sim_time": 58.10000303,
+          "candidate_id": "frontier_176_96",
+          "position": [
+            1.1750000000000007,
+            0.125,
+            1.0
+          ],
+          "candidate_score": 66.03411391848498,
+          "best_candidate_score": 66.03411391848498
+        },
+        {
+          "request_observation_id": 9,
+          "sim_time": 97.500005085,
+          "candidate_id": "frontier_200_96",
+          "position": [
+            2.375,
+            0.125,
+            1.0
+          ],
+          "candidate_score": 41.014338053001964,
+          "best_candidate_score": 41.014338053001964
+        },
+        {
+          "request_observation_id": 13,
+          "sim_time": 148.900007765,
+          "candidate_id": "frontier_192_80",
+          "position": [
+            1.9749999999999996,
+            -0.6749999999999998,
+            1.0
+          ],
+          "candidate_score": 16.454872242695124,
+          "best_candidate_score": 16.454872242695124
+        },
+        {
+          "request_observation_id": 17,
+          "sim_time": 203.300010602,
+          "candidate_id": "transfer_154_81",
+          "position": [
+            0.07500000000000018,
+            -0.625,
+            1.0
+          ],
+          "candidate_score": 85.51440948321077,
+          "best_candidate_score": 85.51440948321077
+        },
+        {
+          "request_observation_id": 19,
+          "sim_time": 231.500012073,
+          "candidate_id": "transfer_118_81",
+          "position": [
+            -1.7249999999999996,
+            -0.625,
+            1.0
+          ],
+          "candidate_score": 115.20431838568206,
+          "best_candidate_score": 115.20431838568206
+        },
+        {
+          "request_observation_id": 21,
+          "sim_time": 257.500013429,
+          "candidate_id": "frontier_80_120",
+          "position": [
+            -3.625,
+            1.3250000000000002,
+            1.0
+          ],
+          "candidate_score": 45.9214133793185,
+          "best_candidate_score": 45.9214133793185
+        }
+      ],
+      "llm_error_details": {},
+      "actions": [
+        "scan",
+        "explore",
+        "explore",
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "explore",
+        "explore",
+        "approach"
+      ],
+      "first_approach_sim_s": 306.633349326,
+      "stationary_turn_seconds": 146.20000762492418,
+      "no_progress_events": 0,
+      "spin_guard_events": 0,
+      "region_switch_times_sim_s": [
+        179.233342681
+      ],
+      "vision_method": "none",
+      "resolved_task": {
+        "status": "accepted",
+        "category": "box",
+        "color": "yellow",
+        "surface_standoff_m": 1.0
+      }
+    },
+    {
+      "scene": "wrong_hint_box",
+      "replicate": 1,
+      "arm": "plus",
+      "model": "qwen-plus",
+      "directory": "logs/qwen_model_comparison_20261127/navigation/wrong_hint_box_01_plus",
+      "returncode": 0,
+      "audit_returncode": 0,
+      "stop_reason": "FAILED",
+      "reason": "task_timeout",
+      "wall_seconds": 509.20001435300037,
+      "runtime_status": "FAILED",
+      "simulation_seconds": 420.23335525,
+      "path_length_m": 12.549507281506681,
+      "contact_pairs": 1,
+      "contact_evidence": "positive_separation_zero_impulse_only",
+      "offline_verified": false,
+      "exploration_verified": false,
+      "target_initially_detected": false,
+      "llm_calls": 15,
+      "actual_ego_updates": 17,
+      "final_target_surface_distance_xy_m": 1.5757713385909724,
+      "audit_available": true,
+      "instruction_latency_wall_s": 1.2835289780005041,
+      "response_latency": {
+        "count": 15,
+        "median_s": 1.6082387139995262,
+        "p95_s": 2.5916563690003365,
+        "max_s": 3.986275952000142,
+        "sum_s": 26.37558840099973
+      },
+      "response_wall_times_s": [
+        1.261651769999844,
+        1.5189390079995064,
+        1.532371258999774,
+        1.096495490000052,
+        1.6082387139995262,
+        1.27354407599978,
+        1.5818892960005542,
+        1.4535993720000988,
+        1.7938588090000849,
+        1.993962262000423,
+        1.7235072989997207,
+        3.986275952000142,
+        1.848604859000261,
+        1.808067215999472,
+        1.8945830190004926
+      ],
+      "llm_responses": 15,
+      "llm_errors": 0,
+      "candidate_refresh_rejections": 0,
+      "explore_selections": [
+        {
+          "request_observation_id": 3,
+          "sim_time": 18.300000954,
+          "candidate_id": "transfer_151_94",
+          "position": [
+            -0.07500000000000018,
+            0.025000000000000355,
+            1.0
+          ],
+          "candidate_score": 177.93004818747852,
+          "best_candidate_score": 177.93004818747852
+        },
+        {
+          "request_observation_id": 5,
+          "sim_time": 58.533336386,
+          "candidate_id": "frontier_176_96",
+          "position": [
+            1.1750000000000007,
+            0.125,
+            1.0
+          ],
+          "candidate_score": 66.03411391848498,
+          "best_candidate_score": 66.03411391848498
+        },
+        {
+          "request_observation_id": 9,
+          "sim_time": 98.900005158,
+          "candidate_id": "frontier_200_96",
+          "position": [
+            2.375,
+            0.125,
+            1.0
+          ],
+          "candidate_score": 40.69515547350009,
+          "best_candidate_score": 40.69515547350009
+        },
+        {
+          "request_observation_id": 13,
+          "sim_time": 151.30000789,
+          "candidate_id": "frontier_192_80",
+          "position": [
+            1.9749999999999996,
+            -0.6749999999999998,
+            1.0
+          ],
+          "candidate_score": 15.809329879928063,
+          "best_candidate_score": 15.809329879928063
+        },
+        {
+          "request_observation_id": 17,
+          "sim_time": 207.233344141,
+          "candidate_id": "transfer_154_81",
+          "position": [
+            0.07500000000000018,
+            -0.625,
+            1.0
+          ],
+          "candidate_score": 87.23321718569366,
+          "best_candidate_score": 87.23321718569366
+        },
+        {
+          "request_observation_id": 19,
+          "sim_time": 235.900012303,
+          "candidate_id": "transfer_118_81",
+          "position": [
+            -1.7249999999999996,
+            -0.625,
+            1.0
+          ],
+          "candidate_score": 115.86263413519643,
+          "best_candidate_score": 115.86263413519643
+        },
+        {
+          "request_observation_id": 21,
+          "sim_time": 262.50001369,
+          "candidate_id": "frontier_80_120",
+          "position": [
+            -3.625,
+            1.3250000000000002,
+            1.0
+          ],
+          "candidate_score": 46.2394648047815,
+          "best_candidate_score": 46.2394648047815
+        },
+        {
+          "request_observation_id": 30,
+          "sim_time": 409.500021357,
+          "candidate_id": "frontier_56_88",
+          "position": [
+            -4.825,
+            -0.27500000000000036,
+            1.0
+          ],
+          "candidate_score": 41.6096351292973,
+          "best_candidate_score": 41.6096351292973
+        }
+      ],
+      "llm_error_details": {},
+      "actions": [
+        "scan",
+        "explore",
+        "explore",
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "explore",
+        "explore",
+        "approach",
+        "approach",
+        "approach",
+        "explore"
+      ],
+      "first_approach_sim_s": 313.13334966499997,
+      "stationary_turn_seconds": 151.80000791698694,
+      "no_progress_events": 3,
+      "spin_guard_events": 0,
+      "region_switch_times_sim_s": [
+        181.900009486
+      ],
+      "vision_method": "none",
+      "resolved_task": {
+        "status": "accepted",
+        "category": "box",
+        "color": "yellow",
+        "surface_standoff_m": 1.0
+      }
+    },
+    {
+      "scene": "west_baffles",
+      "replicate": 2,
+      "arm": "flash",
+      "model": "qwen3.8-flash",
+      "directory": "logs/qwen_model_comparison_20261127/navigation/west_baffles_02_flash",
+      "returncode": 0,
+      "audit_returncode": 0,
+      "stop_reason": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "wall_seconds": 169.41865968899947,
+      "runtime_status": "SUCCEEDED",
+      "simulation_seconds": 126.466673263,
+      "path_length_m": 4.141558981626714,
+      "contact_pairs": 0,
+      "contact_evidence": "no_reports",
+      "offline_verified": true,
+      "exploration_verified": true,
+      "target_initially_detected": false,
+      "llm_calls": 8,
+      "actual_ego_updates": 7,
+      "final_target_surface_distance_xy_m": 1.2138270708817782,
+      "audit_available": true,
+      "instruction_latency_wall_s": 1.1565738400004193,
+      "response_latency": {
+        "count": 8,
+        "median_s": 1.1456896949998736,
+        "p95_s": 2.647388619299999,
+        "max_s": 3.114507622000019,
+        "sum_s": 11.072436621000634
+      },
+      "response_wall_times_s": [
+        0.7526547549996394,
+        1.2302478900001006,
+        0.936810527000489,
+        1.0611314999996466,
+        0.9000008330003766,
+        3.114507622000019,
+        1.779881899999964,
+        1.2972015940003985
+      ],
+      "llm_responses": 8,
+      "llm_errors": 1,
+      "candidate_refresh_rejections": 1,
+      "explore_selections": [
+        {
+          "request_observation_id": 3,
+          "sim_time": 17.300000902,
+          "candidate_id": "frontier_88_80",
+          "position": [
+            -3.2250000000000005,
+            -0.6749999999999998,
+            1.0
+          ],
+          "candidate_score": 83.94995024840881,
+          "best_candidate_score": 83.94995024840881
+        },
+        {
+          "request_observation_id": 5,
+          "sim_time": 18.566667634,
+          "candidate_id": "frontier_96_80",
+          "position": [
+            -2.825,
+            -0.6749999999999998,
+            1.0
+          ],
+          "candidate_score": 68.02452344989942,
+          "best_candidate_score": 68.02452344989942
+        },
+        {
+          "request_observation_id": 9,
+          "sim_time": 48.633335869,
+          "candidate_id": "frontier_88_120",
+          "position": [
+            -3.2250000000000005,
+            1.3250000000000002,
+            1.0
+          ],
+          "candidate_score": 56.63211940787936,
+          "best_candidate_score": 56.63211940787936
+        },
+        {
+          "request_observation_id": 13,
+          "sim_time": 99.700005199,
+          "candidate_id": "frontier_88_48",
+          "position": [
+            -3.2250000000000005,
+            -2.275,
+            1.0
+          ],
+          "candidate_score": 6.870022953831939,
+          "best_candidate_score": 6.870022953831939
+        }
+      ],
+      "llm_error_details": {
+        "invalid candidate": 1
+      },
+      "actions": [
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "approach"
+      ],
+      "first_approach_sim_s": 117.200006113,
+      "stationary_turn_seconds": 66.60000347346067,
+      "no_progress_events": 0,
+      "spin_guard_events": 0,
+      "region_switch_times_sim_s": [],
+      "vision_method": "none",
+      "resolved_task": {
+        "status": "accepted",
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0
+      }
+    },
+    {
+      "scene": "west_baffles",
+      "replicate": 2,
+      "arm": "plus",
+      "model": "qwen-plus",
+      "directory": "logs/qwen_model_comparison_20261127/navigation/west_baffles_02_plus",
+      "returncode": 0,
+      "audit_returncode": 0,
+      "stop_reason": "FAILED",
+      "reason": "task_timeout",
+      "wall_seconds": 521.1411729039992,
+      "runtime_status": "FAILED",
+      "simulation_seconds": 420.000021905,
+      "path_length_m": 18.179469921802937,
+      "contact_pairs": 1,
+      "contact_evidence": "positive_separation_zero_impulse_only",
+      "offline_verified": false,
+      "exploration_verified": false,
+      "target_initially_detected": false,
+      "llm_calls": 15,
+      "actual_ego_updates": 26,
+      "final_target_surface_distance_xy_m": 8.98771011352539,
+      "audit_available": true,
+      "instruction_latency_wall_s": 2.746205995999844,
+      "response_latency": {
+        "count": 15,
+        "median_s": 1.5826762919996327,
+        "p95_s": 1.8755003903003853,
+        "max_s": 1.8883474840004055,
+        "sum_s": 23.463694435002253
+      },
+      "response_wall_times_s": [
+        1.188752279000255,
+        1.6801016180006627,
+        1.4687130350002917,
+        1.233816318999743,
+        1.498786993000067,
+        1.350901179000175,
+        1.6089201270006015,
+        1.3190951259994108,
+        1.86689409399969,
+        1.7875309930004732,
+        1.7648119539999243,
+        1.3543524490005439,
+        1.8699944930003767,
+        1.5826762919996327,
+        1.8883474840004055
+      ],
+      "llm_responses": 15,
+      "llm_errors": 1,
+      "candidate_refresh_rejections": 1,
+      "explore_selections": [
+        {
+          "request_observation_id": 3,
+          "sim_time": 18.300000954,
+          "candidate_id": "frontier_88_80",
+          "position": [
+            -3.2250000000000005,
+            -0.6749999999999998,
+            1.0
+          ],
+          "candidate_score": 83.50898453714716,
+          "best_candidate_score": 83.50898453714716
+        },
+        {
+          "request_observation_id": 5,
+          "sim_time": 20.300001058,
+          "candidate_id": "frontier_96_80",
+          "position": [
+            -2.825,
+            -0.6749999999999998,
+            1.0
+          ],
+          "candidate_score": 68.200525098402,
+          "best_candidate_score": 68.200525098402
+        },
+        {
+          "request_observation_id": 9,
+          "sim_time": 51.700002696,
+          "candidate_id": "frontier_88_120",
+          "position": [
+            -3.2250000000000005,
+            1.3250000000000002,
+            1.0
+          ],
+          "candidate_score": 56.10397042340345,
+          "best_candidate_score": 56.10397042340345
+        },
+        {
+          "request_observation_id": 13,
+          "sim_time": 122.100006368,
+          "candidate_id": "frontier_88_48",
+          "position": [
+            -3.2250000000000005,
+            -2.275,
+            1.0
+          ],
+          "candidate_score": 6.632448527577443,
+          "best_candidate_score": 6.632448527577443
+        },
+        {
+          "request_observation_id": 17,
+          "sim_time": 209.100010905,
+          "candidate_id": "transfer_120_69",
+          "position": [
+            -1.625,
+            -1.225,
+            1.0
+          ],
+          "candidate_score": 120.44363176078674,
+          "best_candidate_score": 120.44363176078674
+        },
+        {
+          "request_observation_id": 19,
+          "sim_time": 247.500012908,
+          "candidate_id": "transfer_154_76",
+          "position": [
+            0.07500000000000018,
+            -0.875,
+            1.0
+          ],
+          "candidate_score": 173.6059219499257,
+          "best_candidate_score": 173.6059219499257
+        },
+        {
+          "request_observation_id": 21,
+          "sim_time": 271.300014149,
+          "candidate_id": "frontier_176_88",
+          "position": [
+            1.1750000000000007,
+            -0.27500000000000036,
+            1.0
+          ],
+          "candidate_score": 65.06840839657721,
+          "best_candidate_score": 65.06840839657721
+        },
+        {
+          "request_observation_id": 25,
+          "sim_time": 338.900017675,
+          "candidate_id": "frontier_192_96",
+          "position": [
+            1.9749999999999996,
+            0.125,
+            1.0
+          ],
+          "candidate_score": 42.97323663316026,
+          "best_candidate_score": 42.97323663316026
+        },
+        {
+          "request_observation_id": 29,
+          "sim_time": 384.300020042,
+          "candidate_id": "frontier_248_96",
+          "position": [
+            4.775,
+            0.125,
+            1.0
+          ],
+          "candidate_score": 5.099163648679492,
+          "best_candidate_score": 5.099163648679492
+        }
+      ],
+      "llm_error_details": {
+        "invalid candidate": 1
+      },
+      "actions": [
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "scan",
+        "explore",
+        "explore",
+        "explore",
+        "scan",
+        "explore",
+        "scan",
+        "explore"
+      ],
+      "first_approach_sim_s": null,
+      "stationary_turn_seconds": 207.80001083761454,
+      "no_progress_events": 0,
+      "spin_guard_events": 0,
+      "region_switch_times_sim_s": [
+        190.300009924,
+        382.233353268
+      ],
+      "vision_method": "none",
+      "resolved_task": {
+        "status": "accepted",
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0
+      }
+    }
+  ],
+  "paired_navigation": [
+    {
+      "scene": "west_baffles",
+      "replicate": 1,
+      "snapshots_matched": [
+        "agent",
+        "experiment",
+        "lighting",
+        "runtime",
+        "task",
+        "vision"
+      ],
+      "flash_minus_plus_sim_s": -0.10000000600000192,
+      "flash_minus_plus_path_m": 0.0004285476774148478,
+      "flash_minus_plus_wall_s": -4.031496909000452,
+      "flash_minus_plus_stationary_turn_s": 2.200000114738941,
+      "unchanged_action_sequence": true
+    },
+    {
+      "scene": "west_baffles",
+      "replicate": 2,
+      "snapshots_matched": [
+        "agent",
+        "experiment",
+        "lighting",
+        "runtime",
+        "task",
+        "vision"
+      ],
+      "flash_minus_plus_sim_s": -293.53334864199996,
+      "flash_minus_plus_path_m": -14.037910940176223,
+      "flash_minus_plus_wall_s": -351.7225132149997,
+      "flash_minus_plus_stationary_turn_s": -141.20000736415386,
+      "unchanged_action_sequence": false
+    },
+    {
+      "scene": "wrong_hint_box",
+      "replicate": 1,
+      "snapshots_matched": [
+        "agent",
+        "experiment",
+        "lighting",
+        "runtime",
+        "task",
+        "vision"
+      ],
+      "flash_minus_plus_sim_s": -106.63333889400002,
+      "flash_minus_plus_path_m": 0.35179709263857717,
+      "flash_minus_plus_wall_s": -127.14431582899988,
+      "flash_minus_plus_stationary_turn_s": -5.600000292062759,
+      "unchanged_action_sequence": false
+    }
+  ],
+  "live_response_latency": {
+    "qwen-plus": {
+      "count": 37,
+      "median_s": 1.5818892960005542,
+      "p95_s": 2.0285313620002845,
+      "max_s": 3.986275952000142,
+      "sum_s": 60.412557386001026
+    },
+    "qwen3.8-flash": {
+      "count": 27,
+      "median_s": 1.186716843999875,
+      "p95_s": 1.7373234014001353,
+      "max_s": 3.114507622000019,
+      "sum_s": 33.402657672001624
+    }
+  }
+}

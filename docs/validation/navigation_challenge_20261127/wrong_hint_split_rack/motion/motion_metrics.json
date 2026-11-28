@@ -1,0 +1,14 @@
+{
+  "run": "logs/challenge_20261127_v1/wrong_hint_split_rack",
+  "status": "FAILED",
+  "reason": "alignment_without_progress_no_certified_escape",
+  "simulation_seconds": 117.533339463,
+  "path_length_m": 4.533996313674448,
+  "stationary_turn_seconds": 52.80000275373459,
+  "total_yaw_travel_deg": 491.794410878758,
+  "yaw_acceleration_p95_rad_s2": 0.2049405196291845,
+  "llm_calls": 4,
+  "recovery_attempts": 0,
+  "verification_failures": 0,
+  "definition": "stationary turn: measured 3D speed <0.03 m/s and yaw rate >3 deg/s; includes useful scanning/alignment, not all wasted time"
+}

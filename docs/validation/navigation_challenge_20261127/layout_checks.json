@@ -1,0 +1,29 @@
+[
+  {
+    "scene": "sluice_slalom",
+    "start_safe": true,
+    "reachable_standoff_cells": 525,
+    "visible_reachable_standoff_cells": 522,
+    "initial_sampled_line_of_sight": false,
+    "clearance_m": 0.4355,
+    "grid_m": 0.05
+  },
+  {
+    "scene": "occluded_service_bay",
+    "start_safe": true,
+    "reachable_standoff_cells": 192,
+    "visible_reachable_standoff_cells": 168,
+    "initial_sampled_line_of_sight": false,
+    "clearance_m": 0.4355,
+    "grid_m": 0.05
+  },
+  {
+    "scene": "wrong_hint_split_rack",
+    "start_safe": true,
+    "reachable_standoff_cells": 288,
+    "visible_reachable_standoff_cells": 288,
+    "initial_sampled_line_of_sight": false,
+    "clearance_m": 0.4355,
+    "grid_m": 0.05
+  }
+]

@@ -1,0 +1,9 @@
+test_default_and_explicit_profiles (__main__.LightingConfigTests.test_default_and_explicit_profiles) ... ok
+test_invalid_patch_rejected (__main__.LightingConfigTests.test_invalid_patch_rejected) ... ok
+test_light_is_forward_and_follows_robot_orientation (__main__.LightingUsdTests.test_light_is_forward_and_follows_robot_orientation) ... ok
+test_switch_off_restore_and_reconfigure_without_duplicate_lamps (__main__.LightingUsdTests.test_switch_off_restore_and_reconfigure_without_duplicate_lamps) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.014s
+
+OK

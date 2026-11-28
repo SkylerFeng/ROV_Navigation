@@ -1,6 +1,7 @@
 {
   "method": "none",
   "geometry": "auto",
+  "input_depth_type": "ray_range",
   "color_source": "raw",
   "max_gain": 2.0,
   "clahe_clip": 2.0,
@@ -30,5 +31,21 @@
   "neutral_max_gain": 1.25,
   "preview_gamma": 0.8,
   "preview_max_gain": 2.0,
-  "detector_source": "processed"
+  "detector_source": "processed",
+  "restoration": {
+    "domain": "renderer_ldr",
+    "range_m": [0.08, 8.0],
+    "blend": 1.0,
+    "edge_guard_px": 1,
+    "edge_guard_m": 0.08,
+    "edge_guard_relative": 0.06,
+    "support_fade_px": 3.0,
+    "negative_tolerance": 0.015,
+    "transmission_fade": 0.1
+  },
+  "luma_fusion": {
+    "levels": 3,
+    "sigma_px": 1.2,
+    "detail_strength": 0.3
+  }
 }

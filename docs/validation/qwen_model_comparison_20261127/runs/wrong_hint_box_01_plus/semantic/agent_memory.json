@@ -1,0 +1,245 @@
+{
+  "phase": "FAILED",
+  "coarse_region_xyxy": [
+    1.0,
+    -2.0,
+    4.0,
+    2.5
+  ],
+  "region_name": "东侧设备区",
+  "effective_region_xyxy": [
+    -6.0,
+    -2.0,
+    -3.0,
+    2.5
+  ],
+  "alternative_region_index": 0,
+  "search_elapsed_s": 0.0,
+  "search_expansion": 0,
+  "search_events": [
+    {
+      "time_s": 181.900009486,
+      "reason": "regional_viewpoints_exhausted",
+      "evidence": {
+        "coverage": 0.9896746541983246,
+        "local_scans": 2,
+        "region": "东侧设备区",
+        "uninspected_cells": 53,
+        "productive_viewpoints": 0
+      }
+    }
+  ],
+  "visited_viewpoints": [
+    "transfer_151_94",
+    "frontier_176_96",
+    "frontier_200_96",
+    "frontier_192_80",
+    "transfer_154_81",
+    "transfer_118_81"
+  ],
+  "viewpoint_attempts": {
+    "transfer_151_94": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_176_96": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_200_96": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_192_80": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "transfer_154_81": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "transfer_118_81": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_80_120": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": false,
+      "last_failure_s": null
+    },
+    "frontier_56_88": {
+      "attempts": 1,
+      "failures": 1,
+      "visited": false,
+      "last_failure_s": 420.533355265
+    }
+  },
+  "region_evidence": {
+    "coverage": 0.6748590755355129,
+    "local_scans": 0,
+    "region": "西侧设备区",
+    "uninspected_cells": 1442,
+    "productive_viewpoints": 6
+  },
+  "recent_results": [
+    {
+      "tool_id": 4,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 75.100003916,
+      "observation_id": 7,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 96.900005053,
+      "duration_s": 21.800001136999995
+    },
+    {
+      "tool_id": 5,
+      "action": "explore",
+      "candidate_id": "frontier_200_96",
+      "object_id": null,
+      "started_s": 98.900005158,
+      "observation_id": 9,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 124.900006514,
+      "duration_s": 26.000001356
+    },
+    {
+      "tool_id": 6,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 126.300006587,
+      "observation_id": 11,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 149.433341126,
+      "duration_s": 23.13333453899999
+    },
+    {
+      "tool_id": 7,
+      "action": "explore",
+      "candidate_id": "frontier_192_80",
+      "object_id": null,
+      "started_s": 151.30000789,
+      "observation_id": 13,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 181.800009481,
+      "duration_s": 30.500001591
+    },
+    {
+      "tool_id": 8,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 183.83334292,
+      "observation_id": 15,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 205.200010702,
+      "duration_s": 21.36666778199998
+    },
+    {
+      "tool_id": 9,
+      "action": "explore",
+      "candidate_id": "transfer_154_81",
+      "object_id": null,
+      "started_s": 207.233344141,
+      "observation_id": 17,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 233.633345518,
+      "duration_s": 26.400001376999995
+    },
+    {
+      "tool_id": 10,
+      "action": "explore",
+      "candidate_id": "transfer_118_81",
+      "object_id": null,
+      "started_s": 235.900012303,
+      "observation_id": 19,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 260.500013586,
+      "duration_s": 24.60000128300001
+    },
+    {
+      "tool_id": 11,
+      "action": "explore",
+      "candidate_id": "frontier_80_120",
+      "object_id": null,
+      "started_s": 262.50001369,
+      "observation_id": 21,
+      "status": "ABORTED",
+      "reason": "target_observed_while_exploring",
+      "ended_s": 309.300016131,
+      "duration_s": 46.800002441000004
+    },
+    {
+      "tool_id": 12,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "started_s": 313.43334968,
+      "observation_id": 24,
+      "status": "FAILED",
+      "reason": "no_progress_choose_another_viewpoint",
+      "ended_s": 343.433351244,
+      "duration_s": 30.000001564
+    },
+    {
+      "tool_id": 13,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "started_s": 345.300018008,
+      "observation_id": 26,
+      "status": "FAILED",
+      "reason": "no_progress_choose_another_viewpoint",
+      "ended_s": 375.300019573,
+      "duration_s": 30.00000156499999
+    },
+    {
+      "tool_id": 14,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "started_s": 377.300019677,
+      "observation_id": 28,
+      "status": "FAILED",
+      "reason": "no_progress_choose_another_viewpoint",
+      "ended_s": 407.300021242,
+      "duration_s": 30.00000156499999
+    },
+    {
+      "tool_id": 15,
+      "action": "explore",
+      "candidate_id": "frontier_56_88",
+      "object_id": null,
+      "started_s": 409.500021357,
+      "observation_id": 30,
+      "status": "FAILED",
+      "reason": "task_timeout",
+      "ended_s": 420.533355265,
+      "duration_s": 11.033333908000031
+    }
+  ],
+  "consecutive_holds": 0,
+  "max_consecutive_holds": 3
+}

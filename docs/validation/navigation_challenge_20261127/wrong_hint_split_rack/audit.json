@@ -1,0 +1,78 @@
+{
+  "target": {
+    "id": "YellowBox",
+    "category": "box",
+    "color": "yellow",
+    "position": [
+      -4.68,
+      0.5,
+      1.05
+    ],
+    "yaw": 0
+  },
+  "instruction": "请寻找黄色方块，不要黄色管子，停在离它表面一米的位置。",
+  "policy": "qwen",
+  "scene": "pool_platform_semantic_complex_wrong_hint_split_rack",
+  "runtime_status": "FAILED",
+  "reason": "alignment_without_progress_no_certified_escape",
+  "simulation_seconds": 117.533339463,
+  "frames": 581,
+  "path_length_m": 4.533996313674448,
+  "actual_ego_updates": 6,
+  "contact_pairs": 1,
+  "contact_min_separation_m": -7.748603820800781e-07,
+  "max_contact_impulse_norm": 0.07012078363639446,
+  "physics_mode": "hydrodynamics",
+  "component_model_file": "config/hydrodynamic_components/bluerov_mesh.json",
+  "target_initially_detected": false,
+  "actions": [
+    {
+      "sim_time": 1.300000067,
+      "task_id": "7277a2cad1bf",
+      "observation_id": 1,
+      "action": "scan",
+      "reason_code": "initial_scan"
+    },
+    {
+      "sim_time": 17.300000902,
+      "task_id": "7277a2cad1bf",
+      "observation_id": 3,
+      "action": "explore",
+      "candidate_id": "transfer_151_94",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 56.633336286,
+      "task_id": "7277a2cad1bf",
+      "observation_id": 5,
+      "action": "explore",
+      "candidate_id": "frontier_208_96",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 103.333338722,
+      "task_id": "7277a2cad1bf",
+      "observation_id": 7,
+      "action": "explore",
+      "candidate_id": "frontier_224_72",
+      "reason_code": "search_unseen_area"
+    }
+  ],
+  "target_surface_error_median_m": 5.449681343255721,
+  "target_surface_error_p95_m": 5.472602457079127,
+  "llm_calls": 4,
+  "evidence_directory": "logs/challenge_20261127_v1/wrong_hint_split_rack",
+  "recorded_clock_valid": true,
+  "limitations": [
+    "single trial per scene; not a success-rate estimate",
+    "ideal range and true camera/robot pose",
+    "visible-surface centroid, not complete object reconstruction",
+    "fixture ground truth used offline only",
+    "horizontal surface distance is distance to rotated projected footprint; not optical range"
+  ],
+  "final_target_center_distance_xy_m": 6.962511098460289,
+  "final_target_surface_distance_xy_m": 6.7465753671436435,
+  "offline_verified": false,
+  "exploration_verified": false,
+  "contact_evidence": "penetration_or_impulse_recorded"
+}

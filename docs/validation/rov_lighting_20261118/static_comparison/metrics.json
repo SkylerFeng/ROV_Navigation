@@ -1,0 +1,444 @@
+{
+  "frames": 15,
+  "frozen_yolo_confidence": 0.45,
+  "matching_iou": 0.5,
+  "rows": [
+    {
+      "case": "blue_pipe",
+      "lighting": "off",
+      "objects": [
+        {
+          "id": "BluePipe",
+          "expected_category": "pipe",
+          "expected_color": "blue",
+          "pixels": 9859,
+          "raw_luma_mean_0_255": 2.7665863272137132,
+          "reference_luma_mean_0_255": 0.19599145958007913,
+          "raw_dark_fraction_max_channel_lt20": 0.9931027487574805,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "unknown",
+          "matched_yolo_score": 0.9493352770805359
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "pipe",
+          "detector_score": 0.9493352770805359,
+          "bbox": [
+            289.13812255859375,
+            104.71171569824219,
+            412.4712829589844,
+            218.92303466796875
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blue_pipe",
+      "lighting": "scene",
+      "objects": [
+        {
+          "id": "BluePipe",
+          "expected_category": "pipe",
+          "expected_color": "blue",
+          "pixels": 9859,
+          "raw_luma_mean_0_255": 6.391595537072726,
+          "reference_luma_mean_0_255": 4.031427548432904,
+          "raw_dark_fraction_max_channel_lt20": 0.4750988944111979,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "blue",
+          "matched_yolo_score": 0.9503859281539917
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "pipe",
+          "detector_score": 0.9503859281539917,
+          "bbox": [
+            289.4934387207031,
+            105.01254272460938,
+            412.5301208496094,
+            218.98086547851562
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blue_pipe",
+      "lighting": "low",
+      "objects": [
+        {
+          "id": "BluePipe",
+          "expected_category": "pipe",
+          "expected_color": "blue",
+          "pixels": 9859,
+          "raw_luma_mean_0_255": 5.394684734760117,
+          "reference_luma_mean_0_255": 3.021559874226595,
+          "raw_dark_fraction_max_channel_lt20": 0.44395983365452885,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "blue",
+          "matched_yolo_score": 0.9487355947494507
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "pipe",
+          "detector_score": 0.9487355947494507,
+          "bbox": [
+            289.95263671875,
+            105.31076049804688,
+            412.7254638671875,
+            218.59246826171875
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blue_pipe",
+      "lighting": "medium",
+      "objects": [
+        {
+          "id": "BluePipe",
+          "expected_category": "pipe",
+          "expected_color": "blue",
+          "pixels": 9859,
+          "raw_luma_mean_0_255": 12.125995780505122,
+          "reference_luma_mean_0_255": 9.85802434323968,
+          "raw_dark_fraction_max_channel_lt20": 0.2330865199310275,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "blue",
+          "matched_yolo_score": 0.9395424127578735
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "pipe",
+          "detector_score": 0.9395424127578735,
+          "bbox": [
+            289.41302490234375,
+            104.72908020019531,
+            411.98931884765625,
+            218.85943603515625
+          ]
+        }
+      ]
+    },
+    {
+      "case": "blue_pipe",
+      "lighting": "high",
+      "objects": [
+        {
+          "id": "BluePipe",
+          "expected_category": "pipe",
+          "expected_color": "blue",
+          "pixels": 9859,
+          "raw_luma_mean_0_255": 20.724249132772083,
+          "reference_luma_mean_0_255": 18.93768611421036,
+          "raw_dark_fraction_max_channel_lt20": 0.18693579470534538,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "blue",
+          "matched_yolo_score": 0.9312105178833008
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "pipe",
+          "detector_score": 0.9312105178833008,
+          "bbox": [
+            289.470458984375,
+            104.51950073242188,
+            410.5876770019531,
+            219.02157592773438
+          ]
+        }
+      ]
+    },
+    {
+      "case": "yellow_box",
+      "lighting": "off",
+      "objects": [
+        {
+          "id": "YellowBox",
+          "expected_category": "box",
+          "expected_color": "yellow",
+          "pixels": 26409,
+          "raw_luma_mean_0_255": 3.138752039077586,
+          "reference_luma_mean_0_255": 0.8898584497709113,
+          "raw_dark_fraction_max_channel_lt20": 1.0,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "unknown",
+          "matched_yolo_score": 0.9448949694633484
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "box",
+          "detector_score": 0.9448949694633484,
+          "bbox": [
+            275.6478271484375,
+            119.70697021484375,
+            444.7345275878906,
+            291.01617431640625
+          ]
+        }
+      ]
+    },
+    {
+      "case": "yellow_box",
+      "lighting": "scene",
+      "objects": [
+        {
+          "id": "YellowBox",
+          "expected_category": "box",
+          "expected_color": "yellow",
+          "pixels": 26409,
+          "raw_luma_mean_0_255": 28.826466840849708,
+          "reference_luma_mean_0_255": 27.626811299178307,
+          "raw_dark_fraction_max_channel_lt20": 0.06501571433980839,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "yellow",
+          "matched_yolo_score": 0.9357819557189941
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "box",
+          "detector_score": 0.9357819557189941,
+          "bbox": [
+            282.19500732421875,
+            119.76803588867188,
+            445.59356689453125,
+            297.9532165527344
+          ]
+        }
+      ]
+    },
+    {
+      "case": "yellow_box",
+      "lighting": "low",
+      "objects": [
+        {
+          "id": "YellowBox",
+          "expected_category": "box",
+          "expected_color": "yellow",
+          "pixels": 26409,
+          "raw_luma_mean_0_255": 22.485970244992235,
+          "reference_luma_mean_0_255": 20.978848544056945,
+          "raw_dark_fraction_max_channel_lt20": 0.16558748911355978,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "yellow",
+          "matched_yolo_score": 0.936816930770874
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "box",
+          "detector_score": 0.936816930770874,
+          "bbox": [
+            283.8074951171875,
+            119.6934814453125,
+            444.7802429199219,
+            297.4455871582031
+          ]
+        }
+      ]
+    },
+    {
+      "case": "yellow_box",
+      "lighting": "medium",
+      "objects": [
+        {
+          "id": "YellowBox",
+          "expected_category": "box",
+          "expected_color": "yellow",
+          "pixels": 26409,
+          "raw_luma_mean_0_255": 51.82309139308569,
+          "reference_luma_mean_0_255": 51.507322859631174,
+          "raw_dark_fraction_max_channel_lt20": 0.05600363512438941,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "yellow",
+          "matched_yolo_score": 0.9395922422409058
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "box",
+          "detector_score": 0.9395922422409058,
+          "bbox": [
+            282.9199523925781,
+            120.65338134765625,
+            444.7029724121094,
+            298.1770324707031
+          ]
+        }
+      ]
+    },
+    {
+      "case": "yellow_box",
+      "lighting": "high",
+      "objects": [
+        {
+          "id": "YellowBox",
+          "expected_category": "box",
+          "expected_color": "yellow",
+          "pixels": 26409,
+          "raw_luma_mean_0_255": 84.85253746071415,
+          "reference_luma_mean_0_255": 85.74481759248742,
+          "raw_dark_fraction_max_channel_lt20": 0.05183838842818736,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "yellow",
+          "matched_yolo_score": 0.9424816966056824
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "box",
+          "detector_score": 0.9424816966056824,
+          "bbox": [
+            282.0587158203125,
+            122.32247924804688,
+            444.9195861816406,
+            298.6333923339844
+          ]
+        }
+      ]
+    },
+    {
+      "case": "red_box",
+      "lighting": "off",
+      "objects": [
+        {
+          "id": "RedBox",
+          "expected_category": "box",
+          "expected_color": "red",
+          "pixels": 55188,
+          "raw_luma_mean_0_255": 1.6235854062477348,
+          "reference_luma_mean_0_255": 0.0027202797709647026,
+          "raw_dark_fraction_max_channel_lt20": 0.9999818801188665,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "unknown",
+          "matched_yolo_score": null
+        }
+      ],
+      "raw_detections": []
+    },
+    {
+      "case": "red_box",
+      "lighting": "scene",
+      "objects": [
+        {
+          "id": "RedBox",
+          "expected_category": "box",
+          "expected_color": "red",
+          "pixels": 55188,
+          "raw_luma_mean_0_255": 10.805452438936001,
+          "reference_luma_mean_0_255": 9.54624234616221,
+          "raw_dark_fraction_max_channel_lt20": 0.173896499238965,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "red",
+          "matched_yolo_score": 0.63099604845047
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "box",
+          "detector_score": 0.63099604845047,
+          "bbox": [
+            243.5386505126953,
+            189.066162109375,
+            463.44268798828125,
+            356.8406677246094
+          ]
+        }
+      ]
+    },
+    {
+      "case": "red_box",
+      "lighting": "low",
+      "objects": [
+        {
+          "id": "RedBox",
+          "expected_category": "box",
+          "expected_color": "red",
+          "pixels": 55188,
+          "raw_luma_mean_0_255": 7.0165660650866135,
+          "reference_luma_mean_0_255": 5.644881742407771,
+          "raw_dark_fraction_max_channel_lt20": 0.41007102993404365,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "red",
+          "matched_yolo_score": 0.6382224559783936
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "box",
+          "detector_score": 0.6382224559783936,
+          "bbox": [
+            231.7827911376953,
+            191.43890380859375,
+            463.42950439453125,
+            355.8871765136719
+          ]
+        }
+      ]
+    },
+    {
+      "case": "red_box",
+      "lighting": "medium",
+      "objects": [
+        {
+          "id": "RedBox",
+          "expected_category": "box",
+          "expected_color": "red",
+          "pixels": 55188,
+          "raw_luma_mean_0_255": 16.232098053924766,
+          "reference_luma_mean_0_255": 15.145830184097992,
+          "raw_dark_fraction_max_channel_lt20": 0.03825106907298688,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "red",
+          "matched_yolo_score": 0.49638694524765015
+        }
+      ],
+      "raw_detections": [
+        {
+          "category": "box",
+          "detector_score": 0.49638694524765015,
+          "bbox": [
+            240.88690185546875,
+            186.65594482421875,
+            464.1846923828125,
+            355.2027893066406
+          ]
+        }
+      ]
+    },
+    {
+      "case": "red_box",
+      "lighting": "high",
+      "objects": [
+        {
+          "id": "RedBox",
+          "expected_category": "box",
+          "expected_color": "red",
+          "pixels": 55188,
+          "raw_luma_mean_0_255": 27.118016376748567,
+          "reference_luma_mean_0_255": 26.33084778575053,
+          "raw_dark_fraction_max_channel_lt20": 0.008226426034645212,
+          "raw_clipped_fraction_any_channel_ge250": 0.0,
+          "color_from_gt_box": "red",
+          "matched_yolo_score": null
+        }
+      ],
+      "raw_detections": []
+    }
+  ],
+  "limitations": [
+    "Three historic end-of-task viewpoints, not a detection benchmark or success-rate estimate.",
+    "Object masks and GT boxes are used offline for brightness/color diagnostics only.",
+    "RGB luma here is computed on encoded renderer LDR values, not physical luminance or lux.",
+    "Lamp intensity is normalized USD renderer intensity, not measured watts.",
+    "No explicit water attenuation along lamp-to-target path or illumination-dependent volumetric backscatter.",
+    "Exposure/tone mapper and ambient lights are unchanged between modes; recorded in render_settings.json.",
+    "High illumination makes the red-box detector miss; brightness alone is not recognition quality."
+  ]
+}

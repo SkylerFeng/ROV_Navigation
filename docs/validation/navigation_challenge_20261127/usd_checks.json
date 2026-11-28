@@ -1,0 +1,23 @@
+[
+  {
+    "scene": "sluice_slalom",
+    "collider_geometry_sha256": "f6454da922d4caf3f387b9435bd31b922d50a1d3d5b710f04d15dd9d34269673",
+    "water_prim_present": true,
+    "added_colliders": 5,
+    "semantic_objects": 4
+  },
+  {
+    "scene": "occluded_service_bay",
+    "collider_geometry_sha256": "f6454da922d4caf3f387b9435bd31b922d50a1d3d5b710f04d15dd9d34269673",
+    "water_prim_present": true,
+    "added_colliders": 4,
+    "semantic_objects": 4
+  },
+  {
+    "scene": "wrong_hint_split_rack",
+    "collider_geometry_sha256": "f6454da922d4caf3f387b9435bd31b922d50a1d3d5b710f04d15dd9d34269673",
+    "water_prim_present": true,
+    "added_colliders": 4,
+    "semantic_objects": 4
+  }
+]

@@ -1,0 +1,162 @@
+{
+  "rows": [
+    {
+      "light": "scene",
+      "method": "raw",
+      "found": 3,
+      "total": 24,
+      "fit_status": "insufficient_views"
+    },
+    {
+      "light": "scene",
+      "method": "clahe_gray",
+      "found": 18,
+      "total": 24,
+      "fit_status": "fitted",
+      "train_rms_px": 0.17855222113279506,
+      "max_holdout_corner_rms_px": 0.2527007460594177,
+      "focal_relative_error_xy": [
+        -0.005811611388451765,
+        -0.007008819039646119
+      ],
+      "image_coverage_fraction": 0.5416666666666666,
+      "quality_warnings": [],
+      "mean_length_absolute_relative_error": 0.00622080191210273,
+      "known_k_mean_length_absolute_relative_error": 0.0008646965777078059
+    },
+    {
+      "light": "scene",
+      "method": "known_restore",
+      "found": 3,
+      "total": 24,
+      "fit_status": "insufficient_views"
+    },
+    {
+      "light": "scene",
+      "method": "known_preview",
+      "found": 5,
+      "total": 24,
+      "fit_status": "insufficient_views"
+    },
+    {
+      "light": "scene",
+      "method": "reference",
+      "found": 2,
+      "total": 24,
+      "fit_status": "insufficient_views"
+    },
+    {
+      "light": "medium",
+      "method": "raw",
+      "found": 13,
+      "total": 24,
+      "fit_status": "fitted",
+      "train_rms_px": 0.13286406536520443,
+      "max_holdout_corner_rms_px": 0.14476995170116425,
+      "focal_relative_error_xy": [
+        -0.001430176501896363,
+        -0.0022599875488278354
+      ],
+      "image_coverage_fraction": 0.5,
+      "quality_warnings": [],
+      "mean_length_absolute_relative_error": 0.0013228836270941524,
+      "known_k_mean_length_absolute_relative_error": 0.001343719513299402
+    },
+    {
+      "light": "medium",
+      "method": "clahe_gray",
+      "found": 21,
+      "total": 24,
+      "fit_status": "fitted",
+      "train_rms_px": 0.17145213717056498,
+      "max_holdout_corner_rms_px": 0.19219405949115753,
+      "focal_relative_error_xy": [
+        -0.003986531493867518,
+        -0.0056791325242029345
+      ],
+      "image_coverage_fraction": 0.5208333333333334,
+      "quality_warnings": [],
+      "mean_length_absolute_relative_error": 0.0037675916693338217,
+      "known_k_mean_length_absolute_relative_error": 0.0015098385340275994
+    },
+    {
+      "light": "medium",
+      "method": "known_restore",
+      "found": 12,
+      "total": 24,
+      "fit_status": "fitted",
+      "train_rms_px": 0.12313747667465479,
+      "max_holdout_corner_rms_px": 0.12943673133850098,
+      "focal_relative_error_xy": [
+        -0.0032435670396649963,
+        -0.004084394136743108
+      ],
+      "image_coverage_fraction": 0.5,
+      "quality_warnings": [],
+      "mean_length_absolute_relative_error": 0.0026925040806183354,
+      "known_k_mean_length_absolute_relative_error": 0.0012626401727568876
+    },
+    {
+      "light": "medium",
+      "method": "known_preview",
+      "found": 15,
+      "total": 24,
+      "fit_status": "fitted",
+      "train_rms_px": 0.12465445783034655,
+      "max_holdout_corner_rms_px": 0.14679338037967682,
+      "focal_relative_error_xy": [
+        -0.001243548320780774,
+        -0.0020590570934926333
+      ],
+      "image_coverage_fraction": 0.5416666666666666,
+      "quality_warnings": [],
+      "mean_length_absolute_relative_error": 0.001167430269365417,
+      "known_k_mean_length_absolute_relative_error": 0.001507416353350143
+    },
+    {
+      "light": "medium",
+      "method": "reference",
+      "found": 11,
+      "total": 24,
+      "fit_status": "insufficient_views"
+    }
+  ],
+  "common": {
+    "views": [
+      "view_00",
+      "view_01",
+      "view_03",
+      "view_06",
+      "view_07",
+      "view_09",
+      "view_10",
+      "view_11",
+      "view_12",
+      "view_13",
+      "view_15",
+      "view_16",
+      "view_18",
+      "view_19",
+      "view_20",
+      "view_21",
+      "view_22",
+      "view_23"
+    ],
+    "scene": {
+      "train_rms_px": 0.17855222113279506,
+      "max_holdout_corner_rms_px": 0.2527007460594177,
+      "focal_relative_error_xy": [
+        -0.005811611388451765,
+        -0.007008819039646119
+      ]
+    },
+    "medium": {
+      "train_rms_px": 0.16543013713744037,
+      "max_holdout_corner_rms_px": 0.1910715401172638,
+      "focal_relative_error_xy": [
+        -0.0013525136984060548,
+        -0.002923841671384153
+      ]
+    }
+  }
+}

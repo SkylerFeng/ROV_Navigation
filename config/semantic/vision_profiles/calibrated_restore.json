@@ -1,0 +1,5 @@
+{
+  "method": "calibrated_restore",
+  "detector_source": "raw",
+  "color_source": "raw"
+}

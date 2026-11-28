@@ -11,6 +11,7 @@ def main():
     p.add_argument('--navigation-config',type=Path,help='Navigation tuning JSON patch')
     p.add_argument('--task-config',type=Path,help='JSON patch over config/semantic/task.json')
     p.add_argument('--vision-config',type=Path,help='Underwater image processing patch')
+    p.add_argument('--lighting-config',type=Path,help='Robot-mounted inspection light JSON patch')
     p.add_argument('--agent-config',type=Path,help='Task memory, region prior and loop-monitor patch')
     p.add_argument('--search-region',help='Exact region name from config/semantic/search_regions.json; explicit mission hint')
     p.add_argument('--regions-config',type=Path,default=ROOT/'config/semantic/search_regions.json')
@@ -28,6 +29,8 @@ def main():
     from semantic_config import load_task,load_runtime,load_providers,effective_provider
     from semantic_vision import load_vision
     from semantic_agent import load_agent
+    from rov_lighting import load_lighting
+    lighting=load_lighting(a.lighting_config)
     vision=load_vision(a.vision_config);agent=load_agent(a.agent_config)
     if a.search_region:
         from semantic_agent import resolve_region
@@ -57,7 +60,7 @@ def main():
         else:os.environ['ROV_EXPERIMENT_OVERRIDES']=previous
     experiment['scene_file']=str(a.scene_file)
     effective={'policy':a.policy,'scene':str(a.scene_file),'model':str(a.model),'task':task,'runtime':runtime,
-               'vision':vision,'agent':agent,'providers':providers,'experiment':experiment,'domain':a.domain,'view':a.view,
+               'vision':vision,'lighting':lighting,'agent':agent,'providers':providers,'experiment':experiment,'domain':a.domain,'view':a.view,
                'wall_limit_s':a.wall_limit,'sim_limit_s':task['timeout_sim_s']+10,
                'credential_present':bool(os.getenv(providers[a.policy]['key_env'])) if a.policy!='rule' else None}
     if a.check_config:
@@ -82,11 +85,12 @@ def main():
             (a.output/'summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2));print(json.dumps(summary,ensure_ascii=False));return
         task=apply_resolution(task,parsed);effective['task']=task;effective['sim_limit_s']=task['timeout_sim_s']+10
     snapshots=a.output/'config';snapshots.mkdir()
-    for name,value in [('vision',vision),('agent',agent),('task',task),('runtime',runtime),('providers',providers),('experiment',experiment)]:
+    for name,value in [('vision',vision),('lighting',lighting),('agent',agent),('task',task),('runtime',runtime),('providers',providers),('experiment',experiment)]:
         (snapshots/(name+'.json')).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
     (a.output/'effective_config.json').write_text(json.dumps(effective,ensure_ascii=False,indent=2)+'\n')
     env=dict(os.environ,ROS_DOMAIN_ID=str(a.domain),ROV_SCENARIO='platform_semantic',ROV_SEMANTIC='1',
-             ROV_EXPERIMENT_OVERRIDES=str(snapshots/'experiment.json'),ROV_SEMANTIC_RUNTIME_CONFIG=str(snapshots/'runtime.json'))
+             ROV_EXPERIMENT_OVERRIDES=str(snapshots/'experiment.json'),ROV_SEMANTIC_RUNTIME_CONFIG=str(snapshots/'runtime.json'),
+             ROV_LIGHTING_CONFIG=str(snapshots/'lighting.json'))
     env.pop('ROV_NAVIGATION_CONFIG',None)  # frozen experiment is authoritative for children
     # load_experiment accepts config keys, not its own provenance fields.
     experiment_override={k:v for k,v in experiment.items() if k not in ('scenario','scene_file','overrides_file')}
@@ -97,6 +101,8 @@ def main():
                 ROOT/'ros_ws/install/ego_planner/lib/ego_planner/ego_planner_node',
                 *ROOT.glob('ros_ws/install/ego_planner/lib/*.so')]
     sources += [a.model,a.overrides,*snapshots.glob('*.json'),ROOT/'scripts/static_collision_prior.py']
+    sources += [ROOT/'scripts/underwater_optics.py',ROOT/'scripts/semantic_vision.py']
+    sources += [ROOT/'scripts/rov_lighting.py',ROOT/'config/lighting.json']
     if experiment.get('static_collision_prior'):
         sources += [ROOT/experiment['static_collision_prior'],(ROOT/experiment['static_collision_prior']).with_suffix('.json')]
     (a.output/'manifest.json').write_text(json.dumps({'policy':a.policy,'scene':str(a.scene_file),'sha256':{str(f.relative_to(ROOT) if f.is_relative_to(ROOT) else f):hashlib.sha256(f.read_bytes()).hexdigest() for f in sources if f.is_file()},'hydrodynamics':experiment.get('hydrodynamics',{}).get('component_model_file'),'domain':a.domain},indent=2))

@@ -1,0 +1,14 @@
+{
+  "run": "logs/challenge_20261127_v1/occluded_service_bay",
+  "status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "simulation_seconds": 205.300010707,
+  "path_length_m": 6.1627436922818575,
+  "stationary_turn_seconds": 117.80000614374876,
+  "total_yaw_travel_deg": 1158.6203303621335,
+  "yaw_acceleration_p95_rad_s2": 0.18622086419588585,
+  "llm_calls": 12,
+  "recovery_attempts": 0,
+  "verification_failures": 0,
+  "definition": "stationary turn: measured 3D speed <0.03 m/s and yaw rate >3 deg/s; includes useful scanning/alignment, not all wasted time"
+}

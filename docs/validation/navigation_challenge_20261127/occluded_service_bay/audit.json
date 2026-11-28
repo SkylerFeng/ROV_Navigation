@@ -1,0 +1,126 @@
+{
+  "target": {
+    "id": "RedBox",
+    "category": "box",
+    "color": "red",
+    "position": [
+      -4.65,
+      0.25,
+      1.05
+    ],
+    "yaw": 10
+  },
+  "instruction": "找到红色方块，在距离它表面一米的位置停住。",
+  "policy": "qwen",
+  "scene": "pool_platform_semantic_complex_occluded_service_bay",
+  "runtime_status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "simulation_seconds": 205.300010707,
+  "frames": 1018,
+  "path_length_m": 6.1627436922818575,
+  "actual_ego_updates": 31,
+  "contact_pairs": 1,
+  "contact_min_separation_m": 0.14231976866722107,
+  "max_contact_impulse_norm": 0,
+  "physics_mode": "hydrodynamics",
+  "component_model_file": "config/hydrodynamic_components/bluerov_mesh.json",
+  "target_initially_detected": false,
+  "actions": [
+    {
+      "sim_time": 1.500000078,
+      "task_id": "5e5d8e7a0bc1",
+      "observation_id": 1,
+      "action": "scan",
+      "reason_code": "initial_scan_required"
+    },
+    {
+      "sim_time": 18.900000985,
+      "task_id": "5e5d8e7a0bc1",
+      "observation_id": 5,
+      "action": "explore",
+      "candidate_id": "frontier_104_80",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 29.900001559,
+      "task_id": "5e5d8e7a0bc1",
+      "observation_id": 7,
+      "action": "scan",
+      "reason_code": "scan_incomplete"
+    },
+    {
+      "sim_time": 50.100002612,
+      "task_id": "5e5d8e7a0bc1",
+      "observation_id": 9,
+      "action": "explore",
+      "candidate_id": "frontier_88_56",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 115.100006002,
+      "task_id": "5e5d8e7a0bc1",
+      "observation_id": 11,
+      "action": "scan",
+      "reason_code": "scan_unseen_area"
+    },
+    {
+      "sim_time": 138.666673898,
+      "task_id": "5e5d8e7a0bc1",
+      "observation_id": 13,
+      "action": "explore",
+      "candidate_id": "frontier_56_88",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 158.100008245,
+      "task_id": "5e5d8e7a0bc1",
+      "observation_id": 15,
+      "action": "explore",
+      "candidate_id": "frontier_48_104",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 175.900009173,
+      "task_id": "5e5d8e7a0bc1",
+      "observation_id": 18,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "reason_code": "target_visible"
+    },
+    {
+      "sim_time": 182.800009533,
+      "task_id": "5e5d8e7a0bc1",
+      "observation_id": 20,
+      "action": "explore",
+      "candidate_id": "frontier_32_96",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 190.933343291,
+      "task_id": "5e5d8e7a0bc1",
+      "observation_id": 23,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "reason_code": "target_visible"
+    }
+  ],
+  "target_surface_error_median_m": 0.0016219332580051926,
+  "target_surface_error_p95_m": 0.009068602253222724,
+  "llm_calls": 12,
+  "evidence_directory": "logs/challenge_20261127_v1/occluded_service_bay",
+  "recorded_clock_valid": true,
+  "limitations": [
+    "single trial per scene; not a success-rate estimate",
+    "ideal range and true camera/robot pose",
+    "visible-surface centroid, not complete object reconstruction",
+    "fixture ground truth used offline only",
+    "horizontal surface distance is distance to rotated projected footprint; not optical range"
+  ],
+  "final_target_center_distance_xy_m": 1.1828648280687333,
+  "final_target_surface_distance_xy_m": 0.9489509983315941,
+  "offline_verified": false,
+  "exploration_verified": false,
+  "contact_evidence": "positive_separation_zero_impulse_only"
+}

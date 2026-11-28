@@ -1,0 +1,394 @@
+[
+  {
+    "case": "blue_pipe",
+    "split": "colour_fit_source",
+    "method": "none",
+    "preprocessing_ms": 0.05602500095847063,
+    "all_valid": {
+      "pixels": 62456,
+      "hue_eligible_pixels": 52242,
+      "mae_0_255": 4.822643140771103,
+      "hue_error_deg": 6.494930267333984,
+      "chroma_l1": 0.11069925874471664,
+      "delta_e76": 6.406435966491699
+    },
+    "calibrated_support": {
+      "pixels": 61212,
+      "hue_eligible_pixels": 51114,
+      "mae_0_255": 4.848923958265264,
+      "hue_error_deg": 6.542575836181641,
+      "chroma_l1": 0.11152556538581848,
+      "delta_e76": 6.435551643371582
+    },
+    "processed_detector_ablation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "objects": [
+      {
+        "id": "BluePipe",
+        "expected_color": "blue",
+        "all_valid": {
+          "pixels": 5094,
+          "hue_eligible_pixels": 4960,
+          "mae_0_255": 3.223269205601361,
+          "hue_error_deg": 2.9193358421325684,
+          "chroma_l1": 0.05276216194033623,
+          "delta_e76": 4.362517833709717
+        },
+        "calibrated_support": {
+          "pixels": 4651,
+          "hue_eligible_pixels": 4586,
+          "mae_0_255": 3.21579588618935,
+          "hue_error_deg": 2.8957736492156982,
+          "chroma_l1": 0.05167074501514435,
+          "delta_e76": 4.354283809661865
+        }
+      }
+    ]
+  },
+  {
+    "case": "blue_pipe",
+    "split": "colour_fit_source",
+    "method": "white_balance",
+    "preprocessing_ms": 3.306132999568945,
+    "all_valid": {
+      "pixels": 62456,
+      "hue_eligible_pixels": 52242,
+      "mae_0_255": 6.552244780325349,
+      "hue_error_deg": 33.98028564453125,
+      "chroma_l1": 0.2660010755062103,
+      "delta_e76": 12.391427040100098
+    },
+    "calibrated_support": {
+      "pixels": 61212,
+      "hue_eligible_pixels": 51114,
+      "mae_0_255": 6.497620292317411,
+      "hue_error_deg": 33.983154296875,
+      "chroma_l1": 0.26527926325798035,
+      "delta_e76": 12.320443153381348
+    },
+    "processed_detector_ablation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "objects": [
+      {
+        "id": "BluePipe",
+        "expected_color": "blue",
+        "all_valid": {
+          "pixels": 5094,
+          "hue_eligible_pixels": 4960,
+          "mae_0_255": 5.5037298782881825,
+          "hue_error_deg": 13.042442321777344,
+          "chroma_l1": 0.2827492654323578,
+          "delta_e76": 11.434286117553711
+        },
+        "calibrated_support": {
+          "pixels": 4651,
+          "hue_eligible_pixels": 4586,
+          "mae_0_255": 5.584462122840966,
+          "hue_error_deg": 12.961143493652344,
+          "chroma_l1": 0.282352477312088,
+          "delta_e76": 11.663129806518555
+        }
+      }
+    ]
+  },
+  {
+    "case": "blue_pipe",
+    "split": "colour_fit_source",
+    "method": "range_preserve",
+    "preprocessing_ms": 19.37612999972771,
+    "all_valid": {
+      "pixels": 62456,
+      "hue_eligible_pixels": 52242,
+      "mae_0_255": 9.213883907604286,
+      "hue_error_deg": 0.5204325318336487,
+      "chroma_l1": 0.035735197365283966,
+      "delta_e76": 6.8634867668151855
+    },
+    "calibrated_support": {
+      "pixels": 61212,
+      "hue_eligible_pixels": 51114,
+      "mae_0_255": 9.216025180247883,
+      "hue_error_deg": 0.5233989357948303,
+      "chroma_l1": 0.03551118075847626,
+      "delta_e76": 6.8356733322143555
+    },
+    "processed_detector_ablation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "objects": [
+      {
+        "id": "BluePipe",
+        "expected_color": "blue",
+        "all_valid": {
+          "pixels": 5094,
+          "hue_eligible_pixels": 4960,
+          "mae_0_255": 5.958186101295642,
+          "hue_error_deg": 0.29617953300476074,
+          "chroma_l1": 0.08319442719221115,
+          "delta_e76": 11.775874137878418
+        },
+        "calibrated_support": {
+          "pixels": 4651,
+          "hue_eligible_pixels": 4586,
+          "mae_0_255": 6.006880240808428,
+          "hue_error_deg": 0.2867032587528229,
+          "chroma_l1": 0.08193496614694595,
+          "delta_e76": 11.887779235839844
+        }
+      }
+    ]
+  },
+  {
+    "case": "blue_pipe",
+    "split": "colour_fit_source",
+    "method": "known_restore",
+    "preprocessing_ms": 48.01616899931105,
+    "all_valid": {
+      "pixels": 62456,
+      "hue_eligible_pixels": 52242,
+      "mae_0_255": 0.7916346441227958,
+      "hue_error_deg": 0.9774762988090515,
+      "chroma_l1": 0.038838084787130356,
+      "delta_e76": 0.7464995980262756
+    },
+    "calibrated_support": {
+      "pixels": 61212,
+      "hue_eligible_pixels": 51114,
+      "mae_0_255": 0.7366583894225534,
+      "hue_error_deg": 0.9043412804603577,
+      "chroma_l1": 0.03819800913333893,
+      "delta_e76": 0.661663830280304
+    },
+    "processed_detector_ablation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "objects": [
+      {
+        "id": "BluePipe",
+        "expected_color": "blue",
+        "all_valid": {
+          "pixels": 5094,
+          "hue_eligible_pixels": 4960,
+          "mae_0_255": 1.1727522575579112,
+          "hue_error_deg": 0.622577428817749,
+          "chroma_l1": 0.07156898081302643,
+          "delta_e76": 1.1168019771575928
+        },
+        "calibrated_support": {
+          "pixels": 4651,
+          "hue_eligible_pixels": 4586,
+          "mae_0_255": 0.978714254998925,
+          "hue_error_deg": 0.42263421416282654,
+          "chroma_l1": 0.07219037413597107,
+          "delta_e76": 0.8135673999786377
+        }
+      }
+    ]
+  },
+  {
+    "case": "blue_pipe",
+    "split": "colour_fit_source",
+    "method": "known_preview",
+    "preprocessing_ms": 60.17381300262059,
+    "all_valid": {
+      "pixels": 62456,
+      "hue_eligible_pixels": 52242,
+      "mae_0_255": 5.509083728278041,
+      "hue_error_deg": 1.1275705099105835,
+      "chroma_l1": 0.03970623388886452,
+      "delta_e76": 4.217234134674072
+    },
+    "calibrated_support": {
+      "pixels": 61212,
+      "hue_eligible_pixels": 51114,
+      "mae_0_255": 5.54917881025507,
+      "hue_error_deg": 1.05759596824646,
+      "chroma_l1": 0.039085328578948975,
+      "delta_e76": 4.20086669921875
+    },
+    "processed_detector_ablation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "objects": [
+      {
+        "id": "BluePipe",
+        "expected_color": "blue",
+        "all_valid": {
+          "pixels": 5094,
+          "hue_eligible_pixels": 4960,
+          "mae_0_255": 3.512432927627274,
+          "hue_error_deg": 0.9634299874305725,
+          "chroma_l1": 0.07562287151813507,
+          "delta_e76": 6.641407012939453
+        },
+        "calibrated_support": {
+          "pixels": 4651,
+          "hue_eligible_pixels": 4586,
+          "mae_0_255": 3.53071024152512,
+          "hue_error_deg": 0.7895926833152771,
+          "chroma_l1": 0.07665050029754639,
+          "delta_e76": 6.8371806144714355
+        }
+      }
+    ]
+  },
+  {
+    "case": "blue_pipe",
+    "split": "colour_fit_source",
+    "method": "fitted_restore",
+    "preprocessing_ms": 43.0809390018112,
+    "all_valid": {
+      "pixels": 62456,
+      "hue_eligible_pixels": 52242,
+      "mae_0_255": 0.5119817684983562,
+      "hue_error_deg": 0.728716254234314,
+      "chroma_l1": 0.03663657605648041,
+      "delta_e76": 0.531378448009491
+    },
+    "calibrated_support": {
+      "pixels": 61212,
+      "hue_eligible_pixels": 51114,
+      "mae_0_255": 0.4506578230847982,
+      "hue_error_deg": 0.6491113305091858,
+      "chroma_l1": 0.03595772385597229,
+      "delta_e76": 0.44109585881233215
+    },
+    "processed_detector_ablation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "objects": [
+      {
+        "id": "BluePipe",
+        "expected_color": "blue",
+        "all_valid": {
+          "pixels": 5094,
+          "hue_eligible_pixels": 4960,
+          "mae_0_255": 0.9179426776599922,
+          "hue_error_deg": 1.5113288164138794,
+          "chroma_l1": 0.055652081966400146,
+          "delta_e76": 1.104770541191101
+        },
+        "calibrated_support": {
+          "pixels": 4651,
+          "hue_eligible_pixels": 4586,
+          "mae_0_255": 0.6908908478463412,
+          "hue_error_deg": 1.3729395866394043,
+          "chroma_l1": 0.05483592301607132,
+          "delta_e76": 0.7862412929534912
+        }
+      }
+    ]
+  },
+  {
+    "case": "blue_pipe",
+    "split": "colour_fit_source",
+    "method": "calibrated_restore",
+    "preprocessing_ms": 50.142361000325764,
+    "all_valid": {
+      "pixels": 62456,
+      "hue_eligible_pixels": 52242,
+      "mae_0_255": 5.913480423551514,
+      "hue_error_deg": 0.8689914345741272,
+      "chroma_l1": 0.03757479414343834,
+      "delta_e76": 4.426700115203857
+    },
+    "calibrated_support": {
+      "pixels": 61212,
+      "hue_eligible_pixels": 51114,
+      "mae_0_255": 5.961930122633906,
+      "hue_error_deg": 0.7924820780754089,
+      "chroma_l1": 0.03691500052809715,
+      "delta_e76": 4.415580749511719
+    },
+    "processed_detector_ablation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "objects": [
+      {
+        "id": "BluePipe",
+        "expected_color": "blue",
+        "all_valid": {
+          "pixels": 5094,
+          "hue_eligible_pixels": 4960,
+          "mae_0_255": 3.9004711425206127,
+          "hue_error_deg": 1.6635246276855469,
+          "chroma_l1": 0.05976638197898865,
+          "delta_e76": 6.5928144454956055
+        },
+        "calibrated_support": {
+          "pixels": 4651,
+          "hue_eligible_pixels": 4586,
+          "mae_0_255": 3.957500179172938,
+          "hue_error_deg": 1.5375474691390991,
+          "chroma_l1": 0.05934210494160652,
+          "delta_e76": 6.797011852264404
+        }
+      }
+    ]
+  },
+  {
+    "case": "blue_pipe",
+    "split": "colour_fit_source",
+    "method": "reference",
+    "preprocessing_ms": 0.022642001567874104,
+    "all_valid": {
+      "pixels": 62456,
+      "hue_eligible_pixels": 52242,
+      "mae_0_255": 0.0,
+      "hue_error_deg": 0.0,
+      "chroma_l1": 0.0,
+      "delta_e76": 0.0
+    },
+    "calibrated_support": {
+      "pixels": 61212,
+      "hue_eligible_pixels": 51114,
+      "mae_0_255": 0.0,
+      "hue_error_deg": 0.0,
+      "chroma_l1": 0.0,
+      "delta_e76": 0.0
+    },
+    "processed_detector_ablation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "objects": [
+      {
+        "id": "BluePipe",
+        "expected_color": "blue",
+        "all_valid": {
+          "pixels": 5094,
+          "hue_eligible_pixels": 4960,
+          "mae_0_255": 0.0,
+          "hue_error_deg": 0.0,
+          "chroma_l1": 0.0,
+          "delta_e76": 0.0
+        },
+        "calibrated_support": {
+          "pixels": 4651,
+          "hue_eligible_pixels": 4586,
+          "mae_0_255": 0.0,
+          "hue_error_deg": 0.0,
+          "chroma_l1": 0.0,
+          "delta_e76": 0.0
+        }
+      }
+    ]
+  }
+]

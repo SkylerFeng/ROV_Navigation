@@ -1,0 +1,22 @@
+{
+  "instruction": "找到红色方块，在距离它表面一米的位置停住。",
+  "resolution": {
+    "status": "accepted",
+    "category": "box",
+    "color": "red",
+    "surface_standoff_m": 1.0,
+    "reason": "Target is explicitly identified as a red box (cube synonym) with a valid standoff distance of 1 meter."
+  },
+  "provider": "qwen",
+  "model": "qwen3.8-flash",
+  "latency_wall_s": 1.1287305579999156,
+  "usage": {
+    "prompt_tokens": 415,
+    "total_tokens": 483,
+    "completion_tokens": 68,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 415
+    }
+  }
+}

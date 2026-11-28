@@ -1,0 +1,1803 @@
+{
+  "captured_views_per_light": 24,
+  "rows": [
+    {
+      "light": "scene",
+      "method": "raw",
+      "found": 3,
+      "total": 24,
+      "detection_details": [
+        {
+          "view": "view_00",
+          "found": false
+        },
+        {
+          "view": "view_01",
+          "found": false
+        },
+        {
+          "view": "view_02",
+          "found": false
+        },
+        {
+          "view": "view_03",
+          "found": false
+        },
+        {
+          "view": "view_04",
+          "found": false
+        },
+        {
+          "view": "view_05",
+          "found": false
+        },
+        {
+          "view": "view_06",
+          "found": false
+        },
+        {
+          "view": "view_07",
+          "found": false
+        },
+        {
+          "view": "view_08",
+          "found": false
+        },
+        {
+          "view": "view_09",
+          "found": true,
+          "known_projection_rms_px": 0.6720214062527806,
+          "mean_pixel_offset_xy": [
+            -0.49091189078723907,
+            -0.43208576769246165
+          ],
+          "captured_range_truth_mae_m": 6.821738869009456e-05
+        },
+        {
+          "view": "view_10",
+          "found": false
+        },
+        {
+          "view": "view_11",
+          "found": false
+        },
+        {
+          "view": "view_12",
+          "found": false
+        },
+        {
+          "view": "view_13",
+          "found": false
+        },
+        {
+          "view": "view_14",
+          "found": false
+        },
+        {
+          "view": "view_15",
+          "found": true,
+          "known_projection_rms_px": 0.7033306251934384,
+          "mean_pixel_offset_xy": [
+            -0.48844356508797976,
+            -0.4821608169111167
+          ],
+          "captured_range_truth_mae_m": 8.754766163179108e-05
+        },
+        {
+          "view": "view_16",
+          "found": false
+        },
+        {
+          "view": "view_17",
+          "found": false
+        },
+        {
+          "view": "view_18",
+          "found": false
+        },
+        {
+          "view": "view_19",
+          "found": false
+        },
+        {
+          "view": "view_20",
+          "found": false
+        },
+        {
+          "view": "view_21",
+          "found": true,
+          "known_projection_rms_px": 0.708143400493112,
+          "mean_pixel_offset_xy": [
+            -0.5121820993970084,
+            -0.46380716096530855
+          ],
+          "captured_range_truth_mae_m": 8.991283764860132e-05
+        },
+        {
+          "view": "view_22",
+          "found": false
+        },
+        {
+          "view": "view_23",
+          "found": false
+        }
+      ],
+      "fit_status": "insufficient_views"
+    },
+    {
+      "light": "scene",
+      "method": "clahe_gray",
+      "found": 18,
+      "total": 24,
+      "detection_details": [
+        {
+          "view": "view_00",
+          "found": true,
+          "known_projection_rms_px": 0.6626710054167524,
+          "mean_pixel_offset_xy": [
+            -0.46768461348309337,
+            -0.4308638513121121
+          ],
+          "captured_range_truth_mae_m": 0.00013187570576046387
+        },
+        {
+          "view": "view_01",
+          "found": true,
+          "known_projection_rms_px": 0.7045124858363044,
+          "mean_pixel_offset_xy": [
+            -0.4056153413227361,
+            -0.4198800090610191
+          ],
+          "captured_range_truth_mae_m": 0.0002686794359141772
+        },
+        {
+          "view": "view_02",
+          "found": false
+        },
+        {
+          "view": "view_03",
+          "found": true,
+          "known_projection_rms_px": 0.6866396855780285,
+          "mean_pixel_offset_xy": [
+            -0.49853999041560826,
+            -0.4116164097093841
+          ],
+          "captured_range_truth_mae_m": 0.00011339138687403664
+        },
+        {
+          "view": "view_04",
+          "found": false
+        },
+        {
+          "view": "view_05",
+          "found": false
+        },
+        {
+          "view": "view_06",
+          "found": true,
+          "known_projection_rms_px": 0.7070481432742215,
+          "mean_pixel_offset_xy": [
+            -0.5174956772190277,
+            -0.40776610197062585
+          ],
+          "captured_range_truth_mae_m": 0.00024108117849180055
+        },
+        {
+          "view": "view_07",
+          "found": true,
+          "known_projection_rms_px": 0.715828434381233,
+          "mean_pixel_offset_xy": [
+            -0.5087980403992666,
+            -0.45559544294795223
+          ],
+          "captured_range_truth_mae_m": 0.00023563770111464008
+        },
+        {
+          "view": "view_08",
+          "found": false
+        },
+        {
+          "view": "view_09",
+          "found": true,
+          "known_projection_rms_px": 0.6878181714572841,
+          "mean_pixel_offset_xy": [
+            -0.45855308544869744,
+            -0.47523423231919776
+          ],
+          "captured_range_truth_mae_m": 8.420953110778502e-05
+        },
+        {
+          "view": "view_10",
+          "found": true,
+          "known_projection_rms_px": 0.6984250942139357,
+          "mean_pixel_offset_xy": [
+            -0.4453888981281253,
+            -0.49302399667432756
+          ],
+          "captured_range_truth_mae_m": 0.0001304341814938819
+        },
+        {
+          "view": "view_11",
+          "found": true,
+          "known_projection_rms_px": 0.6933595511315767,
+          "mean_pixel_offset_xy": [
+            -0.46397793327464804,
+            -0.48632145822269074
+          ],
+          "captured_range_truth_mae_m": 0.00017737385353001333
+        },
+        {
+          "view": "view_12",
+          "found": true,
+          "known_projection_rms_px": 0.6575216501009403,
+          "mean_pixel_offset_xy": [
+            -0.4023729459210791,
+            -0.48152502991248375
+          ],
+          "captured_range_truth_mae_m": 0.00010915281432976742
+        },
+        {
+          "view": "view_13",
+          "found": true,
+          "known_projection_rms_px": 0.6523637637342421,
+          "mean_pixel_offset_xy": [
+            -0.3832794822405098,
+            -0.4988426207636244
+          ],
+          "captured_range_truth_mae_m": 0.00010230479670081394
+        },
+        {
+          "view": "view_14",
+          "found": false
+        },
+        {
+          "view": "view_15",
+          "found": true,
+          "known_projection_rms_px": 0.7573394326866365,
+          "mean_pixel_offset_xy": [
+            -0.5418589341924358,
+            -0.4785812180251213
+          ],
+          "captured_range_truth_mae_m": 0.00011588644816619266
+        },
+        {
+          "view": "view_16",
+          "found": true,
+          "known_projection_rms_px": 0.729759109062842,
+          "mean_pixel_offset_xy": [
+            -0.40103235071679333,
+            -0.5787103702770962
+          ],
+          "captured_range_truth_mae_m": 0.00011170979187197433
+        },
+        {
+          "view": "view_17",
+          "found": false
+        },
+        {
+          "view": "view_18",
+          "found": true,
+          "known_projection_rms_px": 0.7186017434829876,
+          "mean_pixel_offset_xy": [
+            -0.5116904118127986,
+            -0.467325682639256
+          ],
+          "captured_range_truth_mae_m": 0.0001504926077731384
+        },
+        {
+          "view": "view_19",
+          "found": true,
+          "known_projection_rms_px": 0.739492810227112,
+          "mean_pixel_offset_xy": [
+            -0.5432366144927182,
+            -0.4656949961858569
+          ],
+          "captured_range_truth_mae_m": 0.0001548720790415833
+        },
+        {
+          "view": "view_20",
+          "found": true,
+          "known_projection_rms_px": 0.7225905291787901,
+          "mean_pixel_offset_xy": [
+            -0.500910138847968,
+            -0.4867132659953231
+          ],
+          "captured_range_truth_mae_m": 7.011867763722172e-05
+        },
+        {
+          "view": "view_21",
+          "found": true,
+          "known_projection_rms_px": 0.7392876655662884,
+          "mean_pixel_offset_xy": [
+            -0.5663725584718059,
+            -0.4293066150397443
+          ],
+          "captured_range_truth_mae_m": 0.00015590893368909814
+        },
+        {
+          "view": "view_22",
+          "found": true,
+          "known_projection_rms_px": 0.7177475281945522,
+          "mean_pixel_offset_xy": [
+            -0.4637896238647088,
+            -0.4984518645155615
+          ],
+          "captured_range_truth_mae_m": 0.00014502153920354017
+        },
+        {
+          "view": "view_23",
+          "found": true,
+          "known_projection_rms_px": 0.6491430370865193,
+          "mean_pixel_offset_xy": [
+            -0.451406040892486,
+            -0.4282454753553311
+          ],
+          "captured_range_truth_mae_m": 0.0001643590975793836
+        }
+      ],
+      "fit_status": "fitted",
+      "train_rms_px": 0.17855222113279506,
+      "max_holdout_corner_rms_px": 0.2527007460594177,
+      "focal_relative_error_xy": [
+        -0.005811611388451765,
+        -0.007008819039646119
+      ],
+      "image_coverage_fraction": 0.5416666666666666,
+      "quality_warnings": [],
+      "mean_length_absolute_relative_error": 0.00622080191210273,
+      "known_k_mean_length_absolute_relative_error": 0.0008646965777078059
+    },
+    {
+      "light": "scene",
+      "method": "known_restore",
+      "found": 3,
+      "total": 24,
+      "detection_details": [
+        {
+          "view": "view_00",
+          "found": false
+        },
+        {
+          "view": "view_01",
+          "found": false
+        },
+        {
+          "view": "view_02",
+          "found": false
+        },
+        {
+          "view": "view_03",
+          "found": false
+        },
+        {
+          "view": "view_04",
+          "found": false
+        },
+        {
+          "view": "view_05",
+          "found": false
+        },
+        {
+          "view": "view_06",
+          "found": false
+        },
+        {
+          "view": "view_07",
+          "found": true,
+          "known_projection_rms_px": 0.7080863332969836,
+          "mean_pixel_offset_xy": [
+            -0.5042825691174379,
+            -0.46396940987141866
+          ],
+          "captured_range_truth_mae_m": 0.00014190521572747476
+        },
+        {
+          "view": "view_08",
+          "found": false
+        },
+        {
+          "view": "view_09",
+          "found": true,
+          "known_projection_rms_px": 0.6803620526413068,
+          "mean_pixel_offset_xy": [
+            -0.4854498094431997,
+            -0.44934642510891126
+          ],
+          "captured_range_truth_mae_m": 7.033988177946583e-05
+        },
+        {
+          "view": "view_10",
+          "found": false
+        },
+        {
+          "view": "view_11",
+          "found": false
+        },
+        {
+          "view": "view_12",
+          "found": false
+        },
+        {
+          "view": "view_13",
+          "found": false
+        },
+        {
+          "view": "view_14",
+          "found": false
+        },
+        {
+          "view": "view_15",
+          "found": true,
+          "known_projection_rms_px": 0.708520993330916,
+          "mean_pixel_offset_xy": [
+            -0.4880298823622853,
+            -0.4886030635247958
+          ],
+          "captured_range_truth_mae_m": 0.00010348752796283276
+        },
+        {
+          "view": "view_16",
+          "found": false
+        },
+        {
+          "view": "view_17",
+          "found": false
+        },
+        {
+          "view": "view_18",
+          "found": false
+        },
+        {
+          "view": "view_19",
+          "found": false
+        },
+        {
+          "view": "view_20",
+          "found": false
+        },
+        {
+          "view": "view_21",
+          "found": false
+        },
+        {
+          "view": "view_22",
+          "found": false
+        },
+        {
+          "view": "view_23",
+          "found": false
+        }
+      ],
+      "fit_status": "insufficient_views"
+    },
+    {
+      "light": "scene",
+      "method": "known_preview",
+      "found": 5,
+      "total": 24,
+      "detection_details": [
+        {
+          "view": "view_00",
+          "found": false
+        },
+        {
+          "view": "view_01",
+          "found": false
+        },
+        {
+          "view": "view_02",
+          "found": false
+        },
+        {
+          "view": "view_03",
+          "found": true,
+          "known_projection_rms_px": 0.6824090384701564,
+          "mean_pixel_offset_xy": [
+            -0.4890549575922576,
+            -0.4491152370431877
+          ],
+          "captured_range_truth_mae_m": 7.502835022210402e-05
+        },
+        {
+          "view": "view_04",
+          "found": false
+        },
+        {
+          "view": "view_05",
+          "found": false
+        },
+        {
+          "view": "view_06",
+          "found": false
+        },
+        {
+          "view": "view_07",
+          "found": true,
+          "known_projection_rms_px": 0.708711816537155,
+          "mean_pixel_offset_xy": [
+            -0.5120922434157597,
+            -0.46453539791757026
+          ],
+          "captured_range_truth_mae_m": 0.00015710439650898047
+        },
+        {
+          "view": "view_08",
+          "found": false
+        },
+        {
+          "view": "view_09",
+          "found": true,
+          "known_projection_rms_px": 0.6545643999223878,
+          "mean_pixel_offset_xy": [
+            -0.46391372410248793,
+            -0.44211192238719543
+          ],
+          "captured_range_truth_mae_m": 5.733132210559525e-05
+        },
+        {
+          "view": "view_10",
+          "found": false
+        },
+        {
+          "view": "view_11",
+          "found": false
+        },
+        {
+          "view": "view_12",
+          "found": false
+        },
+        {
+          "view": "view_13",
+          "found": false
+        },
+        {
+          "view": "view_14",
+          "found": false
+        },
+        {
+          "view": "view_15",
+          "found": true,
+          "known_projection_rms_px": 0.7126041331138027,
+          "mean_pixel_offset_xy": [
+            -0.4992931292517529,
+            -0.485215329782753
+          ],
+          "captured_range_truth_mae_m": 8.85319117913551e-05
+        },
+        {
+          "view": "view_16",
+          "found": false
+        },
+        {
+          "view": "view_17",
+          "found": false
+        },
+        {
+          "view": "view_18",
+          "found": false
+        },
+        {
+          "view": "view_19",
+          "found": false
+        },
+        {
+          "view": "view_20",
+          "found": false
+        },
+        {
+          "view": "view_21",
+          "found": true,
+          "known_projection_rms_px": 0.7288593429358468,
+          "mean_pixel_offset_xy": [
+            -0.5302236394722399,
+            -0.4808078538273601
+          ],
+          "captured_range_truth_mae_m": 8.501677857448421e-05
+        },
+        {
+          "view": "view_22",
+          "found": false
+        },
+        {
+          "view": "view_23",
+          "found": false
+        }
+      ],
+      "fit_status": "insufficient_views"
+    },
+    {
+      "light": "scene",
+      "method": "reference",
+      "found": 2,
+      "total": 24,
+      "detection_details": [
+        {
+          "view": "view_00",
+          "found": false
+        },
+        {
+          "view": "view_01",
+          "found": false
+        },
+        {
+          "view": "view_02",
+          "found": false
+        },
+        {
+          "view": "view_03",
+          "found": false
+        },
+        {
+          "view": "view_04",
+          "found": false
+        },
+        {
+          "view": "view_05",
+          "found": false
+        },
+        {
+          "view": "view_06",
+          "found": false
+        },
+        {
+          "view": "view_07",
+          "found": false
+        },
+        {
+          "view": "view_08",
+          "found": false
+        },
+        {
+          "view": "view_09",
+          "found": true,
+          "known_projection_rms_px": 0.6616989224078481,
+          "mean_pixel_offset_xy": [
+            -0.4614324754588247,
+            -0.44827294104134763
+          ],
+          "captured_range_truth_mae_m": 6.595392023545705e-05
+        },
+        {
+          "view": "view_10",
+          "found": false
+        },
+        {
+          "view": "view_11",
+          "found": false
+        },
+        {
+          "view": "view_12",
+          "found": false
+        },
+        {
+          "view": "view_13",
+          "found": false
+        },
+        {
+          "view": "view_14",
+          "found": false
+        },
+        {
+          "view": "view_15",
+          "found": true,
+          "known_projection_rms_px": 0.6952522403405509,
+          "mean_pixel_offset_xy": [
+            -0.487667344836967,
+            -0.47116247955398416
+          ],
+          "captured_range_truth_mae_m": 8.10774291129174e-05
+        },
+        {
+          "view": "view_16",
+          "found": false
+        },
+        {
+          "view": "view_17",
+          "found": false
+        },
+        {
+          "view": "view_18",
+          "found": false
+        },
+        {
+          "view": "view_19",
+          "found": false
+        },
+        {
+          "view": "view_20",
+          "found": false
+        },
+        {
+          "view": "view_21",
+          "found": false
+        },
+        {
+          "view": "view_22",
+          "found": false
+        },
+        {
+          "view": "view_23",
+          "found": false
+        }
+      ],
+      "fit_status": "insufficient_views"
+    },
+    {
+      "light": "medium",
+      "method": "raw",
+      "found": 13,
+      "total": 24,
+      "detection_details": [
+        {
+          "view": "view_00",
+          "found": false
+        },
+        {
+          "view": "view_01",
+          "found": false
+        },
+        {
+          "view": "view_02",
+          "found": false
+        },
+        {
+          "view": "view_03",
+          "found": true,
+          "known_projection_rms_px": 0.7319736577977899,
+          "mean_pixel_offset_xy": [
+            -0.525553415889422,
+            -0.4848046969498717
+          ],
+          "captured_range_truth_mae_m": 6.974823735235292e-05
+        },
+        {
+          "view": "view_04",
+          "found": false
+        },
+        {
+          "view": "view_05",
+          "found": false
+        },
+        {
+          "view": "view_06",
+          "found": true,
+          "known_projection_rms_px": 0.7492852135916835,
+          "mean_pixel_offset_xy": [
+            -0.546933272162604,
+            -0.45001542832334573
+          ],
+          "captured_range_truth_mae_m": 0.0002530158713212193
+        },
+        {
+          "view": "view_07",
+          "found": true,
+          "known_projection_rms_px": 0.7304319740697057,
+          "mean_pixel_offset_xy": [
+            -0.5357151094458522,
+            -0.4709596306830506
+          ],
+          "captured_range_truth_mae_m": 0.00015624081936432214
+        },
+        {
+          "view": "view_08",
+          "found": false
+        },
+        {
+          "view": "view_09",
+          "found": true,
+          "known_projection_rms_px": 0.6760990725163216,
+          "mean_pixel_offset_xy": [
+            -0.4330358690135122,
+            -0.5036572590752018
+          ],
+          "captured_range_truth_mae_m": 6.711261789322921e-05
+        },
+        {
+          "view": "view_10",
+          "found": true,
+          "known_projection_rms_px": 0.7085109391087293,
+          "mean_pixel_offset_xy": [
+            -0.4590545565844332,
+            -0.5044621544976783
+          ],
+          "captured_range_truth_mae_m": 8.970175255375969e-05
+        },
+        {
+          "view": "view_11",
+          "found": false
+        },
+        {
+          "view": "view_12",
+          "found": true,
+          "known_projection_rms_px": 0.6167927488792176,
+          "mean_pixel_offset_xy": [
+            -0.3920053051785299,
+            -0.4506675198755914
+          ],
+          "captured_range_truth_mae_m": 0.00011575652510736272
+        },
+        {
+          "view": "view_13",
+          "found": true,
+          "known_projection_rms_px": 0.5748883487171543,
+          "mean_pixel_offset_xy": [
+            -0.35461372771034483,
+            -0.41956572347448956
+          ],
+          "captured_range_truth_mae_m": 0.00010368984339063862
+        },
+        {
+          "view": "view_14",
+          "found": false
+        },
+        {
+          "view": "view_15",
+          "found": true,
+          "known_projection_rms_px": 0.706980436831516,
+          "mean_pixel_offset_xy": [
+            -0.4777222877803987,
+            -0.5021951124523855
+          ],
+          "captured_range_truth_mae_m": 8.649029408152124e-05
+        },
+        {
+          "view": "view_16",
+          "found": true,
+          "known_projection_rms_px": 0.6618062102572896,
+          "mean_pixel_offset_xy": [
+            -0.4454297754853119,
+            -0.45901604903324483
+          ],
+          "captured_range_truth_mae_m": 8.417814470629281e-05
+        },
+        {
+          "view": "view_17",
+          "found": false
+        },
+        {
+          "view": "view_18",
+          "found": true,
+          "known_projection_rms_px": 0.7757077982706246,
+          "mean_pixel_offset_xy": [
+            -0.5755699193721158,
+            -0.4864926996929308
+          ],
+          "captured_range_truth_mae_m": 0.0001653921398302264
+        },
+        {
+          "view": "view_19",
+          "found": true,
+          "known_projection_rms_px": 0.7058637659425222,
+          "mean_pixel_offset_xy": [
+            -0.5096085039603109,
+            -0.4709649298157759
+          ],
+          "captured_range_truth_mae_m": 0.00011755424991855618
+        },
+        {
+          "view": "view_20",
+          "found": false
+        },
+        {
+          "view": "view_21",
+          "found": true,
+          "known_projection_rms_px": 0.7506195575084055,
+          "mean_pixel_offset_xy": [
+            -0.5254188163385594,
+            -0.5169268203891367
+          ],
+          "captured_range_truth_mae_m": 8.920174815065014e-05
+        },
+        {
+          "view": "view_22",
+          "found": true,
+          "known_projection_rms_px": 0.7474321256964849,
+          "mean_pixel_offset_xy": [
+            -0.46980215189566943,
+            -0.5387531521313023
+          ],
+          "captured_range_truth_mae_m": 0.00016417893546302227
+        },
+        {
+          "view": "view_23",
+          "found": false
+        }
+      ],
+      "fit_status": "fitted",
+      "train_rms_px": 0.13286406536520443,
+      "max_holdout_corner_rms_px": 0.14476995170116425,
+      "focal_relative_error_xy": [
+        -0.001430176501896363,
+        -0.0022599875488278354
+      ],
+      "image_coverage_fraction": 0.5,
+      "quality_warnings": [],
+      "mean_length_absolute_relative_error": 0.0013228836270941524,
+      "known_k_mean_length_absolute_relative_error": 0.001343719513299402
+    },
+    {
+      "light": "medium",
+      "method": "clahe_gray",
+      "found": 21,
+      "total": 24,
+      "detection_details": [
+        {
+          "view": "view_00",
+          "found": true,
+          "known_projection_rms_px": 0.6439152150099464,
+          "mean_pixel_offset_xy": [
+            -0.4379661437926998,
+            -0.4326256763084952
+          ],
+          "captured_range_truth_mae_m": 0.00014502594372928636
+        },
+        {
+          "view": "view_01",
+          "found": true,
+          "known_projection_rms_px": 0.6595941030444465,
+          "mean_pixel_offset_xy": [
+            -0.43440839371350576,
+            -0.42742124169990797
+          ],
+          "captured_range_truth_mae_m": 0.00019482957798429754
+        },
+        {
+          "view": "view_02",
+          "found": false
+        },
+        {
+          "view": "view_03",
+          "found": true,
+          "known_projection_rms_px": 0.7379864898745994,
+          "mean_pixel_offset_xy": [
+            -0.5450473666272692,
+            -0.4553697157803477
+          ],
+          "captured_range_truth_mae_m": 8.632289863866224e-05
+        },
+        {
+          "view": "view_04",
+          "found": true,
+          "known_projection_rms_px": 0.6817238379798911,
+          "mean_pixel_offset_xy": [
+            -0.46697538203724825,
+            -0.4280390907788169
+          ],
+          "captured_range_truth_mae_m": 0.00029115555466640306
+        },
+        {
+          "view": "view_05",
+          "found": false
+        },
+        {
+          "view": "view_06",
+          "found": true,
+          "known_projection_rms_px": 0.745375773418931,
+          "mean_pixel_offset_xy": [
+            -0.5033400420917128,
+            -0.4620489614903018
+          ],
+          "captured_range_truth_mae_m": 0.0002368997141100697
+        },
+        {
+          "view": "view_07",
+          "found": true,
+          "known_projection_rms_px": 0.7297972404998487,
+          "mean_pixel_offset_xy": [
+            -0.5289532053298222,
+            -0.4639004627504696
+          ],
+          "captured_range_truth_mae_m": 0.00018405515569035552
+        },
+        {
+          "view": "view_08",
+          "found": true,
+          "known_projection_rms_px": 0.6897377963919299,
+          "mean_pixel_offset_xy": [
+            -0.4885369134021689,
+            -0.4480494021109846
+          ],
+          "captured_range_truth_mae_m": 6.696181020746814e-05
+        },
+        {
+          "view": "view_09",
+          "found": true,
+          "known_projection_rms_px": 0.6555581586804521,
+          "mean_pixel_offset_xy": [
+            -0.4028780027121523,
+            -0.49732330747834125
+          ],
+          "captured_range_truth_mae_m": 7.921950644007786e-05
+        },
+        {
+          "view": "view_10",
+          "found": true,
+          "known_projection_rms_px": 0.7388088033182704,
+          "mean_pixel_offset_xy": [
+            -0.46075958497708364,
+            -0.515932242749993
+          ],
+          "captured_range_truth_mae_m": 0.00011240881060860499
+        },
+        {
+          "view": "view_11",
+          "found": true,
+          "known_projection_rms_px": 0.7024270489246627,
+          "mean_pixel_offset_xy": [
+            -0.48212035089979266,
+            -0.4861657620602197
+          ],
+          "captured_range_truth_mae_m": 0.00016863362236309968
+        },
+        {
+          "view": "view_12",
+          "found": true,
+          "known_projection_rms_px": 0.602877774236691,
+          "mean_pixel_offset_xy": [
+            -0.37066292168786147,
+            -0.4308056627792372
+          ],
+          "captured_range_truth_mae_m": 0.00013660130901750045
+        },
+        {
+          "view": "view_13",
+          "found": true,
+          "known_projection_rms_px": 0.6126532996692957,
+          "mean_pixel_offset_xy": [
+            -0.3525275121612997,
+            -0.4484760424849062
+          ],
+          "captured_range_truth_mae_m": 0.00012383004682673353
+        },
+        {
+          "view": "view_14",
+          "found": false
+        },
+        {
+          "view": "view_15",
+          "found": true,
+          "known_projection_rms_px": 0.694966335033921,
+          "mean_pixel_offset_xy": [
+            -0.47367107928430496,
+            -0.4695288001287093
+          ],
+          "captured_range_truth_mae_m": 0.00010737769156133604
+        },
+        {
+          "view": "view_16",
+          "found": true,
+          "known_projection_rms_px": 0.6709598442907336,
+          "mean_pixel_offset_xy": [
+            -0.4085939284077656,
+            -0.47901890864334323
+          ],
+          "captured_range_truth_mae_m": 0.00011001054626758455
+        },
+        {
+          "view": "view_17",
+          "found": true,
+          "known_projection_rms_px": 0.7040044404407115,
+          "mean_pixel_offset_xy": [
+            -0.4711596640363364,
+            -0.4763454385253664
+          ],
+          "captured_range_truth_mae_m": 0.00021405397673648598
+        },
+        {
+          "view": "view_18",
+          "found": true,
+          "known_projection_rms_px": 0.738999593940386,
+          "mean_pixel_offset_xy": [
+            -0.5272300756221158,
+            -0.47605554668909683
+          ],
+          "captured_range_truth_mae_m": 0.00014597839688801557
+        },
+        {
+          "view": "view_19",
+          "found": true,
+          "known_projection_rms_px": 0.7131540960689066,
+          "mean_pixel_offset_xy": [
+            -0.5031613830112368,
+            -0.4764490516329055
+          ],
+          "captured_range_truth_mae_m": 0.00016936863457443104
+        },
+        {
+          "view": "view_20",
+          "found": true,
+          "known_projection_rms_px": 0.7509175301300994,
+          "mean_pixel_offset_xy": [
+            -0.5143011391011508,
+            -0.5289795465581124
+          ],
+          "captured_range_truth_mae_m": 4.995174525992654e-05
+        },
+        {
+          "view": "view_21",
+          "found": true,
+          "known_projection_rms_px": 0.7256492302708991,
+          "mean_pixel_offset_xy": [
+            -0.530299085707049,
+            -0.4624190350158728
+          ],
+          "captured_range_truth_mae_m": 0.000118711918650351
+        },
+        {
+          "view": "view_22",
+          "found": true,
+          "known_projection_rms_px": 0.7471556608395769,
+          "mean_pixel_offset_xy": [
+            -0.44243692656291483,
+            -0.5490847651774539
+          ],
+          "captured_range_truth_mae_m": 0.00021935780281841696
+        },
+        {
+          "view": "view_23",
+          "found": true,
+          "known_projection_rms_px": 0.6928207248864654,
+          "mean_pixel_offset_xy": [
+            -0.4796421474824744,
+            -0.47964216318085195
+          ],
+          "captured_range_truth_mae_m": 0.00011989058422597117
+        }
+      ],
+      "fit_status": "fitted",
+      "train_rms_px": 0.17145213717056498,
+      "max_holdout_corner_rms_px": 0.19219405949115753,
+      "focal_relative_error_xy": [
+        -0.003986531493867518,
+        -0.0056791325242029345
+      ],
+      "image_coverage_fraction": 0.5208333333333334,
+      "quality_warnings": [],
+      "mean_length_absolute_relative_error": 0.0037675916693338217,
+      "known_k_mean_length_absolute_relative_error": 0.0015098385340275994
+    },
+    {
+      "light": "medium",
+      "method": "known_restore",
+      "found": 12,
+      "total": 24,
+      "detection_details": [
+        {
+          "view": "view_00",
+          "found": false
+        },
+        {
+          "view": "view_01",
+          "found": false
+        },
+        {
+          "view": "view_02",
+          "found": false
+        },
+        {
+          "view": "view_03",
+          "found": true,
+          "known_projection_rms_px": 0.7258775960607405,
+          "mean_pixel_offset_xy": [
+            -0.5222707982498096,
+            -0.48033620295844376
+          ],
+          "captured_range_truth_mae_m": 6.767064998911924e-05
+        },
+        {
+          "view": "view_04",
+          "found": false
+        },
+        {
+          "view": "view_05",
+          "found": false
+        },
+        {
+          "view": "view_06",
+          "found": true,
+          "known_projection_rms_px": 0.7446370095650944,
+          "mean_pixel_offset_xy": [
+            -0.5426026017705323,
+            -0.45936652288714785
+          ],
+          "captured_range_truth_mae_m": 0.0002243067033519582
+        },
+        {
+          "view": "view_07",
+          "found": true,
+          "known_projection_rms_px": 0.7355703907459572,
+          "mean_pixel_offset_xy": [
+            -0.5372048193706207,
+            -0.47810046139413276
+          ],
+          "captured_range_truth_mae_m": 0.00013719548928622002
+        },
+        {
+          "view": "view_08",
+          "found": false
+        },
+        {
+          "view": "view_09",
+          "found": true,
+          "known_projection_rms_px": 0.685454059208138,
+          "mean_pixel_offset_xy": [
+            -0.4329347088934312,
+            -0.5144748928100108
+          ],
+          "captured_range_truth_mae_m": 6.868741048202224e-05
+        },
+        {
+          "view": "view_10",
+          "found": true,
+          "known_projection_rms_px": 0.7057809453216929,
+          "mean_pixel_offset_xy": [
+            -0.4570799562516786,
+            -0.4994329706507454
+          ],
+          "captured_range_truth_mae_m": 9.649346849946759e-05
+        },
+        {
+          "view": "view_11",
+          "found": false
+        },
+        {
+          "view": "view_12",
+          "found": true,
+          "known_projection_rms_px": 0.6078033498429957,
+          "mean_pixel_offset_xy": [
+            -0.3846642735035444,
+            -0.44753551213542936
+          ],
+          "captured_range_truth_mae_m": 0.00011659685494668103
+        },
+        {
+          "view": "view_13",
+          "found": true,
+          "known_projection_rms_px": 0.5752506902781357,
+          "mean_pixel_offset_xy": [
+            -0.3451821006487129,
+            -0.41293507320141376
+          ],
+          "captured_range_truth_mae_m": 0.00012386849050918493
+        },
+        {
+          "view": "view_14",
+          "found": false
+        },
+        {
+          "view": "view_15",
+          "found": true,
+          "known_projection_rms_px": 0.6994301249755969,
+          "mean_pixel_offset_xy": [
+            -0.46997336606815915,
+            -0.4959356180947466
+          ],
+          "captured_range_truth_mae_m": 9.770661098259155e-05
+        },
+        {
+          "view": "view_16",
+          "found": true,
+          "known_projection_rms_px": 0.6628618848835375,
+          "mean_pixel_offset_xy": [
+            -0.4398911176257922,
+            -0.46424529255899716
+          ],
+          "captured_range_truth_mae_m": 9.03023248753539e-05
+        },
+        {
+          "view": "view_17",
+          "found": false
+        },
+        {
+          "view": "view_18",
+          "found": true,
+          "known_projection_rms_px": 0.7682442990254312,
+          "mean_pixel_offset_xy": [
+            -0.5819283132884931,
+            -0.47157497282299443
+          ],
+          "captured_range_truth_mae_m": 0.0001732524080343309
+        },
+        {
+          "view": "view_19",
+          "found": true,
+          "known_projection_rms_px": 0.7017542484751204,
+          "mean_pixel_offset_xy": [
+            -0.50540499014376,
+            -0.4696487179740514
+          ],
+          "captured_range_truth_mae_m": 0.00011416562784762926
+        },
+        {
+          "view": "view_20",
+          "found": false
+        },
+        {
+          "view": "view_21",
+          "found": true,
+          "known_projection_rms_px": 0.750475841791589,
+          "mean_pixel_offset_xy": [
+            -0.5247703178034031,
+            -0.5178988617664515
+          ],
+          "captured_range_truth_mae_m": 8.800256735694393e-05
+        },
+        {
+          "view": "view_22",
+          "found": false
+        },
+        {
+          "view": "view_23",
+          "found": false
+        }
+      ],
+      "fit_status": "fitted",
+      "train_rms_px": 0.12313747667465479,
+      "max_holdout_corner_rms_px": 0.12943673133850098,
+      "focal_relative_error_xy": [
+        -0.0032435670396649963,
+        -0.004084394136743108
+      ],
+      "image_coverage_fraction": 0.5,
+      "quality_warnings": [],
+      "mean_length_absolute_relative_error": 0.0026925040806183354,
+      "known_k_mean_length_absolute_relative_error": 0.0012626401727568876
+    },
+    {
+      "light": "medium",
+      "method": "known_preview",
+      "found": 15,
+      "total": 24,
+      "detection_details": [
+        {
+          "view": "view_00",
+          "found": false
+        },
+        {
+          "view": "view_01",
+          "found": true,
+          "known_projection_rms_px": 0.6335305353738201,
+          "mean_pixel_offset_xy": [
+            -0.4148573638017581,
+            -0.4349370430236927
+          ],
+          "captured_range_truth_mae_m": 0.00018150935988530618
+        },
+        {
+          "view": "view_02",
+          "found": false
+        },
+        {
+          "view": "view_03",
+          "found": true,
+          "known_projection_rms_px": 0.7234036555436503,
+          "mean_pixel_offset_xy": [
+            -0.5262943148694567,
+            -0.4779561144348616
+          ],
+          "captured_range_truth_mae_m": 5.978249227111481e-05
+        },
+        {
+          "view": "view_04",
+          "found": false
+        },
+        {
+          "view": "view_05",
+          "found": false
+        },
+        {
+          "view": "view_06",
+          "found": true,
+          "known_projection_rms_px": 0.761027128086143,
+          "mean_pixel_offset_xy": [
+            -0.5597907799389351,
+            -0.4683327568823735
+          ],
+          "captured_range_truth_mae_m": 0.00022330434578835708
+        },
+        {
+          "view": "view_07",
+          "found": true,
+          "known_projection_rms_px": 0.738873330447313,
+          "mean_pixel_offset_xy": [
+            -0.5330306928515235,
+            -0.4895016025254985
+          ],
+          "captured_range_truth_mae_m": 0.0001429950459759984
+        },
+        {
+          "view": "view_08",
+          "found": true,
+          "known_projection_rms_px": 0.7196480356256655,
+          "mean_pixel_offset_xy": [
+            -0.5287104793020532,
+            -0.4565115309268122
+          ],
+          "captured_range_truth_mae_m": 4.705091654797242e-05
+        },
+        {
+          "view": "view_09",
+          "found": true,
+          "known_projection_rms_px": 0.6623461242206575,
+          "mean_pixel_offset_xy": [
+            -0.4277218544374127,
+            -0.492807129771093
+          ],
+          "captured_range_truth_mae_m": 6.69070653280915e-05
+        },
+        {
+          "view": "view_10",
+          "found": true,
+          "known_projection_rms_px": 0.6958728236271028,
+          "mean_pixel_offset_xy": [
+            -0.45228276251252925,
+            -0.4938129325828924
+          ],
+          "captured_range_truth_mae_m": 8.947403547289714e-05
+        },
+        {
+          "view": "view_11",
+          "found": false
+        },
+        {
+          "view": "view_12",
+          "found": true,
+          "known_projection_rms_px": 0.618805583795583,
+          "mean_pixel_offset_xy": [
+            -0.4019403309941404,
+            -0.4525324829832303
+          ],
+          "captured_range_truth_mae_m": 9.359940803073037e-05
+        },
+        {
+          "view": "view_13",
+          "found": true,
+          "known_projection_rms_px": 0.5733854581363859,
+          "mean_pixel_offset_xy": [
+            -0.3650029850707326,
+            -0.40632815882243517
+          ],
+          "captured_range_truth_mae_m": 0.00011232455370110458
+        },
+        {
+          "view": "view_14",
+          "found": false
+        },
+        {
+          "view": "view_15",
+          "found": true,
+          "known_projection_rms_px": 0.7096055929497093,
+          "mean_pixel_offset_xy": [
+            -0.48852579300681653,
+            -0.49854197468021394
+          ],
+          "captured_range_truth_mae_m": 7.55601218028962e-05
+        },
+        {
+          "view": "view_16",
+          "found": true,
+          "known_projection_rms_px": 0.6662153194223186,
+          "mean_pixel_offset_xy": [
+            -0.4486745287224357,
+            -0.46537303009878306
+          ],
+          "captured_range_truth_mae_m": 8.008882685255429e-05
+        },
+        {
+          "view": "view_17",
+          "found": false
+        },
+        {
+          "view": "view_18",
+          "found": true,
+          "known_projection_rms_px": 0.7618894619264718,
+          "mean_pixel_offset_xy": [
+            -0.5685265753689329,
+            -0.480597579566701
+          ],
+          "captured_range_truth_mae_m": 0.00015943863761593886
+        },
+        {
+          "view": "view_19",
+          "found": true,
+          "known_projection_rms_px": 0.7095374380907683,
+          "mean_pixel_offset_xy": [
+            -0.5113310517033663,
+            -0.4771068749836
+          ],
+          "captured_range_truth_mae_m": 9.579401227696841e-05
+        },
+        {
+          "view": "view_20",
+          "found": false
+        },
+        {
+          "view": "view_21",
+          "found": true,
+          "known_projection_rms_px": 0.7415396632363509,
+          "mean_pixel_offset_xy": [
+            -0.5218095475849425,
+            -0.5106659131806587
+          ],
+          "captured_range_truth_mae_m": 8.667947953634377e-05
+        },
+        {
+          "view": "view_22",
+          "found": true,
+          "known_projection_rms_px": 0.7087625643800857,
+          "mean_pixel_offset_xy": [
+            -0.45587342061311736,
+            -0.5100403496681947
+          ],
+          "captured_range_truth_mae_m": 0.000132965113472712
+        },
+        {
+          "view": "view_23",
+          "found": false
+        }
+      ],
+      "fit_status": "fitted",
+      "train_rms_px": 0.12465445783034655,
+      "max_holdout_corner_rms_px": 0.14679338037967682,
+      "focal_relative_error_xy": [
+        -0.001243548320780774,
+        -0.0020590570934926333
+      ],
+      "image_coverage_fraction": 0.5416666666666666,
+      "quality_warnings": [],
+      "mean_length_absolute_relative_error": 0.001167430269365417,
+      "known_k_mean_length_absolute_relative_error": 0.001507416353350143
+    },
+    {
+      "light": "medium",
+      "method": "reference",
+      "found": 11,
+      "total": 24,
+      "detection_details": [
+        {
+          "view": "view_00",
+          "found": false
+        },
+        {
+          "view": "view_01",
+          "found": false
+        },
+        {
+          "view": "view_02",
+          "found": false
+        },
+        {
+          "view": "view_03",
+          "found": true,
+          "known_projection_rms_px": 0.7354273890524847,
+          "mean_pixel_offset_xy": [
+            -0.5325340293153479,
+            -0.48412963681894
+          ],
+          "captured_range_truth_mae_m": 7.46043696363737e-05
+        },
+        {
+          "view": "view_04",
+          "found": false
+        },
+        {
+          "view": "view_05",
+          "found": false
+        },
+        {
+          "view": "view_06",
+          "found": true,
+          "known_projection_rms_px": 0.7438396216293164,
+          "mean_pixel_offset_xy": [
+            -0.5391473337583795,
+            -0.45432066740031335
+          ],
+          "captured_range_truth_mae_m": 0.00021735449961844626
+        },
+        {
+          "view": "view_07",
+          "found": true,
+          "known_projection_rms_px": 0.7315799230376162,
+          "mean_pixel_offset_xy": [
+            -0.5355749546426115,
+            -0.4752919964961293
+          ],
+          "captured_range_truth_mae_m": 0.00014781021740139654
+        },
+        {
+          "view": "view_08",
+          "found": false
+        },
+        {
+          "view": "view_09",
+          "found": true,
+          "known_projection_rms_px": 0.6874022464219489,
+          "mean_pixel_offset_xy": [
+            -0.4373832110454856,
+            -0.51471069761506
+          ],
+          "captured_range_truth_mae_m": 6.356762816590712e-05
+        },
+        {
+          "view": "view_10",
+          "found": true,
+          "known_projection_rms_px": 0.7099492328161084,
+          "mean_pixel_offset_xy": [
+            -0.45676545565489035,
+            -0.50232309832725
+          ],
+          "captured_range_truth_mae_m": 9.946878913220165e-05
+        },
+        {
+          "view": "view_11",
+          "found": false
+        },
+        {
+          "view": "view_12",
+          "found": true,
+          "known_projection_rms_px": 0.6093054348043457,
+          "mean_pixel_offset_xy": [
+            -0.387663614549913,
+            -0.44260678198315795
+          ],
+          "captured_range_truth_mae_m": 0.00012164908026923305
+        },
+        {
+          "view": "view_13",
+          "found": false
+        },
+        {
+          "view": "view_14",
+          "found": false
+        },
+        {
+          "view": "view_15",
+          "found": true,
+          "known_projection_rms_px": 0.7084225000096058,
+          "mean_pixel_offset_xy": [
+            -0.4799266176595943,
+            -0.5001952220896106
+          ],
+          "captured_range_truth_mae_m": 9.276624709992005e-05
+        },
+        {
+          "view": "view_16",
+          "found": true,
+          "known_projection_rms_px": 0.6620892417275964,
+          "mean_pixel_offset_xy": [
+            -0.4441683822561452,
+            -0.4560398787406378
+          ],
+          "captured_range_truth_mae_m": 8.855281623393124e-05
+        },
+        {
+          "view": "view_17",
+          "found": false
+        },
+        {
+          "view": "view_18",
+          "found": true,
+          "known_projection_rms_px": 0.7761409232051397,
+          "mean_pixel_offset_xy": [
+            -0.5862177284360626,
+            -0.4774069385167155
+          ],
+          "captured_range_truth_mae_m": 0.00018564450699864391
+        },
+        {
+          "view": "view_19",
+          "found": true,
+          "known_projection_rms_px": 0.707332367402523,
+          "mean_pixel_offset_xy": [
+            -0.5049607898399405,
+            -0.48180375631317174
+          ],
+          "captured_range_truth_mae_m": 0.00010195971116917214
+        },
+        {
+          "view": "view_20",
+          "found": false
+        },
+        {
+          "view": "view_21",
+          "found": true,
+          "known_projection_rms_px": 0.7403177205743883,
+          "mean_pixel_offset_xy": [
+            -0.5123030394288371,
+            -0.5157469486533872
+          ],
+          "captured_range_truth_mae_m": 9.475100975764523e-05
+        },
+        {
+          "view": "view_22",
+          "found": false
+        },
+        {
+          "view": "view_23",
+          "found": false
+        }
+      ],
+      "fit_status": "insufficient_views"
+    }
+  ],
+  "matched_view_clahe_comparison": {
+    "views": [
+      "view_00",
+      "view_01",
+      "view_03",
+      "view_06",
+      "view_07",
+      "view_09",
+      "view_10",
+      "view_11",
+      "view_12",
+      "view_13",
+      "view_15",
+      "view_16",
+      "view_18",
+      "view_19",
+      "view_20",
+      "view_21",
+      "view_22",
+      "view_23"
+    ],
+    "scene": {
+      "train_rms_px": 0.17855222113279506,
+      "max_holdout_corner_rms_px": 0.2527007460594177,
+      "focal_relative_error_xy": [
+        -0.005811611388451765,
+        -0.007008819039646119
+      ]
+    },
+    "medium": {
+      "train_rms_px": 0.16543013713744037,
+      "max_holdout_corner_rms_px": 0.1910715401172638,
+      "focal_relative_error_xy": [
+        -0.0013525136984060548,
+        -0.002923841671384153
+      ]
+    }
+  },
+  "camera_truth": {
+    "model": "plumb_bob",
+    "resolution": [
+      640,
+      360
+    ],
+    "k": [
+      [
+        320.0,
+        0.0,
+        320.0
+      ],
+      [
+        0.0,
+        320.0,
+        180.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "d": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "limitations": [
+    "Ideal zero-distortion pinhole camera; no refractive camera housing.",
+    "Static session-only board, no scene source files saved or modified.",
+    "Known board pose is evaluation-only and must not drive the calibration fit.",
+    "Lighting effect measured in renderer, not physical underwater lamp radiometry.",
+    "Image detection rate across 24 designed poses is not a general camera calibration success rate.",
+    "Methods with different found views have different training/holdout data; use common-view comparison for lighting accuracy.",
+    "Range-based lengths use clean simulator range at detected corners, not noisy real depth.",
+    "All five distortion terms are fitted to a zero-distortion renderer, so fitted distortion is numerical/detection error.",
+    "Do not replace exact simulator CameraInfo by noisy fitted intrinsics."
+  ]
+}

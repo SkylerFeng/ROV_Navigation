@@ -1,0 +1,154 @@
+[
+  {
+    "event": "agent_tool_started",
+    "sim_time": 0.300000015,
+    "tool_id": 1,
+    "action": "scan",
+    "candidate_id": null,
+    "object_id": null,
+    "started_s": 0.300000015,
+    "observation_id": 1,
+    "position": null
+  },
+  {
+    "event": "decision",
+    "sim_time": 0.300000015,
+    "action": {
+      "task_id": "cc1b3baa6cb3",
+      "observation_id": 1,
+      "action": "scan",
+      "reason_code": "observe_unknown"
+    },
+    "map_snapshot": "diagnostics/00007_decision.npz",
+    "planner_feedback": {
+      "t": 0.2,
+      "state": "WAIT_TARGET",
+      "have_target": false,
+      "tracking_error": -1,
+      "goal_error": 2.22822,
+      "goal_occupancy": -2,
+      "tracking_recoveries": 0,
+      "local_target": [
+        0,
+        0,
+        0
+      ],
+      "observed_guide_valid": false,
+      "heading_paused": false,
+      "guide_time": -1,
+      "runtime_revision": "measured_guide_handoff_v11",
+      "observed_path": []
+    },
+    "tracking_feedback": {
+      "t": 0.06666667,
+      "mode": "SEMANTIC_STALE_ODOM",
+      "published_velocity": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "published_yaw_rate": 0.0
+    }
+  },
+  {
+    "event": "agent_tool_result",
+    "sim_time": 13.100000683,
+    "tool_id": 1,
+    "action": "scan",
+    "candidate_id": null,
+    "object_id": null,
+    "started_s": 0.300000015,
+    "observation_id": 1,
+    "position": null,
+    "status": "SUCCEEDED",
+    "reason": "target_observed",
+    "ended_s": 13.100000683,
+    "duration_s": 12.800000668
+  },
+  {
+    "event": "agent_tool_started",
+    "sim_time": 13.200000688,
+    "tool_id": 2,
+    "action": "approach",
+    "candidate_id": "approach_obj_003",
+    "object_id": "obj_003",
+    "started_s": 13.200000688,
+    "observation_id": 2,
+    "position": [
+      -2.325,
+      -0.5250000000000004,
+      1.0
+    ]
+  },
+  {
+    "event": "decision",
+    "sim_time": 13.200000688,
+    "action": {
+      "task_id": "cc1b3baa6cb3",
+      "observation_id": 2,
+      "action": "approach",
+      "object_id": "obj_003",
+      "candidate_id": "approach_obj_003",
+      "reason_code": "confirmed_target"
+    },
+    "map_snapshot": "diagnostics/00042_decision.npz",
+    "planner_feedback": {
+      "t": 13.1667,
+      "state": "WAIT_TARGET",
+      "have_target": false,
+      "tracking_error": -1,
+      "goal_error": 2.2413,
+      "goal_occupancy": -2,
+      "tracking_recoveries": 0,
+      "local_target": [
+        0,
+        0,
+        0
+      ],
+      "observed_guide_valid": false,
+      "heading_paused": false,
+      "guide_time": -1,
+      "runtime_revision": "measured_guide_handoff_v11",
+      "observed_path": []
+    },
+    "tracking_feedback": {
+      "t": 13.066667348,
+      "mode": "SEMANTIC_SCAN",
+      "published_velocity": [
+        0.00464019775390625,
+        0.0028817952144891026,
+        -0.000514984130859375
+      ],
+      "published_yaw_rate": -0.25
+    }
+  },
+  {
+    "event": "agent_tool_result",
+    "sim_time": 25.90000135,
+    "tool_id": 2,
+    "action": "approach",
+    "candidate_id": "approach_obj_003",
+    "object_id": "obj_003",
+    "started_s": 13.200000688,
+    "observation_id": 2,
+    "position": [
+      -2.325,
+      -0.5250000000000004,
+      1.0
+    ],
+    "status": "SUCCEEDED",
+    "reason": "visual_identity_range_heading_and_hold_verified",
+    "ended_s": 25.90000135,
+    "duration_s": 12.700000662
+  },
+  {
+    "event": "result",
+    "sim_time": 25.90000135,
+    "status": "SUCCEEDED",
+    "reason": "visual_identity_range_heading_and_hold_verified",
+    "policy": "rule",
+    "frames": 129,
+    "llm_calls": 0,
+    "simulation_seconds": 25.600001335
+  }
+]

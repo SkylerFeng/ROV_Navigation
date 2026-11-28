@@ -1,0 +1,27 @@
+{
+  "method": "calibrated_restore",
+  "detector_source": "raw",
+  "color_source": "raw",
+  "attenuation_rgb": [
+    0.054384104474432225,
+    0.0502327033342224,
+    0.05026394639647809
+  ],
+  "backscatter_rgb": [
+    0.0,
+    0.013931988603891488,
+    0.17351796367390884
+  ],
+  "veiling_rgb": [
+    0.0,
+    0.9999999999999997,
+    0.26193042958946033
+  ],
+  "restoration": {
+    "domain": "renderer_ldr",
+    "range_m": [
+      0.7167338728904724,
+      3.584275484085083
+    ]
+  }
+}

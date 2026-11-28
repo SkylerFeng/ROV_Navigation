@@ -1,0 +1,14 @@
+{
+  "run": "logs/rov_lighting_20261118/blue_navigation",
+  "status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "simulation_seconds": 25.600001335,
+  "path_length_m": 0.8110226087631863,
+  "stationary_turn_seconds": 15.000000782310963,
+  "total_yaw_travel_deg": 141.55117256746206,
+  "yaw_acceleration_p95_rad_s2": 0.22674450593478135,
+  "llm_calls": 0,
+  "recovery_attempts": 0,
+  "verification_failures": 0,
+  "definition": "stationary turn: measured 3D speed <0.03 m/s and yaw rate >3 deg/s; includes useful scanning/alignment, not all wasted time"
+}

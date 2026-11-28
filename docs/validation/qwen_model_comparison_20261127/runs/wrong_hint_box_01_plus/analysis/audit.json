@@ -1,0 +1,166 @@
+{
+  "target": {
+    "id": "YellowBox",
+    "category": "box",
+    "color": "yellow",
+    "position": [
+      -4.5,
+      0.7,
+      1.05
+    ],
+    "yaw": 0
+  },
+  "instruction": "请找到黄色方块，不要管子，距方块表面保持一米。",
+  "policy": "qwen",
+  "scene": "pool_platform_semantic_complex_wrong_hint_box",
+  "runtime_status": "FAILED",
+  "reason": "task_timeout",
+  "simulation_seconds": 420.23335525,
+  "frames": 2031,
+  "path_length_m": 12.549507281506681,
+  "actual_ego_updates": 17,
+  "contact_pairs": 1,
+  "contact_min_separation_m": 0.1234167218208313,
+  "max_contact_impulse_norm": 0,
+  "physics_mode": "hydrodynamics",
+  "component_model_file": "config/hydrodynamic_components/bluerov_mesh.json",
+  "target_initially_detected": false,
+  "actions": [
+    {
+      "sim_time": 1.900000099,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 1,
+      "action": "scan",
+      "reason_code": "scan_required_before_explore"
+    },
+    {
+      "sim_time": 18.300000954,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 3,
+      "action": "explore",
+      "candidate_id": "transfer_151_94",
+      "reason_code": "transit_to_unsearched_region"
+    },
+    {
+      "sim_time": 58.533336386,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 5,
+      "action": "explore",
+      "candidate_id": "frontier_176_96",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 75.100003916,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 7,
+      "action": "scan",
+      "reason_code": "scan_required"
+    },
+    {
+      "sim_time": 98.900005158,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 9,
+      "action": "explore",
+      "candidate_id": "frontier_200_96",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 126.300006587,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 11,
+      "action": "scan",
+      "reason_code": "scan_unconfirmed_target"
+    },
+    {
+      "sim_time": 151.30000789,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 13,
+      "action": "explore",
+      "candidate_id": "frontier_192_80",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 183.83334292,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 15,
+      "action": "scan",
+      "reason_code": "scan_unconfirmed_target"
+    },
+    {
+      "sim_time": 207.233344141,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 17,
+      "action": "explore",
+      "candidate_id": "transfer_154_81",
+      "reason_code": "transit_to_unsearched_region"
+    },
+    {
+      "sim_time": 235.900012303,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 19,
+      "action": "explore",
+      "candidate_id": "transfer_118_81",
+      "reason_code": "transit_to_unsearched_region"
+    },
+    {
+      "sim_time": 262.50001369,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 21,
+      "action": "explore",
+      "candidate_id": "frontier_80_120",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 313.43334968,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 24,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "reason_code": "target_visible"
+    },
+    {
+      "sim_time": 345.300018008,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 26,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "reason_code": "target_visible"
+    },
+    {
+      "sim_time": 377.300019677,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 28,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "reason_code": "target_visible"
+    },
+    {
+      "sim_time": 409.500021357,
+      "task_id": "6c9ce34ea906",
+      "observation_id": 30,
+      "action": "explore",
+      "candidate_id": "frontier_56_88",
+      "reason_code": "search_unseen_area"
+    }
+  ],
+  "target_surface_error_median_m": 0.0008485840400935252,
+  "target_surface_error_p95_m": 0.012091455301124113,
+  "llm_calls": 15,
+  "evidence_directory": "/home/ache/Coding/rov_navigation/logs/qwen_model_comparison_20261127/navigation/wrong_hint_box_01_plus",
+  "recorded_clock_valid": true,
+  "limitations": [
+    "single trial per scene; not a success-rate estimate",
+    "ideal range and true camera/robot pose",
+    "visible-surface centroid, not complete object reconstruction",
+    "fixture ground truth used offline only",
+    "horizontal surface distance is distance to rotated projected footprint; not optical range"
+  ],
+  "final_target_center_distance_xy_m": 1.8396299021688327,
+  "final_target_surface_distance_xy_m": 1.5757713385909724,
+  "offline_verified": false,
+  "exploration_verified": false,
+  "contact_evidence": "positive_separation_zero_impulse_only"
+}

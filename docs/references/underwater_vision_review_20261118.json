@@ -1,0 +1,33 @@
+{
+  "reviewed_date": "2026-11-18",
+  "previous_source_record": "underwater_vision_sources_20261116.json",
+  "papers": [
+    {
+      "id": "calibration",
+      "title": "Calibration Techniques for Accurate Measurements by Underwater Camera Systems",
+      "url": "https://mdpi-res.com/d_attachment/sensors/sensors-15-29831/article_deploy/sensors-15-29831.pdf",
+      "pdf_sha256": "99d413193cf2a2490c482af3fc4f52d80bb46ea1b97061460dece5440a3e1e61",
+      "reviewed_date": "2026-11-18",
+      "used_in_project": "复核覆盖视场、距离和独立长度验证要求；采用带留出验证的中心投影经验标定。",
+      "limitations": "未实现显式舱窗折射追迹，尚无真实水下标定采集。"
+    },
+    {
+      "id": "fusion",
+      "title": "Color Balance and Fusion for Underwater Image Enhancement",
+      "url": "https://research.dial.uclouvain.be/bitstreams/8de9f627-a15d-4c7d-8f9a-0f963a912416/download",
+      "pdf_sha256": "91ba2d545739d5042a0b4c8ad23ebbcfb7d335387cd9b36ad159061ce3b1ad3b",
+      "reviewed_date": "2026-11-18",
+      "used_in_project": "借鉴曝光与细节的多尺度融合，新增同像素 RGB 等比例亮度融合。",
+      "limitations": "为保护蓝色主导场景未照搬全图灰世界或自动红通道补偿，不是论文完整复现。"
+    },
+    {
+      "id": "sea_thru",
+      "title": "Sea-Thru: A Method for Removing Water From Underwater Images",
+      "url": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Akkaynak_Sea-Thru_A_Method_for_Removing_Water_From_Underwater_Images_CVPR_2019_paper.pdf",
+      "pdf_sha256": "c676a53a4969b84e5895dc6018c800388b6bf7ffded226b634d8d7d6cb75c54e",
+      "reviewed_date": "2026-11-18",
+      "used_in_project": "区分直接衰减和后向散射，以对齐 RGB 距离参考对拟合常系数并进行有界逆恢复。",
+      "limitations": "不是完整 Sea-thru；未实现暗像素散射、局部照明和距离相关衰减估计，不能宣称真实物性已辨识。"
+    }
+  ]
+}

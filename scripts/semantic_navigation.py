@@ -189,7 +189,7 @@ class SemanticNavigation(Node):
             if detection_audit:
                 directory=self.args.output/'diagnostics';directory.mkdir(exist_ok=True)
                 sensor='diagnostics/sensor_'+str(self.frames).zfill(6)+'.npz'
-                np.savez_compressed(self.args.output/sensor,rgb=rgb,depth=depth,k=k,cp=cp,cq=cq,sim_time=t)
+                np.savez_compressed(self.args.output/sensor,rgb=rgb,raw_rgb=raw_sensor_rgb,rectified_raw_rgb=raw_rgb,processed_rgb=processed_rgb,depth=depth,k=k,cp=cp,cq=cq,sim_time=t)
             else:sensor=None
             self.record('perception',{'sensor_snapshot':sensor,'vision':vision_meta,'detector_audit':detection_audit,'low_support_detections_rejected':rejected_support,'detections':found,'objects':self.memory.observe(t),'free_cells':int(self.grid.free.sum()),'occupied_cells':int(self.grid.occupied.sum()),'inspected_cells':int(self.grid.inspected.sum())})
             self.last_snapshot=t

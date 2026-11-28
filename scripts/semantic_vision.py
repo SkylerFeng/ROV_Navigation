@@ -12,12 +12,13 @@ ROOT = Path(__file__).resolve().parents[1]
 def load_vision(path=None):
     cfg = read_object(ROOT/'config/semantic/vision.json')
     if path: cfg = merge_known(cfg, read_object(path), 'vision')
-    if cfg['method'] not in ('none','white_balance','clahe','wb_clahe','fusion','range_restore','range_preserve','neutral_balance'):
+    if cfg['method'] not in ('none','white_balance','clahe','wb_clahe','fusion','range_restore','range_preserve','neutral_balance','calibrated_restore','luma_fusion'):
         raise ValueError('Unknown vision method')
     if cfg['detector_source'] not in ('raw','processed'):raise ValueError('Invalid detector_source')
     if cfg['color_source'] not in ('raw','processed_hsv'):
         raise ValueError('color_source must be raw or processed_hsv')
     if cfg['geometry'] not in ('auto','none'): raise ValueError('geometry must be auto or none')
+    if cfg['input_depth_type'] not in ('ray_range','optical_z'):raise ValueError('Invalid input_depth_type')
     for key in ('max_gain','clahe_clip','gamma','min_transmission','neutral_max_gain','preview_gamma','preview_max_gain'):
         x=cfg[key]
         if isinstance(x,bool) or not isinstance(x,(int,float)) or not np.isfinite(x) or x<=0: raise ValueError('Invalid '+key)
@@ -33,11 +34,25 @@ def load_vision(path=None):
     if neutral.shape!=(3,) or not np.isfinite(neutral).all() or (neutral<1/cfg['neutral_max_gain']).any() or (neutral>cfg['neutral_max_gain']).any():
         raise ValueError('neutral_gain_rgb exceeds bounded calibration gains')
     cfg['neutral_gain_rgb']=neutral.tolist()
+    options=cfg['restoration']
+    if options['domain'] not in ('renderer_ldr','srgb_linear'):raise ValueError('Invalid restoration domain')
+    bounds=np.asarray(options['range_m'],float)
+    if bounds.shape!=(2,) or not np.isfinite(bounds).all() or not 0<bounds[0]<bounds[1]<=100:raise ValueError('Invalid restoration range')
+    for key,low,high in (('blend',0,1),('edge_guard_m',0,1),('edge_guard_relative',0,1),('support_fade_px',0,10),('negative_tolerance',0,.05),('transmission_fade',.001,1)):
+        x=options[key]
+        if isinstance(x,bool) or not isinstance(x,(int,float)) or not np.isfinite(x) or not low<=x<=high:raise ValueError('Invalid restoration '+key)
+    if type(options['edge_guard_px']) is not int or not 0<=options['edge_guard_px']<=3:raise ValueError('Invalid depth edge radius')
+    f=cfg['luma_fusion']
+    if type(f['levels']) is not int or not 0<=f['levels']<=5:raise ValueError('Invalid fusion levels')
+    for key,low,high in (('sigma_px',.3,5),('detail_strength',0,1)):
+        x=f[key]
+        if isinstance(x,bool) or not isinstance(x,(int,float)) or not np.isfinite(x) or not low<=x<=high:raise ValueError('Invalid fusion '+key)
     if cfg['calibration'] is not None:
         cal=cfg['calibration']
         if not isinstance(cal,dict) or not {'k','d','resolution','model'}<=set(cal):raise ValueError('Calibration requires k,d,resolution,model')
         k=np.asarray(cal['k'],float);d=np.asarray(cal['d'],float)
         if k.shape!=(3,3) or not np.isfinite(k).all() or d.shape not in ((4,),(5,),(8,),(12,),(14,)) or not np.isfinite(d).all():raise ValueError('Invalid calibration')
+        if k[0,0]<=0 or k[1,1]<=0 or abs(k[0,1])>1e-8 or not np.allclose(k[2],[0,0,1]):raise ValueError('Invalid calibration intrinsics')
         if cal['model'] not in ('plumb_bob','rational_polynomial'):raise ValueError('Unsupported calibration model')
         if len(cal['resolution'])!=2 or any(type(x) is not int or x<=0 for x in cal['resolution']):raise ValueError('Invalid calibration resolution')
     return cfg
@@ -112,6 +127,12 @@ def enhance(rgb,depth,cfg):
     if method=='clahe': return clahe(rgb,cfg['clahe_clip'])
     if method=='wb_clahe': return clahe(white_balance(rgb,cfg['max_gain']),cfg['clahe_clip'])
     if method=='fusion': return fusion(rgb,cfg)
+    if method=='luma_fusion':
+        from underwater_optics import luminance_fusion
+        return luminance_fusion(rgb,cfg)
+    if method=='calibrated_restore':
+        from underwater_optics import calibrated_preview
+        return calibrated_preview(rgb,depth,cfg)[0]
     if method=='neutral_balance':
         # Fixed calibrated gains: do not infer illuminant from a blue-dominated frame.
         x=rgb.astype(float)*np.asarray(cfg['neutral_gain_rgb'])
@@ -131,7 +152,7 @@ def enhance(rgb,depth,cfg):
     return out
 
 class VisionFrontend:
-    def __init__(self,cfg): self.cfg=cfg;self.maps={}
+    def __init__(self,cfg): self.cfg=cfg;self.maps={};self.range_scales={}
     def process(self,rgb,depth,k,distortion=(),model='plumb_bob'):
         start=time.perf_counter();rgb=np.asarray(rgb);depth=np.asarray(depth)
         cal=self.cfg.get('calibration')
@@ -139,9 +160,21 @@ class VisionFrontend:
             if list(cal['resolution'])!=[rgb.shape[1],rgb.shape[0]]:raise ValueError('Calibration resolution mismatch; do not silently scale intrinsics')
             k=cal['k'];distortion=cal['d'];model=cal['model']
         k=np.asarray(k,float).reshape(3,3);d=np.asarray(distortion,float)
-        if rgb.dtype!=np.uint8 or rgb.shape!=(*depth.shape,3):raise ValueError('Unaligned RGB/range')
+        if depth.ndim!=2 or rgb.dtype!=np.uint8 or rgb.shape!=(*depth.shape,3):raise ValueError('Unaligned RGB/range')
+        if not np.issubdtype(depth.dtype,np.number):raise ValueError('Non-numeric depth')
         if not np.isfinite(k).all() or k[0,0]<=0 or k[1,1]<=0 or abs(k[0,1])>1e-8 or not np.allclose(k[2],[0,0,1]):raise ValueError('Invalid intrinsics')
         if not np.isfinite(d).all():raise ValueError('Invalid distortion')
+        if d.size and (model not in ('plumb_bob','rational_polynomial') or d.ndim!=1 or d.size not in (4,5,8,12,14)):
+            raise ValueError('Unsupported calibration model/coefficients')
+        if self.cfg.get('input_depth_type','ray_range')=='optical_z':
+            # Convert *before* remapping using the original distorted-pixel rays.
+            key=(depth.shape,k.tobytes(),d.tobytes())
+            if key not in self.range_scales:
+                v,u=np.mgrid[:depth.shape[0],:depth.shape[1]]
+                pixels=np.stack([u,v],axis=-1).astype(np.float32).reshape(-1,1,2)
+                rays=cv2.undistortPoints(pixels,k,d if d.size else None).reshape(*depth.shape,2)
+                self.range_scales={key:np.sqrt(1+(rays*rays).sum(axis=2))}
+            depth=depth*self.range_scales[key]
         rectified=bool(d.size and np.any(d!=0))
         if rectified:
             if self.cfg['geometry']=='none':raise ValueError('Nonzero distortion cannot use pinhole localization without rectification')
@@ -154,7 +187,13 @@ class VisionFrontend:
             # Same map for both streams; nearest range avoids mixing different surfaces.
             rgb=cv2.remap(rgb,mx,my,cv2.INTER_LINEAR,borderMode=cv2.BORDER_CONSTANT)
             depth=cv2.remap(depth,mx,my,cv2.INTER_NEAREST,borderMode=cv2.BORDER_CONSTANT,borderValue=float('nan'))
-        processed=enhance(rgb,depth,self.cfg)
-        return rgb,processed,depth,k,{'method':self.cfg['method'],'rectified':rectified,
+        extra={}
+        if self.cfg['method']=='calibrated_restore':
+            from underwater_optics import calibrated_preview
+            processed,extra=calibrated_preview(rgb,depth,self.cfg)
+        else:processed=enhance(rgb,depth,self.cfg)
+        return rgb,processed,depth,k,{'method':self.cfg['method'],'rectified':rectified,**extra,
+            'input_depth_type':self.cfg.get('input_depth_type','ray_range'),'output_depth_type':'ray_range',
+            'calibration_source':'explicit_profile' if cal else 'camera_info',
             'color_source':self.cfg['color_source'],'detector_source':self.cfg['detector_source'],'processing_ms':(time.perf_counter()-start)*1000,
             'invalid_range_fraction':float((~np.isfinite(depth)|(depth<=0)).mean())}

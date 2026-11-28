@@ -1,0 +1,6 @@
+{
+  "logs/challenge_20261127_v1/wrong_hint_split_rack/semantic/events.jsonl": "fe7e05580087091b676e7e7d2e9d1d51f5544067dc6f7fc7b4316ed03330e7e9",
+  "logs/challenge_20261127_v1/wrong_hint_split_rack/semantic/latest_sensor.npz": "f2ab868d56532118f74a4c8cdc79d4c515b59c4d60a68e93b933505eeb2cb5f3",
+  "logs/challenge_20261127_v1/wrong_hint_split_rack/sim/run.json": "3e1e6e72eb1e9fbdac6b8c7fee030f80a1bdd2c733aad16cc79f6a2bc243911d",
+  "logs/challenge_20261127_v1/wrong_hint_split_rack/manifest.json": "e6a193ceff6c9c308e75d42dd90fc627d007999e3c3e41fc6a5caee5ebc338d6"
+}

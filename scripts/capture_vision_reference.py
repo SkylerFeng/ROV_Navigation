@@ -4,7 +4,11 @@ Never publishes clear images or semantic truth to navigation.
 """
 import argparse,json,hashlib
 from pathlib import Path
-p=argparse.ArgumentParser();p.add_argument('--run',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--run',type=Path,required=True);p.add_argument('--output',type=Path,required=True)
+p.add_argument('--lighting-config',type=Path,help='ROV lighting patch; default preserves scene light')
+p.add_argument('--lighting-sweep',action='store_true',help='Capture off, original scene and three white lamp intensities at one fixed pose')
+a=p.parse_args()
+if a.lighting_sweep and a.lighting_config:p.error('Choose --lighting-sweep or --lighting-config')
 if a.output.exists():raise FileExistsError('Choose a fresh capture directory')
 from isaacsim import SimulationApp
 app=SimulationApp({'headless':True})
@@ -21,6 +25,7 @@ try:
     import isaacsim
     isaacsim.__path__.append('/home/ache/isaac-sim/extsUser/OceanSim/isaacsim')
     from isaacsim.oceansim.sensors.UW_Camera import UW_Camera
+    from rov_lighting import load_lighting,apply_lighting
     root=Path(__file__).resolve().parents[1]
     manifest=json.loads((a.run/'manifest.json').read_text());scene=Path(manifest['scene'])
     if not scene.is_absolute():scene=root/scene
@@ -33,6 +38,8 @@ try:
     position=min(result['path'],key=lambda p:abs(p[0]-last))[1:4]
     carb.settings.get_settings().set('/rtx/raytracing/fractionalCutoutOpacity',True)
     open_stage(str(scene));world=World(stage_units_in_meters=1.,physics_dt=1/60,rendering_dt=1/30)
+    if a.lighting_config:
+        apply_lighting(world.stage,load_lighting(a.lighting_config))
     body=world.stage.GetPrimAtPath('/World/ROV')
     UsdPhysics.RigidBodyAPI(body).GetRigidBodyEnabledAttr().Set(False)
     robot=world.scene.add(SingleXFormPrim('/World/ROV',name='validation_rov'))
@@ -73,4 +80,38 @@ try:
           'attenuation_rgb':list(cam._atten_coeff),'backscatter_rgb':list(cam._backscatter_coeff),'veiling_rgb':list(cam._backscatter_value),
           'sha256':{str(f):hashlib.sha256(f.read_bytes()).hexdigest() for f in [scene,root/'scripts/capture_vision_reference.py']}}
     (a.output/'metadata.json').write_text(json.dumps(meta,indent=2)+'\n');print('PAIR_CAPTURED',str(a.output),objects,flush=True)
+    if a.lighting_config:
+        (a.output/'lighting_config.json').write_text(json.dumps(load_lighting(a.lighting_config),indent=2)+'\n')
+    if a.lighting_sweep:
+        from semantic_vision import load_vision,enhance
+        from pxr import UsdLux
+        legacy=world.stage.GetPrimAtPath('/World/ROV/InspectionLight')
+        original_intensity=UsdLux.LightAPI(legacy).GetIntensityAttr().Get() if legacy else None
+        cfg=load_lighting();preview_cfg=load_vision(root/'config/semantic/vision_profiles/calibrated_restore.json')
+        sweep=[]
+        for name,mode,intensity in [('scene','scene',0),('off','off',0),('low','inspection',150),('medium','inspection',450),('high','inspection',900)]:
+            if name=='scene':
+                evidence={'mode':'scene','legacy_intensity':original_intensity}
+            else:
+                evidence=apply_lighting(world.stage,{**cfg,'mode':mode,'intensity':intensity})
+            for _ in range(45):world.render()
+            cam.render()
+            reference=cam._rgba_annot.get_data().numpy()[:,:,:3].copy()
+            observed=cam._uw_frame[:,:,:3].copy()
+            z=cam._depth_annot.get_data().numpy().copy()
+            preview=enhance(observed,z,preview_cfg)
+            dest=a.output/name;dest.mkdir()
+            np.savez_compressed(dest/'paired.npz',reference=reference,rgb=observed,depth=z,k=k,cp=cp,cq=cq)
+            Image.fromarray(reference).save(dest/'reference.png')
+            Image.fromarray(observed).save(dest/'underwater.png')
+            Image.fromarray(preview).save(dest/'preview.png')
+            (dest/'lighting.json').write_text(json.dumps(evidence,indent=2)+'\n')
+            sweep.append({'name':name,'mode':mode,'intensity_per_lamp':intensity if mode=='inspection' else original_intensity if mode=='scene' else 0})
+            print('LIGHT_CAPTURED',name,flush=True)
+        meta.update(lighting_sweep=sweep,comparison='Same scene, robot/camera poses, original ambient lights and OceanSim coefficients; scene light replaced only for off/inspection. Each mode warmed for 45 render frames. Exposure is unchanged, renderer defaults recorded separately.')
+        (a.output/'metadata.json').write_text(json.dumps(meta,indent=2)+'\n')
+        settings=carb.settings.get_settings()
+        render_settings={key:settings.get(key) for key in ['/rtx/post/histogram/enabled','/rtx/post/tonemap/op','/rtx/post/tonemap/exposure','/rtx/rendermode']}
+        (a.output/'render_settings.json').write_text(json.dumps(render_settings,indent=2)+'\n')
+    cam.close()
 finally:app.close()

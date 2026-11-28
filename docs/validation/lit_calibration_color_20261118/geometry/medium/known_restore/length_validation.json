@@ -1,0 +1,225 @@
+{
+  "measurements": [
+    {
+      "id": "view_03_row",
+      "pixels": [
+        [
+          450.7872314453125,
+          118.09745025634766
+        ],
+        [
+          194.9847869873047,
+          153.2950897216797
+        ]
+      ],
+      "depths_m": [
+        0.8291302919387817,
+        0.8896083831787109
+      ],
+      "known_length_m": 0.64
+    },
+    {
+      "id": "view_03_column",
+      "pixels": [
+        [
+          330.3682861328125,
+          226.49276733398438
+        ],
+        [
+          307.4315185546875,
+          69.03386688232422
+        ]
+      ],
+      "depths_m": [
+        0.8548876047134399,
+        0.7987653613090515
+      ],
+      "known_length_m": 0.4
+    },
+    {
+      "id": "view_12_row",
+      "pixels": [
+        [
+          365.56097412109375,
+          142.16824340820312
+        ],
+        [
+          105.2092514038086,
+          130.16656494140625
+        ]
+      ],
+      "depths_m": [
+        0.8451552391052246,
+        0.9370793104171753
+      ],
+      "known_length_m": 0.64
+    },
+    {
+      "id": "view_12_column",
+      "pixels": [
+        [
+          236.22044372558594,
+          232.625244140625
+        ],
+        [
+          242.89329528808594,
+          73.71892547607422
+        ]
+      ],
+      "depths_m": [
+        0.8285926580429077,
+        0.8730356693267822
+      ],
+      "known_length_m": 0.4
+    },
+    {
+      "id": "view_19_row",
+      "pixels": [
+        [
+          497.2867431640625,
+          188.28611755371094
+        ],
+        [
+          301.1643981933594,
+          202.38772583007812
+        ]
+      ],
+      "depths_m": [
+        1.1922719478607178,
+        1.0377764701843262
+      ],
+      "known_length_m": 0.64
+    },
+    {
+      "id": "view_19_column",
+      "pixels": [
+        [
+          398.835693359375,
+          260.00701904296875
+        ],
+        [
+          400.261474609375,
+          146.97496032714844
+        ]
+      ],
+      "depths_m": [
+        1.1789674758911133,
+        1.0244853496551514
+      ],
+      "known_length_m": 0.4
+    }
+  ],
+  "fitted": {
+    "depth_type": "ray_range",
+    "measurements": [
+      {
+        "id": "view_03_row",
+        "known_length_m": 0.64,
+        "recovered_length_m": 0.642041999395739,
+        "signed_error_m": 0.0020419993957390137,
+        "absolute_relative_error": 0.003190624055842209,
+        "mean_depth_m": 0.8593693375587463
+      },
+      {
+        "id": "view_03_column",
+        "known_length_m": 0.4,
+        "recovered_length_m": 0.4007890402662543,
+        "signed_error_m": 0.0007890402662542595,
+        "absolute_relative_error": 0.0019726006656356487,
+        "mean_depth_m": 0.8268264830112457
+      },
+      {
+        "id": "view_12_row",
+        "known_length_m": 0.64,
+        "recovered_length_m": 0.6417898537555181,
+        "signed_error_m": 0.0017898537555181004,
+        "absolute_relative_error": 0.002796646492997032,
+        "mean_depth_m": 0.8911172747612
+      },
+      {
+        "id": "view_12_column",
+        "known_length_m": 0.4,
+        "recovered_length_m": 0.40079370488926896,
+        "signed_error_m": 0.0007937048892689424,
+        "absolute_relative_error": 0.001984262223172356,
+        "mean_depth_m": 0.850814163684845
+      },
+      {
+        "id": "view_19_row",
+        "known_length_m": 0.64,
+        "recovered_length_m": 0.6414808706905273,
+        "signed_error_m": 0.0014808706905272695,
+        "absolute_relative_error": 0.0023138604539488586,
+        "mean_depth_m": 1.115024209022522
+      },
+      {
+        "id": "view_19_column",
+        "known_length_m": 0.4,
+        "recovered_length_m": 0.4015588122368456,
+        "signed_error_m": 0.0015588122368455637,
+        "absolute_relative_error": 0.0038970305921139092,
+        "mean_depth_m": 1.1017264127731323
+      }
+    ],
+    "mean_absolute_relative_error": 0.0026925040806183354,
+    "max_absolute_relative_error": 0.0038970305921139092,
+    "warning": "Accuracy is limited to these independent range/length observations and their capture conditions. Range sensor calibration is also required."
+  },
+  "known_camera_info": {
+    "depth_type": "ray_range",
+    "measurements": [
+      {
+        "id": "view_03_row",
+        "known_length_m": 0.64,
+        "recovered_length_m": 0.640130588842196,
+        "signed_error_m": 0.00013058884219596667,
+        "absolute_relative_error": 0.00020404506593119792,
+        "mean_depth_m": 0.8593693375587463
+      },
+      {
+        "id": "view_03_column",
+        "known_length_m": 0.4,
+        "recovered_length_m": 0.39918531994047585,
+        "signed_error_m": -0.0008146800595241754,
+        "absolute_relative_error": 0.0020367001488104386,
+        "mean_depth_m": 0.8268264830112457
+      },
+      {
+        "id": "view_12_row",
+        "known_length_m": 0.64,
+        "recovered_length_m": 0.6394028066549611,
+        "signed_error_m": -0.0005971933450389377,
+        "absolute_relative_error": 0.0009331146016233402,
+        "mean_depth_m": 0.8911172747612
+      },
+      {
+        "id": "view_12_column",
+        "known_length_m": 0.4,
+        "recovered_length_m": 0.3989638640945931,
+        "signed_error_m": -0.0010361359054069097,
+        "absolute_relative_error": 0.0025903397635172742,
+        "mean_depth_m": 0.850814163684845
+      },
+      {
+        "id": "view_19_row",
+        "known_length_m": 0.64,
+        "recovered_length_m": 0.6401492270279195,
+        "signed_error_m": 0.00014922702791952958,
+        "absolute_relative_error": 0.00023316723112426496,
+        "mean_depth_m": 1.115024209022522
+      },
+      {
+        "id": "view_19_column",
+        "known_length_m": 0.4,
+        "recovered_length_m": 0.40063138969021395,
+        "signed_error_m": 0.0006313896902139238,
+        "absolute_relative_error": 0.0015784742255348094,
+        "mean_depth_m": 1.1017264127731323
+      }
+    ],
+    "mean_absolute_relative_error": 0.0012626401727568876,
+    "max_absolute_relative_error": 0.0025903397635172742,
+    "warning": "Accuracy is limited to these independent range/length observations and their capture conditions. Range sensor calibration is also required."
+  },
+  "note": "Held-out image corners and bilinearly sampled clean simulator ray ranges; independent of PnP depth, but not a real sensor/housing validation."
+}

@@ -1,0 +1,1494 @@
+[
+  {
+    "sim_time": 0.300000015,
+    "event": "llm_request",
+    "observation_id": 1,
+    "agent_memory": {
+      "phase": "REGION_SEARCH",
+      "coarse_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "region_name": "东侧设备区",
+      "effective_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "alternative_region_index": -1,
+      "search_elapsed_s": 0.0,
+      "search_expansion": 0,
+      "search_events": [],
+      "visited_viewpoints": [],
+      "viewpoint_attempts": {},
+      "region_evidence": {
+        "coverage": 0.0,
+        "local_scans": 0,
+        "region": "东侧设备区",
+        "uninspected_cells": 5251,
+        "productive_viewpoints": 0
+      },
+      "recent_results": [],
+      "consecutive_holds": 0,
+      "max_consecutive_holds": 3
+    }
+  },
+  {
+    "event": "agent_tool_started",
+    "sim_time": 1.500000078,
+    "tool_id": 1,
+    "action": "scan",
+    "candidate_id": null,
+    "object_id": null,
+    "started_s": 1.500000078,
+    "observation_id": 1,
+    "position": null
+  },
+  {
+    "event": "decision",
+    "sim_time": 1.500000078,
+    "action": {
+      "task_id": "26a5fd13127a",
+      "observation_id": 1,
+      "action": "scan",
+      "reason_code": "initial_scan_required"
+    },
+    "map_snapshot": "diagnostics/00011_decision.npz",
+    "planner_feedback": {
+      "t": 1.4,
+      "state": "WAIT_TARGET",
+      "have_target": false,
+      "tracking_error": -1,
+      "goal_error": 2.23989,
+      "goal_occupancy": -2,
+      "tracking_recoveries": 0,
+      "local_target": [
+        0,
+        0,
+        0
+      ],
+      "observed_guide_valid": false,
+      "heading_paused": false,
+      "guide_time": -1,
+      "runtime_revision": "measured_guide_handoff_v11",
+      "observed_path": []
+    },
+    "tracking_feedback": {
+      "t": 1.066666722,
+      "mode": "SEMANTIC_HOLD",
+      "published_velocity": [
+        -1.0967254638671875e-05,
+        -0.01752152368426323,
+        -0.0009012222290039062
+      ],
+      "published_yaw_rate": 1.0262083661654655e-05
+    }
+  },
+  {
+    "event": "agent_tool_result",
+    "sim_time": 16.100000839,
+    "tool_id": 1,
+    "action": "scan",
+    "candidate_id": null,
+    "object_id": null,
+    "started_s": 1.500000078,
+    "observation_id": 1,
+    "position": null,
+    "status": "SUCCEEDED",
+    "reason": "scan_completed",
+    "ended_s": 16.100000839,
+    "duration_s": 14.600000761
+  },
+  {
+    "sim_time": 16.200000844,
+    "event": "llm_request",
+    "observation_id": 3,
+    "agent_memory": {
+      "phase": "REGION_SEARCH",
+      "coarse_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "region_name": "东侧设备区",
+      "effective_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "alternative_region_index": -1,
+      "search_elapsed_s": 0.0,
+      "search_expansion": 0,
+      "search_events": [],
+      "visited_viewpoints": [],
+      "viewpoint_attempts": {},
+      "region_evidence": {
+        "coverage": 0.0,
+        "local_scans": 0,
+        "region": "东侧设备区",
+        "uninspected_cells": 5231,
+        "productive_viewpoints": 0
+      },
+      "recent_results": [
+        {
+          "tool_id": 1,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 1.500000078,
+          "observation_id": 1,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 16.100000839,
+          "duration_s": 14.600000761
+        }
+      ],
+      "consecutive_holds": 0,
+      "max_consecutive_holds": 3
+    }
+  },
+  {
+    "event": "agent_tool_started",
+    "sim_time": 17.100000891,
+    "tool_id": 2,
+    "action": "explore",
+    "candidate_id": "transfer_126_94",
+    "object_id": null,
+    "started_s": 17.100000891,
+    "observation_id": 3,
+    "position": [
+      -1.3250000000000002,
+      0.025000000000000355,
+      1.0
+    ]
+  },
+  {
+    "event": "decision",
+    "sim_time": 17.100000891,
+    "action": {
+      "task_id": "26a5fd13127a",
+      "observation_id": 3,
+      "action": "explore",
+      "candidate_id": "transfer_126_94",
+      "reason_code": "search_unseen_area"
+    },
+    "map_snapshot": "diagnostics/00055_decision.npz",
+    "planner_feedback": {
+      "t": 17.0333,
+      "state": "WAIT_TARGET",
+      "have_target": false,
+      "tracking_error": -1,
+      "goal_error": 2.24168,
+      "goal_occupancy": -2,
+      "tracking_recoveries": 0,
+      "local_target": [
+        0,
+        0,
+        0
+      ],
+      "observed_guide_valid": false,
+      "heading_paused": false,
+      "guide_time": -1,
+      "runtime_revision": "measured_guide_handoff_v11",
+      "observed_path": []
+    },
+    "tracking_feedback": {
+      "t": 17.066667556,
+      "mode": "SEMANTIC_HOLD",
+      "published_velocity": [
+        0.001621246337890625,
+        0.0005470290780067444,
+        -0.00010185241699218751
+      ],
+      "published_yaw_rate": 0.07781714408978467
+    }
+  },
+  {
+    "event": "agent_tool_result",
+    "sim_time": 38.000001981,
+    "tool_id": 2,
+    "action": "explore",
+    "candidate_id": "transfer_126_94",
+    "object_id": null,
+    "started_s": 17.100000891,
+    "observation_id": 3,
+    "position": [
+      -1.3250000000000002,
+      0.025000000000000355,
+      1.0
+    ],
+    "status": "SUCCEEDED",
+    "reason": "exploration_waypoint_reached",
+    "ended_s": 38.000001981,
+    "duration_s": 20.900001089999996
+  },
+  {
+    "sim_time": 38.100001987,
+    "event": "llm_request",
+    "observation_id": 5,
+    "agent_memory": {
+      "phase": "REGION_SEARCH",
+      "coarse_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "region_name": "东侧设备区",
+      "effective_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "alternative_region_index": -1,
+      "search_elapsed_s": 0.0,
+      "search_expansion": 0,
+      "search_events": [],
+      "visited_viewpoints": [
+        "transfer_126_94"
+      ],
+      "viewpoint_attempts": {
+        "transfer_126_94": {
+          "attempts": 1,
+          "failures": 0,
+          "visited": true,
+          "last_failure_s": null
+        }
+      },
+      "region_evidence": {
+        "coverage": 0.0,
+        "local_scans": 0,
+        "region": "东侧设备区",
+        "uninspected_cells": 5229,
+        "productive_viewpoints": 0
+      },
+      "recent_results": [
+        {
+          "tool_id": 1,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 1.500000078,
+          "observation_id": 1,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 16.100000839,
+          "duration_s": 14.600000761
+        },
+        {
+          "tool_id": 2,
+          "action": "explore",
+          "candidate_id": "transfer_126_94",
+          "object_id": null,
+          "started_s": 17.100000891,
+          "observation_id": 3,
+          "status": "SUCCEEDED",
+          "reason": "exploration_waypoint_reached",
+          "ended_s": 38.000001981,
+          "duration_s": 20.900001089999996
+        }
+      ],
+      "consecutive_holds": 0,
+      "max_consecutive_holds": 3
+    }
+  },
+  {
+    "event": "agent_tool_started",
+    "sim_time": 38.900002028,
+    "tool_id": 3,
+    "action": "scan",
+    "candidate_id": null,
+    "object_id": null,
+    "started_s": 38.900002028,
+    "observation_id": 5,
+    "position": null
+  },
+  {
+    "event": "decision",
+    "sim_time": 38.900002028,
+    "action": {
+      "task_id": "26a5fd13127a",
+      "observation_id": 5,
+      "action": "scan",
+      "reason_code": "search_unseen_area"
+    },
+    "map_snapshot": "diagnostics/00117_decision.npz",
+    "planner_feedback": {
+      "t": 38.8333,
+      "state": "EXEC_TRAJ",
+      "have_target": true,
+      "tracking_error": 0.0578202,
+      "goal_error": 0.113644,
+      "goal_occupancy": 0,
+      "tracking_recoveries": 0,
+      "local_target": [
+        -1.325,
+        0.025,
+        1
+      ],
+      "observed_guide_valid": true,
+      "heading_paused": false,
+      "guide_time": 30.8,
+      "runtime_revision": "measured_guide_handoff_v11",
+      "observed_path": [
+        [
+          -1.325,
+          0.025,
+          1
+        ]
+      ]
+    },
+    "tracking_feedback": {
+      "t": 38.066668651,
+      "mode": "SEMANTIC_HOLD",
+      "heading_error_deg": -0.17901993140774877,
+      "translation_scale": 0.9999902376113193,
+      "target_yaw": -0.08174924657149507,
+      "position_error": 0.04878844896805294,
+      "position": [
+        -1.4899424314498901,
+        0.03476910665631294,
+        1.0024391412734985
+      ],
+      "reference_position": [
+        -1.4416565278891027,
+        0.02823860725795218,
+        0.9999618751120514
+      ],
+      "reference_velocity": [
+        0.09504704403684448,
+        -0.002638686854774338,
+        3.106262434954356e-05
+      ],
+      "command_velocity": [
+        0.1793878800143096,
+        -0.014697579642540164,
+        -0.0018267791548115789
+      ],
+      "yaw": -0.07862475934173545,
+      "trajectory_id": 1,
+      "published_velocity": [
+        -0.010577678680419922,
+        0.00032594799995422363,
+        -0.0019513130187988283
+      ],
+      "published_yaw_rate": -0.00025298287777434373
+    }
+  },
+  {
+    "event": "agent_tool_result",
+    "sim_time": 53.7000028,
+    "tool_id": 3,
+    "action": "scan",
+    "candidate_id": null,
+    "object_id": null,
+    "started_s": 38.900002028,
+    "observation_id": 5,
+    "position": null,
+    "status": "SUCCEEDED",
+    "reason": "scan_completed",
+    "ended_s": 53.7000028,
+    "duration_s": 14.800000771999997
+  },
+  {
+    "sim_time": 53.800002805,
+    "event": "llm_request",
+    "observation_id": 7,
+    "agent_memory": {
+      "phase": "REGION_SEARCH",
+      "coarse_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "region_name": "东侧设备区",
+      "effective_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "alternative_region_index": -1,
+      "search_elapsed_s": 0.0,
+      "search_expansion": 0,
+      "search_events": [],
+      "visited_viewpoints": [
+        "transfer_126_94"
+      ],
+      "viewpoint_attempts": {
+        "transfer_126_94": {
+          "attempts": 1,
+          "failures": 0,
+          "visited": true,
+          "last_failure_s": null
+        }
+      },
+      "region_evidence": {
+        "coverage": 0.0,
+        "local_scans": 0,
+        "region": "东侧设备区",
+        "uninspected_cells": 5229,
+        "productive_viewpoints": 0
+      },
+      "recent_results": [
+        {
+          "tool_id": 1,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 1.500000078,
+          "observation_id": 1,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 16.100000839,
+          "duration_s": 14.600000761
+        },
+        {
+          "tool_id": 2,
+          "action": "explore",
+          "candidate_id": "transfer_126_94",
+          "object_id": null,
+          "started_s": 17.100000891,
+          "observation_id": 3,
+          "status": "SUCCEEDED",
+          "reason": "exploration_waypoint_reached",
+          "ended_s": 38.000001981,
+          "duration_s": 20.900001089999996
+        },
+        {
+          "tool_id": 3,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 38.900002028,
+          "observation_id": 5,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 53.7000028,
+          "duration_s": 14.800000771999997
+        }
+      ],
+      "consecutive_holds": 0,
+      "max_consecutive_holds": 3
+    }
+  },
+  {
+    "event": "agent_tool_started",
+    "sim_time": 54.900002863,
+    "tool_id": 4,
+    "action": "scan",
+    "candidate_id": null,
+    "object_id": null,
+    "started_s": 54.900002863,
+    "observation_id": 7,
+    "position": null
+  },
+  {
+    "event": "decision",
+    "sim_time": 54.900002863,
+    "action": {
+      "task_id": "26a5fd13127a",
+      "observation_id": 7,
+      "action": "scan",
+      "reason_code": "search_unseen_area"
+    },
+    "map_snapshot": "diagnostics/00163_decision.npz",
+    "planner_feedback": {
+      "t": 54.8333,
+      "state": "EXEC_TRAJ",
+      "have_target": true,
+      "tracking_error": 0.0467481,
+      "goal_error": 0.120497,
+      "goal_occupancy": 0,
+      "tracking_recoveries": 0,
+      "local_target": [
+        -1.325,
+        0.025,
+        1
+      ],
+      "observed_guide_valid": true,
+      "heading_paused": true,
+      "guide_time": 41.7333,
+      "runtime_revision": "measured_guide_handoff_v11",
+      "observed_path": [
+        [
+          -1.325,
+          0.025,
+          1
+        ]
+      ]
+    },
+    "tracking_feedback": {
+      "t": 54.066669486,
+      "mode": "SEMANTIC_HOLD",
+      "heading_error_deg": 130.03766441038545,
+      "translation_scale": 0.0,
+      "target_yaw": 0.020816079569152095,
+      "position_error": 0.04398048848859675,
+      "position": [
+        -1.4426552057266235,
+        0.03053518570959568,
+        1.0000234842300415
+      ],
+      "reference_position": [
+        -1.3987073164377324,
+        0.03208665011095024,
+        0.9993457284050667
+      ],
+      "reference_velocity": [
+        0.010883768853679514,
+        -0.0010464288415606574,
+        9.661104420750353e-05
+      ],
+      "command_velocity": [
+        0.0,
+        0.0,
+        -1.8787384033203128e-05
+      ],
+      "yaw": -2.2487693159955247,
+      "trajectory_id": 2,
+      "published_velocity": [
+        0.0005185127258300782,
+        -0.0003112509846687317,
+        -1.8787384033203128e-05
+      ],
+      "published_yaw_rate": -0.14333332759999845
+    }
+  },
+  {
+    "event": "agent_tool_result",
+    "sim_time": 70.566670347,
+    "tool_id": 4,
+    "action": "scan",
+    "candidate_id": null,
+    "object_id": null,
+    "started_s": 54.900002863,
+    "observation_id": 7,
+    "position": null,
+    "status": "SUCCEEDED",
+    "reason": "scan_completed",
+    "ended_s": 70.566670347,
+    "duration_s": 15.666667484000001
+  },
+  {
+    "sim_time": 70.700003687,
+    "event": "llm_request",
+    "observation_id": 9,
+    "agent_memory": {
+      "phase": "REGION_SEARCH",
+      "coarse_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "region_name": "东侧设备区",
+      "effective_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "alternative_region_index": -1,
+      "search_elapsed_s": 0.0,
+      "search_expansion": 0,
+      "search_events": [],
+      "visited_viewpoints": [
+        "transfer_126_94"
+      ],
+      "viewpoint_attempts": {
+        "transfer_126_94": {
+          "attempts": 1,
+          "failures": 0,
+          "visited": true,
+          "last_failure_s": null
+        }
+      },
+      "region_evidence": {
+        "coverage": 0.0,
+        "local_scans": 0,
+        "region": "东侧设备区",
+        "uninspected_cells": 5229,
+        "productive_viewpoints": 2
+      },
+      "recent_results": [
+        {
+          "tool_id": 1,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 1.500000078,
+          "observation_id": 1,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 16.100000839,
+          "duration_s": 14.600000761
+        },
+        {
+          "tool_id": 2,
+          "action": "explore",
+          "candidate_id": "transfer_126_94",
+          "object_id": null,
+          "started_s": 17.100000891,
+          "observation_id": 3,
+          "status": "SUCCEEDED",
+          "reason": "exploration_waypoint_reached",
+          "ended_s": 38.000001981,
+          "duration_s": 20.900001089999996
+        },
+        {
+          "tool_id": 3,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 38.900002028,
+          "observation_id": 5,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 53.7000028,
+          "duration_s": 14.800000771999997
+        },
+        {
+          "tool_id": 4,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 54.900002863,
+          "observation_id": 7,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 70.566670347,
+          "duration_s": 15.666667484000001
+        }
+      ],
+      "consecutive_holds": 0,
+      "max_consecutive_holds": 3
+    }
+  },
+  {
+    "event": "agent_tool_started",
+    "sim_time": 71.700003739,
+    "tool_id": 5,
+    "action": "explore",
+    "candidate_id": "frontier_128_112",
+    "object_id": null,
+    "started_s": 71.700003739,
+    "observation_id": 9,
+    "position": [
+      -1.2249999999999996,
+      0.9249999999999998,
+      1.0
+    ]
+  },
+  {
+    "event": "decision",
+    "sim_time": 71.700003739,
+    "action": {
+      "task_id": "26a5fd13127a",
+      "observation_id": 9,
+      "action": "explore",
+      "candidate_id": "frontier_128_112",
+      "reason_code": "search_unseen_area"
+    },
+    "map_snapshot": "diagnostics/00210_decision.npz",
+    "planner_feedback": {
+      "t": 71.6333,
+      "state": "EXEC_TRAJ",
+      "have_target": true,
+      "tracking_error": 0.0595851,
+      "goal_error": 0.131006,
+      "goal_occupancy": 0,
+      "tracking_recoveries": 0,
+      "local_target": [
+        -1.325,
+        0.025,
+        1
+      ],
+      "observed_guide_valid": true,
+      "heading_paused": true,
+      "guide_time": 41.7333,
+      "runtime_revision": "measured_guide_handoff_v11",
+      "observed_path": [
+        [
+          -1.325,
+          0.025,
+          1
+        ]
+      ]
+    },
+    "tracking_feedback": {
+      "t": 71.166670378,
+      "mode": "SEMANTIC_HOLD",
+      "heading_error_deg": -92.26069415559469,
+      "translation_scale": 0.0,
+      "target_yaw": 0.16594819692465235,
+      "position_error": 0.05655539686585865,
+      "position": [
+        -1.4531100988388062,
+        0.01663500815629959,
+        0.9996566772460938
+      ],
+      "reference_position": [
+        -1.3987073140433022,
+        0.0320866498807358,
+        0.9993457284263212
+      ],
+      "reference_velocity": [
+        0.01088377843139574,
+        -0.0010464297624180028,
+        9.661112922521919e-05
+      ],
+      "command_velocity": [
+        0.0,
+        0.0,
+        0.000274658203125
+      ],
+      "yaw": 1.7762010801152692,
+      "trajectory_id": 2,
+      "published_velocity": [
+        0.0016701698303222658,
+        -0.00035353153944015506,
+        0.000274658203125
+      ],
+      "published_yaw_rate": -0.06333332359999994
+    }
+  },
+  {
+    "event": "agent_tool_result",
+    "sim_time": 88.700004626,
+    "tool_id": 5,
+    "action": "explore",
+    "candidate_id": "frontier_128_112",
+    "object_id": null,
+    "started_s": 71.700003739,
+    "observation_id": 9,
+    "position": [
+      -1.2249999999999996,
+      0.9249999999999998,
+      1.0
+    ],
+    "status": "SUCCEEDED",
+    "reason": "exploration_waypoint_reached",
+    "ended_s": 88.700004626,
+    "duration_s": 17.000000887
+  },
+  {
+    "sim_time": 88.800004631,
+    "event": "llm_request",
+    "observation_id": 11,
+    "agent_memory": {
+      "phase": "REGION_SEARCH",
+      "coarse_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "region_name": "东侧设备区",
+      "effective_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "alternative_region_index": -1,
+      "search_elapsed_s": 0.0,
+      "search_expansion": 0,
+      "search_events": [],
+      "visited_viewpoints": [
+        "transfer_126_94",
+        "frontier_128_112"
+      ],
+      "viewpoint_attempts": {
+        "transfer_126_94": {
+          "attempts": 1,
+          "failures": 0,
+          "visited": true,
+          "last_failure_s": null
+        },
+        "frontier_128_112": {
+          "attempts": 1,
+          "failures": 0,
+          "visited": true,
+          "last_failure_s": null
+        }
+      },
+      "region_evidence": {
+        "coverage": 0.0,
+        "local_scans": 0,
+        "region": "东侧设备区",
+        "uninspected_cells": 5204,
+        "productive_viewpoints": 3
+      },
+      "recent_results": [
+        {
+          "tool_id": 1,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 1.500000078,
+          "observation_id": 1,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 16.100000839,
+          "duration_s": 14.600000761
+        },
+        {
+          "tool_id": 2,
+          "action": "explore",
+          "candidate_id": "transfer_126_94",
+          "object_id": null,
+          "started_s": 17.100000891,
+          "observation_id": 3,
+          "status": "SUCCEEDED",
+          "reason": "exploration_waypoint_reached",
+          "ended_s": 38.000001981,
+          "duration_s": 20.900001089999996
+        },
+        {
+          "tool_id": 3,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 38.900002028,
+          "observation_id": 5,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 53.7000028,
+          "duration_s": 14.800000771999997
+        },
+        {
+          "tool_id": 4,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 54.900002863,
+          "observation_id": 7,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 70.566670347,
+          "duration_s": 15.666667484000001
+        },
+        {
+          "tool_id": 5,
+          "action": "explore",
+          "candidate_id": "frontier_128_112",
+          "object_id": null,
+          "started_s": 71.700003739,
+          "observation_id": 9,
+          "status": "SUCCEEDED",
+          "reason": "exploration_waypoint_reached",
+          "ended_s": 88.700004626,
+          "duration_s": 17.000000887
+        }
+      ],
+      "consecutive_holds": 0,
+      "max_consecutive_holds": 3
+    }
+  },
+  {
+    "event": "agent_tool_started",
+    "sim_time": 90.100004699,
+    "tool_id": 6,
+    "action": "scan",
+    "candidate_id": null,
+    "object_id": null,
+    "started_s": 90.100004699,
+    "observation_id": 11,
+    "position": null
+  },
+  {
+    "event": "decision",
+    "sim_time": 90.100004699,
+    "action": {
+      "task_id": "26a5fd13127a",
+      "observation_id": 11,
+      "action": "scan",
+      "reason_code": "scan_unseen_area"
+    },
+    "map_snapshot": "diagnostics/00261_decision.npz",
+    "planner_feedback": {
+      "t": 90.0333,
+      "state": "EXEC_TRAJ",
+      "have_target": true,
+      "tracking_error": 0.107531,
+      "goal_error": 0.133976,
+      "goal_occupancy": 0,
+      "tracking_recoveries": 0,
+      "local_target": [
+        -1.225,
+        0.925,
+        1
+      ],
+      "observed_guide_valid": true,
+      "heading_paused": true,
+      "guide_time": 80.0333,
+      "runtime_revision": "measured_guide_handoff_v11",
+      "observed_path": [
+        [
+          -1.225,
+          0.925,
+          1
+        ]
+      ]
+    },
+    "tracking_feedback": {
+      "t": 89.266671322,
+      "mode": "SEMANTIC_HOLD",
+      "heading_error_deg": -15.10895000140288,
+      "translation_scale": 0.9320588046562359,
+      "target_yaw": 0.10826850252937564,
+      "position_error": 0.06418659773938776,
+      "position": [
+        -1.341416835784912,
+        0.9399237632751465,
+        1.0005466938018799
+      ],
+      "reference_position": [
+        -1.2918734574815933,
+        0.8991203591813951,
+        0.9998720012687575
+      ],
+      "reference_velocity": [
+        0.08123266966671805,
+        0.03151350481789006,
+        0.00015516122443756227
+      ],
+      "command_velocity": [
+        0.14388808130069916,
+        0.015639704800984408,
+        -0.00043735504150390627
+      ],
+      "yaw": 0.37196942657305776,
+      "trajectory_id": 4,
+      "published_velocity": [
+        -0.037192058563232426,
+        -0.014025402069091798,
+        -0.00043735504150390627
+      ],
+      "published_yaw_rate": -0.12158782546388543
+    }
+  },
+  {
+    "event": "agent_tool_result",
+    "sim_time": 110.300005752,
+    "tool_id": 6,
+    "action": "scan",
+    "candidate_id": null,
+    "object_id": null,
+    "started_s": 90.100004699,
+    "observation_id": 11,
+    "position": null,
+    "status": "SUCCEEDED",
+    "reason": "scan_completed",
+    "ended_s": 110.300005752,
+    "duration_s": 20.20000105300001
+  },
+  {
+    "sim_time": 110.500005763,
+    "event": "llm_request",
+    "observation_id": 13,
+    "agent_memory": {
+      "phase": "REGION_SEARCH",
+      "coarse_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "region_name": "东侧设备区",
+      "effective_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "alternative_region_index": -1,
+      "search_elapsed_s": 0.0,
+      "search_expansion": 0,
+      "search_events": [],
+      "visited_viewpoints": [
+        "transfer_126_94",
+        "frontier_128_112"
+      ],
+      "viewpoint_attempts": {
+        "transfer_126_94": {
+          "attempts": 1,
+          "failures": 0,
+          "visited": true,
+          "last_failure_s": null
+        },
+        "frontier_128_112": {
+          "attempts": 1,
+          "failures": 0,
+          "visited": true,
+          "last_failure_s": null
+        }
+      },
+      "region_evidence": {
+        "coverage": 0.0025081998842369285,
+        "local_scans": 0,
+        "region": "东侧设备区",
+        "uninspected_cells": 5170,
+        "productive_viewpoints": 6
+      },
+      "recent_results": [
+        {
+          "tool_id": 1,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 1.500000078,
+          "observation_id": 1,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 16.100000839,
+          "duration_s": 14.600000761
+        },
+        {
+          "tool_id": 2,
+          "action": "explore",
+          "candidate_id": "transfer_126_94",
+          "object_id": null,
+          "started_s": 17.100000891,
+          "observation_id": 3,
+          "status": "SUCCEEDED",
+          "reason": "exploration_waypoint_reached",
+          "ended_s": 38.000001981,
+          "duration_s": 20.900001089999996
+        },
+        {
+          "tool_id": 3,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 38.900002028,
+          "observation_id": 5,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 53.7000028,
+          "duration_s": 14.800000771999997
+        },
+        {
+          "tool_id": 4,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 54.900002863,
+          "observation_id": 7,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 70.566670347,
+          "duration_s": 15.666667484000001
+        },
+        {
+          "tool_id": 5,
+          "action": "explore",
+          "candidate_id": "frontier_128_112",
+          "object_id": null,
+          "started_s": 71.700003739,
+          "observation_id": 9,
+          "status": "SUCCEEDED",
+          "reason": "exploration_waypoint_reached",
+          "ended_s": 88.700004626,
+          "duration_s": 17.000000887
+        },
+        {
+          "tool_id": 6,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 90.100004699,
+          "observation_id": 11,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 110.300005752,
+          "duration_s": 20.20000105300001
+        }
+      ],
+      "consecutive_holds": 0,
+      "max_consecutive_holds": 3
+    }
+  },
+  {
+    "event": "agent_tool_started",
+    "sim_time": 111.700005825,
+    "tool_id": 7,
+    "action": "explore",
+    "candidate_id": "frontier_184_80",
+    "object_id": null,
+    "started_s": 111.700005825,
+    "observation_id": 13,
+    "position": [
+      1.5749999999999993,
+      -0.6749999999999998,
+      1.0
+    ]
+  },
+  {
+    "event": "decision",
+    "sim_time": 111.700005825,
+    "action": {
+      "task_id": "26a5fd13127a",
+      "observation_id": 13,
+      "action": "explore",
+      "candidate_id": "frontier_184_80",
+      "reason_code": "search_unseen_area"
+    },
+    "map_snapshot": "diagnostics/00321_decision.npz",
+    "planner_feedback": {
+      "t": 111.633,
+      "state": "EXEC_TRAJ",
+      "have_target": true,
+      "tracking_error": 0.128454,
+      "goal_error": 0.143507,
+      "goal_occupancy": 0,
+      "tracking_recoveries": 0,
+      "local_target": [
+        -1.225,
+        0.925,
+        1
+      ],
+      "observed_guide_valid": true,
+      "heading_paused": true,
+      "guide_time": 102.967,
+      "runtime_revision": "measured_guide_handoff_v11",
+      "observed_path": [
+        [
+          -1.225,
+          0.925,
+          1
+        ]
+      ]
+    },
+    "tracking_feedback": {
+      "t": 110.566672433,
+      "mode": "SEMANTIC_HOLD",
+      "heading_error_deg": 70.40222287420848,
+      "translation_scale": 0.0,
+      "target_yaw": -0.01597388173454065,
+      "position_error": 0.12316078717758848,
+      "position": [
+        -1.3633301258087158,
+        0.9258628487586975,
+        1.0001027584075928
+      ],
+      "reference_position": [
+        -1.2402012350164973,
+        0.928664326227369,
+        1.0000163033690859
+      ],
+      "reference_velocity": [
+        0.04237166016908798,
+        -0.010213879693739828,
+        -4.544372965590159e-05
+      ],
+      "command_velocity": [
+        0.0,
+        -0.0,
+        -5.126061353715819e-05
+      ],
+      "yaw": -1.2447244716123442,
+      "trajectory_id": 5,
+      "published_velocity": [
+        0.0008978843688964844,
+        -0.00015468597412109377,
+        -8.220672607421875e-05
+      ],
+      "published_yaw_rate": -0.22333333200000427
+    }
+  },
+  {
+    "event": "agent_tool_result",
+    "sim_time": 177.100009236,
+    "tool_id": 7,
+    "action": "explore",
+    "candidate_id": "frontier_184_80",
+    "object_id": null,
+    "started_s": 111.700005825,
+    "observation_id": 13,
+    "position": [
+      1.5749999999999993,
+      -0.6749999999999998,
+      1.0
+    ],
+    "status": "ABORTED",
+    "reason": "target_observed_while_exploring",
+    "ended_s": 177.100009236,
+    "duration_s": 65.400003411
+  },
+  {
+    "sim_time": 177.400009252,
+    "event": "llm_request",
+    "observation_id": 16,
+    "agent_memory": {
+      "phase": "VERIFY",
+      "coarse_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "region_name": "东侧设备区",
+      "effective_region_xyxy": [
+        1.0,
+        -2.0,
+        4.0,
+        2.5
+      ],
+      "alternative_region_index": -1,
+      "search_elapsed_s": 0.0,
+      "search_expansion": 0,
+      "search_events": [],
+      "visited_viewpoints": [
+        "transfer_126_94",
+        "frontier_128_112"
+      ],
+      "viewpoint_attempts": {
+        "transfer_126_94": {
+          "attempts": 1,
+          "failures": 0,
+          "visited": true,
+          "last_failure_s": null
+        },
+        "frontier_128_112": {
+          "attempts": 1,
+          "failures": 0,
+          "visited": true,
+          "last_failure_s": null
+        },
+        "frontier_184_80": {
+          "attempts": 1,
+          "failures": 0,
+          "visited": false,
+          "last_failure_s": null
+        }
+      },
+      "region_evidence": {
+        "coverage": 0.241399416909621,
+        "local_scans": 0,
+        "region": "东侧设备区",
+        "uninspected_cells": 3903,
+        "productive_viewpoints": 6
+      },
+      "recent_results": [
+        {
+          "tool_id": 1,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 1.500000078,
+          "observation_id": 1,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 16.100000839,
+          "duration_s": 14.600000761
+        },
+        {
+          "tool_id": 2,
+          "action": "explore",
+          "candidate_id": "transfer_126_94",
+          "object_id": null,
+          "started_s": 17.100000891,
+          "observation_id": 3,
+          "status": "SUCCEEDED",
+          "reason": "exploration_waypoint_reached",
+          "ended_s": 38.000001981,
+          "duration_s": 20.900001089999996
+        },
+        {
+          "tool_id": 3,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 38.900002028,
+          "observation_id": 5,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 53.7000028,
+          "duration_s": 14.800000771999997
+        },
+        {
+          "tool_id": 4,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 54.900002863,
+          "observation_id": 7,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 70.566670347,
+          "duration_s": 15.666667484000001
+        },
+        {
+          "tool_id": 5,
+          "action": "explore",
+          "candidate_id": "frontier_128_112",
+          "object_id": null,
+          "started_s": 71.700003739,
+          "observation_id": 9,
+          "status": "SUCCEEDED",
+          "reason": "exploration_waypoint_reached",
+          "ended_s": 88.700004626,
+          "duration_s": 17.000000887
+        },
+        {
+          "tool_id": 6,
+          "action": "scan",
+          "candidate_id": null,
+          "object_id": null,
+          "started_s": 90.100004699,
+          "observation_id": 11,
+          "status": "SUCCEEDED",
+          "reason": "scan_completed",
+          "ended_s": 110.300005752,
+          "duration_s": 20.20000105300001
+        },
+        {
+          "tool_id": 7,
+          "action": "explore",
+          "candidate_id": "frontier_184_80",
+          "object_id": null,
+          "started_s": 111.700005825,
+          "observation_id": 13,
+          "status": "ABORTED",
+          "reason": "target_observed_while_exploring",
+          "ended_s": 177.100009236,
+          "duration_s": 65.400003411
+        }
+      ],
+      "consecutive_holds": 0,
+      "max_consecutive_holds": 3
+    }
+  },
+  {
+    "event": "agent_tool_started",
+    "sim_time": 179.300009351,
+    "tool_id": 8,
+    "action": "approach",
+    "candidate_id": "approach_obj_003",
+    "object_id": "obj_003",
+    "started_s": 179.300009351,
+    "observation_id": 16,
+    "position": [
+      2.325000000000001,
+      -0.7749999999999999,
+      1.0
+    ]
+  },
+  {
+    "event": "decision",
+    "sim_time": 179.300009351,
+    "action": {
+      "task_id": "26a5fd13127a",
+      "observation_id": 16,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "reason_code": "target_visible"
+    },
+    "map_snapshot": "diagnostics/00501_decision.npz",
+    "planner_feedback": {
+      "t": 179.233,
+      "state": "EXEC_TRAJ",
+      "have_target": true,
+      "tracking_error": 0.19588,
+      "goal_error": 1.32988,
+      "goal_occupancy": 0,
+      "tracking_recoveries": 1,
+      "local_target": [
+        0.977712,
+        -0.819174,
+        0.995775
+      ],
+      "observed_guide_valid": true,
+      "heading_paused": true,
+      "guide_time": 164.767,
+      "runtime_revision": "measured_guide_handoff_v11",
+      "observed_path": [
+        [
+          0.977712,
+          -0.819174,
+          0.995775
+        ],
+        [
+          1.575,
+          -0.675,
+          1
+        ]
+      ]
+    },
+    "tracking_feedback": {
+      "t": 178.966676,
+      "mode": "SEMANTIC_HOLD",
+      "heading_error_deg": 105.02164272398812,
+      "translation_scale": 0.0,
+      "target_yaw": 1.5341092578495297,
+      "position_error": 0.19696404480264385,
+      "position": [
+        0.2673916816711426,
+        -0.9158326983451843,
+        0.9994802474975586
+      ],
+      "reference_position": [
+        0.2777124631919101,
+        -0.719174151862593,
+        0.9957745074671523
+      ],
+      "reference_velocity": [
+        -0.007455362938344299,
+        -0.03405471518635745,
+        -0.0003622919321060174
+      ],
+      "command_velocity": [
+        0.0,
+        0.0,
+        0.00020818753243468307
+      ],
+      "yaw": -0.2988641935372094,
+      "trajectory_id": 12,
+      "published_velocity": [
+        -0.004283738136291504,
+        -0.001990747451782227,
+        0.000415802001953125
+      ],
+      "published_yaw_rate": 0.25
+    }
+  },
+  {
+    "event": "agent_tool_result",
+    "sim_time": 207.900010842,
+    "tool_id": 8,
+    "action": "approach",
+    "candidate_id": "approach_obj_003",
+    "object_id": "obj_003",
+    "started_s": 179.300009351,
+    "observation_id": 16,
+    "position": [
+      2.325000000000001,
+      -0.7749999999999999,
+      1.0
+    ],
+    "status": "SUCCEEDED",
+    "reason": "visual_identity_range_heading_and_hold_verified",
+    "ended_s": 207.900010842,
+    "duration_s": 28.600001491
+  },
+  {
+    "event": "result",
+    "sim_time": 207.900010842,
+    "status": "SUCCEEDED",
+    "reason": "visual_identity_range_heading_and_hold_verified",
+    "policy": "qwen",
+    "frames": 1038,
+    "llm_calls": 8,
+    "simulation_seconds": 207.600010827
+  }
+]

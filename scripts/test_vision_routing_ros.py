@@ -11,6 +11,10 @@ from semantic_debug_viewer import accept_debug
 
 class RoutingTests(unittest.TestCase):
     def test_raw_detection_and_processed_preview_saved_separately(self):
+        self.check_routing('range_preserve')
+    def test_calibrated_restoration_uses_raw_detection_and_saves_preview(self):
+        self.check_routing('calibrated_restore')
+    def check_routing(self,method):
         rgb=np.full((20,24,3),[20,50,100],np.uint8);depth=np.full((20,24),2,np.float32)
         header=NS(stamp=NS(sec=1,nanosec=0))
         position=NS(x=0.,y=0.,z=1.);q=NS(w=1.,x=0.,y=0.,z=0.)
@@ -19,7 +23,7 @@ class RoutingTests(unittest.TestCase):
                'pose':NS(pose=NS(position=position,orientation=q)),
                'info':NS(k=[20.,0,12,0,20.,10,0,0,1],d=[0.]*5,distortion_model='plumb_bob')}
         with tempfile.TemporaryDirectory() as d:
-            n=NS(frame=frame,last_processed=-1.,vision=VisionFrontend({**load_vision(),'method':'range_preserve','detector_source':'raw'}),
+            n=NS(frame=frame,last_processed=-1.,vision=VisionFrontend({**load_vision(),'method':method,'detector_source':'raw'}),
                  color_model=Mock(),detector=Mock(),memory=Mock(),grid=Mock(),odom=NS(pose=NS(pose=NS(position=position))),
                  frames=0,path=[],last_snapshot=0.,runtime={'execution':{'snapshot_interval_s':.1}},args=NS(output=Path(d)),record=Mock())
             n.detector.predict.return_value=[];n.memory.observe.return_value=[]

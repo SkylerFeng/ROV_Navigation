@@ -1,12 +1,15 @@
 """Package completed complex trials with honest success/failure metrics."""
-import argparse,json,contextlib,io,shutil
+import argparse,json,contextlib,io
 from pathlib import Path
 from package_agent_validation import package
 from plot_complex_semantic import plot
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('runs',type=Path);p.add_argument('--output',type=Path,required=True);a=p.parse_args();rows=[]
-    cases=json.loads(Path('config/semantic/complex_suite.json').read_text())
+    p=argparse.ArgumentParser();p.add_argument('runs',type=Path);p.add_argument('--output',type=Path,required=True)
+    p.add_argument('--cases',type=Path,default=Path('config/semantic/complex_suite.json'))
+    p.add_argument('--layouts',type=Path)
+    a=p.parse_args();rows=[]
+    cases=json.loads(a.cases.read_text())
     for c in cases:
         run=a.runs/c['name'];out=a.output/c['name']
         if not (run/'semantic/result.json').exists():continue
@@ -24,7 +27,7 @@ def main():
         rows.append(row)
     a.output.mkdir(parents=True,exist_ok=True)
     (a.output/'summary.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
-    plot(a.output,a.runs)
+    plot(a.output,a.runs,layouts=a.layouts)
     lines=['# 复杂场景真实导航结果','','使用真实 Qwen API + Isaac Sim。表中时间为仿真秒，路径为实际测量；失败也保留。','','| 场景 | 状态 | 时间s | 航程m | 接触对 | 离线审核 | 初始不可见且通过 |','|---|---|---:|---:|---:|---|---|']
     for r in rows:lines.append(f"| {r['name']} | {r['runtime_status']} | {r['simulation_seconds']:.1f} | {r['path_length_m']:.2f} | {r['contact_pairs']} | {r['offline_verified']} | {r['exploration_verified']} |")
     lines+=['','[布局与实测轨迹](complex_scenes.png)。每个场景子目录保留 `trajectory.png`、`last_camera_raw.png`、`latest_detection.jpg`、`agent_trace.md`、`audit.json` 和事件日志。',

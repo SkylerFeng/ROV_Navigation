@@ -1,0 +1,60 @@
+#usda 1.0
+(
+ defaultPrim = "World"
+ subLayers = [@pool_platform_semantic.usda@]
+)
+over "World" {
+ over "SemanticObjects" {
+  over "YellowPipe" {
+   double3 xformOp:translate = (-3.18, 1.24, 1.12)
+   float xformOp:rotateZ = 25.0
+  }
+  over "BluePipe" {
+   double3 xformOp:translate = (3.6, -0.25, 1.12)
+   float xformOp:rotateZ = 65.0
+  }
+  over "YellowBox" {
+   double3 xformOp:translate = (2.0, 1.35, 1.05)
+   float xformOp:rotateZ = 10.0
+  }
+  over "RedBox" {
+   double3 xformOp:translate = (-2.8, -1.0, 1.05)
+   float xformOp:rotateZ = 15.0
+  }
+  def Cube "InletLowerScreen" (prepend apiSchemas = ["PhysicsCollisionAPI"]) {
+   double size = 1
+   color3f[] primvars:displayColor = [(0.25, 0.28, 0.3)]
+   double3 xformOp:translate = (-0.75, -0.85, 1.16)
+   float3 xformOp:scale = (0.24, 2.7, 1.04)
+   uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+  }
+  def Cube "OutletUpperScreen" (prepend apiSchemas = ["PhysicsCollisionAPI"]) {
+   double size = 1
+   color3f[] primvars:displayColor = [(0.25, 0.28, 0.3)]
+   double3 xformOp:translate = (1.2, 1.1, 1.16)
+   float3 xformOp:scale = (0.26, 2.65, 1.04)
+   uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+  }
+  def Cube "PipeScreen" (prepend apiSchemas = ["PhysicsCollisionAPI"]) {
+   double size = 1
+   color3f[] primvars:displayColor = [(0.25, 0.28, 0.3)]
+   double3 xformOp:translate = (2.7, 0.47, 1.16)
+   float3 xformOp:scale = (0.25, 1.12, 1.04)
+   uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+  }
+  def Cube "RackNorth" (prepend apiSchemas = ["PhysicsCollisionAPI"]) {
+   double size = 1
+   color3f[] primvars:displayColor = [(0.25, 0.28, 0.3)]
+   double3 xformOp:translate = (3.7, 1.35, 1.16)
+   float3 xformOp:scale = (0.65, 0.44, 1.04)
+   uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+  }
+  def Cube "RackSouth" (prepend apiSchemas = ["PhysicsCollisionAPI"]) {
+   double size = 1
+   color3f[] primvars:displayColor = [(0.25, 0.28, 0.3)]
+   double3 xformOp:translate = (2.0, -2.55, 1.16)
+   float3 xformOp:scale = (0.64, 0.46, 1.04)
+   uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+  }
+ }
+}

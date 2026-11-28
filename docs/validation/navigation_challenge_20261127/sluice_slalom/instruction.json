@@ -1,0 +1,22 @@
+{
+  "instruction": "找到蓝色管子，不要黄色管子，停在距离蓝色管子表面一米的位置。",
+  "resolution": {
+    "status": "accepted",
+    "category": "pipe",
+    "color": "blue",
+    "surface_standoff_m": 1.0,
+    "reason": "Target is explicitly identified as blue pipe; yellow pipe is negated. Distance 1m is within supported range."
+  },
+  "provider": "qwen",
+  "model": "qwen3.8-flash",
+  "latency_wall_s": 1.0844056549995003,
+  "usage": {
+    "prompt_tokens": 418,
+    "total_tokens": 487,
+    "completion_tokens": 69,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 418
+    }
+  }
+}

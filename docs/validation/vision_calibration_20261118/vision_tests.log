@@ -1,0 +1,34 @@
+test_color_fit_handles_unidentifiable_scatter_and_recovers_other_channels (test_underwater_optics.OpticsTests) ... ok
+test_duplicate_reference_cannot_be_independent_validation (test_underwater_optics.OpticsTests) ... ok
+test_independent_length_validation_detects_wrong_intrinsics (test_underwater_optics.OpticsTests) ... ok
+test_known_inverse_and_weak_signal_fallback (test_underwater_optics.OpticsTests) ... ok
+test_luma_fusion_preserves_chromaticity_on_odd_and_tiny_images (test_underwater_optics.OpticsTests) ... ok
+test_new_restore_rejects_invalid_range_edges_and_wrong_scatter (test_underwater_optics.OpticsTests) ... ok
+test_optical_z_conversion_precedes_remap (test_underwater_optics.OpticsTests) ... ok
+test_srgb_domain_roundtrip_and_hue_safe_gamut (test_underwater_optics.OpticsTests) ... ok
+test_training_outlier_is_reported_without_using_holdout_for_selection (test_underwater_optics.OpticsTests) ... ok
+test_unsupported_zero_distortion_and_bad_profile_fail_before_localization (test_underwater_optics.OpticsTests) ... ok
+test_missing_board_cannot_produce_calibration (test_underwater_calibration.CalibrationTests) ... ok
+test_rendered_board_recovers_known_intrinsics_and_holdout (test_underwater_calibration.CalibrationTests) ... ok
+test_bad_geometry_rejected (test_semantic_vision.VisionTests) ... ok
+test_distance_inverse_has_separate_coefficients (test_semantic_vision.VisionTests) ... ok
+test_geometry_matches_opencv_and_invalid_border (test_semantic_vision.VisionTests) ... ok
+test_identity_no_double_distortion (test_semantic_vision.VisionTests) ... ok
+test_methods_are_bounded_and_do_not_mutate (test_semantic_vision.VisionTests) ... ok
+test_recovered_normalized_rays (test_semantic_vision.VisionTests) ... ok
+test_bad_gains_rejected_by_loader (test_vision_color_preservation.PreservationTests) ... ok
+test_explicit_neutral_mask_not_blue_scene (test_vision_color_preservation.PreservationTests) ... ok
+test_exposure_preserves_channel_ratios_and_gray (test_vision_color_preservation.PreservationTests) ... ok
+test_neutral_uncalibrated_is_identity_even_blue_dominated (test_vision_color_preservation.PreservationTests) ... ok
+test_range_preserve_invalid_depth_unchanged_and_dark_neutral (test_vision_color_preservation.PreservationTests) ... ok
+test_calibrated_restoration_uses_raw_detection_and_saves_preview (test_vision_routing_ros.RoutingTests) ... ok
+test_preview_timestamp_mismatch_or_error_clears_old_preview (test_vision_routing_ros.RoutingTests) ... ok
+test_raw_detection_and_processed_preview_saved_separately (test_vision_routing_ros.RoutingTests) ... ok
+test_bad_or_missing_frame_never_keeps_old_image (test_semantic_debug_camera.CameraTests) ... ok
+test_detector_only_boxes_remain_visible (test_semantic_debug_camera.CameraTests) ... ok
+test_rgb_channels_dimensions_and_timestamp (test_semantic_debug_camera.CameraTests) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 1.407s
+
+OK

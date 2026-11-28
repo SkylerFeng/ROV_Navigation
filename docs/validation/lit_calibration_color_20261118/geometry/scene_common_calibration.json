@@ -1,0 +1,229 @@
+{
+  "model": "plumb_bob",
+  "resolution": [
+    640,
+    360
+  ],
+  "k": [
+    [
+      318.1402843556954,
+      0.0,
+      318.7313128758502
+    ],
+    [
+      0.0,
+      317.75717790731323,
+      179.28805009576473
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "d": [
+    -0.003936180847754218,
+    0.0007928355063124271,
+    -0.000642791174257181,
+    -0.0002904551906180594,
+    0.0021975633948099036
+  ],
+  "train_rms_px": 0.17855222113279506,
+  "train_images": [
+    "view_03",
+    "view_06",
+    "view_07",
+    "view_10",
+    "view_11",
+    "view_12",
+    "view_13",
+    "view_16",
+    "view_18",
+    "view_19",
+    "view_20",
+    "view_22",
+    "view_23"
+  ],
+  "rejected_train_images": [
+    "view_01"
+  ],
+  "holdout": [
+    {
+      "file": "view_00",
+      "rms_px": 0.18641428649425507,
+      "independent_corner_rms_px": 0.19835837185382843,
+      "pose_corners": 27,
+      "test_corners": 27,
+      "estimated_board_distance_m": 0.778521912125913
+    },
+    {
+      "file": "view_09",
+      "rms_px": 0.1915966123342514,
+      "independent_corner_rms_px": 0.1951090395450592,
+      "pose_corners": 27,
+      "test_corners": 27,
+      "estimated_board_distance_m": 0.8901459985112273
+    },
+    {
+      "file": "view_15",
+      "rms_px": 0.2270149290561676,
+      "independent_corner_rms_px": 0.2527007460594177,
+      "pose_corners": 27,
+      "test_corners": 27,
+      "estimated_board_distance_m": 0.8957081487083505
+    },
+    {
+      "file": "view_21",
+      "rms_px": 0.21303673088550568,
+      "independent_corner_rms_px": 0.23960994184017181,
+      "pose_corners": 27,
+      "test_corners": 27,
+      "estimated_board_distance_m": 0.8622098440118432
+    }
+  ],
+  "train_view_rms_px": [
+    0.21825218196141286,
+    0.20166968314943123,
+    0.1994931011260524,
+    0.17633450155100622,
+    0.14201664900237213,
+    0.1871402690580132,
+    0.14833746665862613,
+    0.1642232679842684,
+    0.18614263076304916,
+    0.16671594632909342,
+    0.16769077730543547,
+    0.1872450074133622,
+    0.1595867909973839
+  ],
+  "intrinsics_stddev": [
+    0.9744520633358972,
+    0.9998622083795465,
+    0.6777050223287939,
+    0.5158465007497194,
+    0.005304400847174775,
+    0.01986351119855364,
+    0.00043460108481432766,
+    0.0006282111249997199,
+    0.02258371671020203,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "holdout_spatial_4x3": [
+    {
+      "cell_xy": [
+        0,
+        0
+      ],
+      "corners": 2,
+      "rms_px": 0.28902167081832886
+    },
+    {
+      "cell_xy": [
+        1,
+        0
+      ],
+      "corners": 9,
+      "rms_px": 0.19363521039485931
+    },
+    {
+      "cell_xy": [
+        2,
+        0
+      ],
+      "corners": 9,
+      "rms_px": 0.24646757543087006
+    },
+    {
+      "cell_xy": [
+        3,
+        0
+      ],
+      "corners": 0,
+      "rms_px": null
+    },
+    {
+      "cell_xy": [
+        0,
+        1
+      ],
+      "corners": 4,
+      "rms_px": 0.2817847728729248
+    },
+    {
+      "cell_xy": [
+        1,
+        1
+      ],
+      "corners": 38,
+      "rms_px": 0.2328367531299591
+    },
+    {
+      "cell_xy": [
+        2,
+        1
+      ],
+      "corners": 27,
+      "rms_px": 0.23636780679225922
+    },
+    {
+      "cell_xy": [
+        3,
+        1
+      ],
+      "corners": 0,
+      "rms_px": null
+    },
+    {
+      "cell_xy": [
+        0,
+        2
+      ],
+      "corners": 0,
+      "rms_px": null
+    },
+    {
+      "cell_xy": [
+        1,
+        2
+      ],
+      "corners": 9,
+      "rms_px": 0.13259239494800568
+    },
+    {
+      "cell_xy": [
+        2,
+        2
+      ],
+      "corners": 10,
+      "rms_px": 0.16395896673202515
+    },
+    {
+      "cell_xy": [
+        3,
+        2
+      ],
+      "corners": 0,
+      "rms_px": null
+    }
+  ],
+  "image_coverage_fraction_8x6": 0.5416666666666666,
+  "estimated_training_range_m": [
+    0.836465286886586,
+    1.5262010436158306
+  ],
+  "estimated_tilt_deg": [
+    5.835111541344512,
+    25.498506231291497
+  ],
+  "quality_warnings": [],
+  "metric_validation_complete": false,
+  "warning": "Empirical central model, not explicit flat-port refraction. Holdout corner/pose checks are not independent metric-distance validation."
+}

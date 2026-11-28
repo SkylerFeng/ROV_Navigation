@@ -230,3 +230,24 @@ max_velocity、max_acceleration、max_heading_error_deg 等导航参数也可放
 - 周期 `perception` 事件含所有采样 YOLO 框的支撑模式与拒绝原因；有框时保存 `sensor_snapshot`；决策/失败事件含 `map_snapshot` 与规划/跟踪反馈。它们是周期采样，不是完整录像。
 
 真实 Qwen + Isaac 三场原布局本轮均通过严格离线审核；每场一次，不代表成功率。详情与轨迹见 [本轮工作记录](../docs/navigation_stability_20261118.md)。未自动提交 GitHub。
+
+
+## 2026-11-18 水下标定与保色恢复接口
+
+- `semantic/vision.json`：统一参数入口；`calibration` 指定几何标定，`input_depth_type` 区分 `ray_range` 和 `optical_z`。当前 OceanSim 仍采用 `ray_range`。
+- `semantic/vision_profiles/calibrated_restore.json`：已知水质的受限颜色恢复与亮度融合；`luma_fusion.json`：无水质时只做保色提亮；`oceansim_measured_20261118.json`：历史成对参考拟合，仅约 0.717–3.583 m 范围验证。
+- 三个新 profile 均保持 `detector_source=raw`、`color_source=raw`：处理图用于预览，原图经必要几何校正后用于 YOLO 和颜色定位。当前默认 `method=none` 不变。
+- `restoration` 控制数值域、距离范围、深度边缘保护、弱透射和恢复混合；`luma_fusion` 控制金字塔与细节强度。切换数值域或真实水质需要重新标定。
+- 使用 `--vision-config <profile.json>` 加载一个覆盖配置；几何与颜色 patch 需先合并，不支持重复参数自动叠加。
+- `scripts/calibrate_underwater_camera.py`、`scripts/validate_underwater_geometry.py`、`scripts/calibrate_underwater_color.py` 分别提供几何拟合、独立长度验证和成对颜色拟合。合成验证不代表真实水下精度，颜色拟合不是完整 Sea-thru。
+
+方法、对照图、实测范围和 GUI 启动命令见 [本轮工作记录](../docs/underwater_calibration_color_20261118.md)。
+
+## 2026-11-18 ROV 机载补光
+
+- `lighting.json`：独立照明参数入口；默认 `mode=scene` 保留原场景。`lighting_profiles/inspection.json` 启用前向双侧白灯，`scene.json` / `off.json` 用于对比。
+- `run_semantic_trial.py --lighting-config` 会冻结灯光配置；`run_sim.py` 根据配置创建随体 USD 灯，保存 `sim/lighting.json`。直接启动仿真可用 `ROV_LIGHTING_CONFIG`。
+- `intensity`、`exposure`、`color_rgb`、`positions_body_m`、`radius_m`、`cone_half_angle_deg`、`cone_softness` 分别调节渲染强度、灯曝光、颜色、安装位置、光源尺寸和光束。强度不是实测瓦数。
+- 中档候选每盏 450；900 时红箱固定视角漏检。补光不能直接当作识别提升，未全局替换旧灯。
+
+[实测对比、局限与 GUI 命令](../docs/rov_lighting_20261118.md)。

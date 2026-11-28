@@ -1,0 +1,11 @@
+{
+  "config/semantic/challenge_scenes.json": "a68c195f385d0ebe00dc8ffefec434f03c52de615e82cf2bc793768f6d4dcdac",
+  "config/semantic/challenge_suite.json": "77c61ce25d2e34b93fcd4a2c6cbac2f64939df3c8e82a9511d22a2e5bab84f27",
+  "config/maps/platform_static_collision_005.npz": "0953f1a564e4bc2a703a18ee450b377b1a51f26f927661932fbdb634f8b2b6f4",
+  "scenes/pool_platform_semantic_complex_sluice_slalom.usda": "db46414fa7da42eb1716d203938492bd31ec932fa6babc24526ab272ad484387",
+  "scenes/pool_platform_semantic_complex_sluice_slalom.truth.json": "4cc8aff6a3882d508de21ebd00ef1ed2ef1784e4273bd6157e5050d6f5d28c8c",
+  "scenes/pool_platform_semantic_complex_occluded_service_bay.usda": "e441b68dba8a0fc9d40c420f2408841172b68594c4b35c8fae2b591e824fcf1e",
+  "scenes/pool_platform_semantic_complex_occluded_service_bay.truth.json": "1095b2b0462ccc1fc65f94a1f7a1ae879a3806890b06bc1bd32cc3df6c0b2ca3",
+  "scenes/pool_platform_semantic_complex_wrong_hint_split_rack.usda": "a41925912100e1b17d8d1ce3b718041b29904194bfc06ede07343a5dcf00eb43",
+  "scenes/pool_platform_semantic_complex_wrong_hint_split_rack.truth.json": "b24de12ff952386e71b800822d61ec8605dbc8180bcd4ef6220461f1a04eb93e"
+}

@@ -1,0 +1,5 @@
+{
+  "method": "luma_fusion",
+  "detector_source": "raw",
+  "color_source": "raw"
+}

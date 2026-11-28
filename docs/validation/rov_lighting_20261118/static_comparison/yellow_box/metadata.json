@@ -1,0 +1,73 @@
+{
+  "scene": "/home/ache/Coding/rov_navigation/scenes/pool_platform_semantic_yellow_box_turn.usda",
+  "source_run": "logs/meeting_report_20261111/yellow_box",
+  "view_time": 63.300003301,
+  "objects": [
+    {
+      "id": "YellowBox",
+      "category": "box",
+      "color": "yellow",
+      "pixels": 26409,
+      "bbox": [
+        280,
+        118,
+        444,
+        297
+      ]
+    }
+  ],
+  "rigid_body_disabled_for_static_capture": true,
+  "robot_position": [
+    -3.2233290672302246,
+    0.36848774552345276,
+    0.9997235536575317
+  ],
+  "reference": "Same rendered LdrColor before OceanSim UW_render; not an in-air ground-truth photograph. Re-rendered historical viewpoint, not identical historical exposure.",
+  "attenuation_rgb": [
+    0.05000000074505806,
+    0.05000000074505806,
+    0.05000000074505806
+  ],
+  "backscatter_rgb": [
+    0.05000000074505806,
+    0.05000000074505806,
+    0.20000000298023224
+  ],
+  "veiling_rgb": [
+    0.0,
+    0.3100000023841858,
+    0.23999999463558197
+  ],
+  "sha256": {
+    "/home/ache/Coding/rov_navigation/scenes/pool_platform_semantic_yellow_box_turn.usda": "66d2380513e865a8e7a6437cf9e362ef82ac80730575025cd83b3a0b76b51c9b",
+    "/home/ache/Coding/rov_navigation/scripts/capture_vision_reference.py": "0ee33f4bf373fc695f9b725dc62f09a24ca5f7c241baaf368391b975deceed34"
+  },
+  "lighting_sweep": [
+    {
+      "name": "scene",
+      "mode": "scene",
+      "intensity_per_lamp": 250.0
+    },
+    {
+      "name": "off",
+      "mode": "off",
+      "intensity_per_lamp": 0
+    },
+    {
+      "name": "low",
+      "mode": "inspection",
+      "intensity_per_lamp": 150
+    },
+    {
+      "name": "medium",
+      "mode": "inspection",
+      "intensity_per_lamp": 450
+    },
+    {
+      "name": "high",
+      "mode": "inspection",
+      "intensity_per_lamp": 900
+    }
+  ],
+  "comparison": "Same scene, robot/camera poses, original ambient lights and OceanSim coefficients; scene light replaced only for off/inspection. Each mode warmed for 45 render frames. Exposure is unchanged, renderer defaults recorded separately."
+}

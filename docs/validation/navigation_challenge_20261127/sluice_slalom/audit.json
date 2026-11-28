@@ -1,0 +1,108 @@
+{
+  "target": {
+    "id": "BluePipe",
+    "category": "pipe",
+    "color": "blue",
+    "position": [
+      3.6,
+      -0.25,
+      1.12
+    ],
+    "yaw": 65
+  },
+  "instruction": "找到蓝色管子，不要黄色管子，停在距离蓝色管子表面一米的位置。",
+  "policy": "qwen",
+  "scene": "pool_platform_semantic_complex_sluice_slalom",
+  "runtime_status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "simulation_seconds": 207.600010827,
+  "frames": 1038,
+  "path_length_m": 7.895075632606433,
+  "actual_ego_updates": 12,
+  "contact_pairs": 1,
+  "contact_min_separation_m": 0.08445537090301514,
+  "max_contact_impulse_norm": 0,
+  "physics_mode": "hydrodynamics",
+  "component_model_file": "config/hydrodynamic_components/bluerov_mesh.json",
+  "target_initially_detected": false,
+  "actions": [
+    {
+      "sim_time": 1.500000078,
+      "task_id": "26a5fd13127a",
+      "observation_id": 1,
+      "action": "scan",
+      "reason_code": "initial_scan_required"
+    },
+    {
+      "sim_time": 17.100000891,
+      "task_id": "26a5fd13127a",
+      "observation_id": 3,
+      "action": "explore",
+      "candidate_id": "transfer_126_94",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 38.900002028,
+      "task_id": "26a5fd13127a",
+      "observation_id": 5,
+      "action": "scan",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 54.900002863,
+      "task_id": "26a5fd13127a",
+      "observation_id": 7,
+      "action": "scan",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 71.700003739,
+      "task_id": "26a5fd13127a",
+      "observation_id": 9,
+      "action": "explore",
+      "candidate_id": "frontier_128_112",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 90.100004699,
+      "task_id": "26a5fd13127a",
+      "observation_id": 11,
+      "action": "scan",
+      "reason_code": "scan_unseen_area"
+    },
+    {
+      "sim_time": 111.700005825,
+      "task_id": "26a5fd13127a",
+      "observation_id": 13,
+      "action": "explore",
+      "candidate_id": "frontier_184_80",
+      "reason_code": "search_unseen_area"
+    },
+    {
+      "sim_time": 179.300009351,
+      "task_id": "26a5fd13127a",
+      "observation_id": 16,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "reason_code": "target_visible"
+    }
+  ],
+  "target_surface_error_median_m": 0.032956014073571675,
+  "target_surface_error_p95_m": 0.042269235677868965,
+  "llm_calls": 8,
+  "evidence_directory": "logs/challenge_20261127_v1/sluice_slalom",
+  "recorded_clock_valid": true,
+  "limitations": [
+    "single trial per scene; not a success-rate estimate",
+    "ideal range and true camera/robot pose",
+    "visible-surface centroid, not complete object reconstruction",
+    "fixture ground truth used offline only",
+    "horizontal surface distance is distance to rotated projected footprint; not optical range"
+  ],
+  "final_target_center_distance_xy_m": 1.352132974806068,
+  "final_target_surface_distance_xy_m": 1.0310198916587654,
+  "offline_verified": false,
+  "exploration_verified": false,
+  "contact_evidence": "positive_separation_zero_impulse_only"
+}

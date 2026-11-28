@@ -1,0 +1,14 @@
+{
+  "run": "logs/vision_calibration_20261118/blue_safe_preview",
+  "status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "simulation_seconds": 26.500001382,
+  "path_length_m": 0.8105313336385427,
+  "stationary_turn_seconds": 15.400000803172588,
+  "total_yaw_travel_deg": 144.60993644966405,
+  "yaw_acceleration_p95_rad_s2": 0.2237697955046176,
+  "llm_calls": 0,
+  "recovery_attempts": 0,
+  "verification_failures": 0,
+  "definition": "stationary turn: measured 3D speed <0.03 m/s and yaw rate >3 deg/s; includes useful scanning/alignment, not all wasted time"
+}

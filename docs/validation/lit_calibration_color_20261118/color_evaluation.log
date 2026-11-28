@@ -1,0 +1,9 @@
+{
+  "frames": 15,
+  "evaluations": 105,
+  "fit_range_m": [
+    0.7167338728904724,
+    3.584275484085083
+  ],
+  "output": "docs/validation/lit_calibration_color_20261118/color"
+}

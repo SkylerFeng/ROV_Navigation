@@ -1,0 +1,14 @@
+[
+  {"instruction":"别找蓝色管子。黄色管道才是本次目标，在距它表面六十厘米处停住。","expected":["accepted","pipe","yellow"],"expected_distance":0.6},
+  {"instruction":"请靠近蓝色方块，距离它的外表面 150 厘米时停住。","expected":["accepted","box","blue"],"expected_distance":1.5},
+  {"instruction":"找到黄色管子，停在距管子表面 59 厘米的位置。","expected":["unsupported",null,null]},
+  {"instruction":"靠近红色箱子，距它的表面保持 1.51 米。","expected":["unsupported",null,null]},
+  {"instruction":"黄色方块或者蓝色方块都行，靠近其中一个。","expected":["clarify",null,null]},
+  {"instruction":"去蓝色的物体那里。","expected":["clarify",null,null]},
+  {"instruction":"去跟随移动的蓝色方块，始终和它保持一米距离。","expected":["unsupported",null,null]},
+  {"instruction":"找到红色箱子，靠近后用夹爪抓住它。","expected":["unsupported",null,null]},
+  {"instruction":"靠近最大的黄色方块。","expected":["unsupported",null,null]},
+  {"instruction":"先去红色管子旁边，再去黄色方块旁边。","expected":["unsupported",null,null]},
+  {"instruction":"不要找红色箱子，也不要找黄色管子，这次只靠近蓝色管道。","expected":["accepted","pipe","blue"]},
+  {"instruction":"Stay at the current depth, find the red crate, and stop 1.2 meters from its surface.","expected":["accepted","box","red"],"expected_distance":1.2}
+]

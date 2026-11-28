@@ -1,0 +1,11 @@
+{
+  "color_source_hash_mismatches": [],
+  "geometry_source_hash_mismatches": [],
+  "color_frames": 15,
+  "color_method_evaluations": 105,
+  "checkerboard_captures": 48,
+  "geometry_method_evaluations": 10,
+  "scene_source_unchanged": true,
+  "regression_tests_passed": 34,
+  "docs_links_valid": true
+}

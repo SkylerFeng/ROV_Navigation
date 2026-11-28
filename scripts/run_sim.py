@@ -76,6 +76,9 @@ try:
     open_stage(C["scene_file"])
     world = World(stage_units_in_meters=1.0, physics_dt=1/60, rendering_dt=1/30)
     stage = world.stage
+    from rov_lighting import load_lighting, apply_lighting
+    lighting_evidence=apply_lighting(stage,load_lighting())
+    (OUTPUT/'lighting.json').write_text(json.dumps(lighting_evidence,indent=2))
     # Record the composed stage itself, independently of config names/screenshots.
     environment = stage.GetPrimAtPath("/World/Environment/Platform")
     water_prim = stage.GetPrimAtPath(C.get("water_prim", "/World/Water"))

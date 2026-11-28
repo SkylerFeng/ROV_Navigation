@@ -1,0 +1,22 @@
+{
+  "instruction": "请找到黄色管子，不要黄色方块，停在管子表面一米处。",
+  "resolution": {
+    "status": "accepted",
+    "category": "pipe",
+    "color": "yellow",
+    "surface_standoff_m": 1.0,
+    "reason": "Target is explicitly 'yellow pipe' (negation of yellow box ignored). Distance 1m is within [0.6, 1.5] range."
+  },
+  "provider": "qwen",
+  "model": "qwen3.8-flash",
+  "latency_wall_s": 1.1565738400004193,
+  "usage": {
+    "prompt_tokens": 417,
+    "total_tokens": 496,
+    "completion_tokens": 79,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 417
+    }
+  }
+}

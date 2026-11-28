@@ -1,10 +1,11 @@
 """Deterministic independent USD layers; truth metadata is offline-only."""
+import argparse
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def vec(v):return '('+', '.join(str(float(x)) for x in v)+')'
-def build():
-    cases=json.loads((ROOT/'config/semantic/complex_scenes.json').read_text());suite=[]
+def build(layouts=None, suite_path=None):
+    cases=json.loads((layouts or ROOT/'config/semantic/complex_scenes.json').read_text());suite=[]
     for case in cases:
         lines=['#usda 1.0','(defaultPrim = "World" subLayers = [@pool_platform_semantic.usda@])',
                'over "World" {',' over "SemanticObjects" {']
@@ -25,7 +26,15 @@ def build():
                'obstacles':case['obstacles']}
         scene.with_suffix('.truth.json').write_text(json.dumps(truth,indent=2)+'\n')
         suite.append({'name':case['name'],'scene':str(scene.relative_to(ROOT)),'instruction':case['instruction'],
-                      'search_region':case['search_region'],'task_config':'config/semantic/complex_task.json','wall_limit':850})
-    (ROOT/'config/semantic/complex_suite.json').write_text(json.dumps(suite,ensure_ascii=False,indent=2)+'\n')
+                      'search_region':case['search_region'],'task_config':'config/semantic/complex_task.json','wall_limit':850,
+                      **case.get('trial', {})})
+    (suite_path or ROOT/'config/semantic/complex_suite.json').write_text(json.dumps(suite,ensure_ascii=False,indent=2)+'\n')
     print('Built',len(cases),'independent scenes')
-if __name__=='__main__':build()
+if __name__=='__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--layouts', type=Path)
+    parser.add_argument('--suite-output', type=Path)
+    args = parser.parse_args()
+    if bool(args.layouts) != bool(args.suite_output):
+        parser.error('--layouts and --suite-output must be supplied together')
+    build(args.layouts, args.suite_output)

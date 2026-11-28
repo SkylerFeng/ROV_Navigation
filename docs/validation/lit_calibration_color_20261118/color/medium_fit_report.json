@@ -1,0 +1,100 @@
+{
+  "sample_count": 15000,
+  "channels": [
+    {
+      "channel": "R",
+      "attenuation_m_inv": 0.054384104474432225,
+      "backscatter_m_inv": 0.0,
+      "veiling": 0.0,
+      "backscatter_identifiable": false,
+      "fit_at_upper_bound": false,
+      "jacobian_condition": 820237741.6290874,
+      "fit_mae_domain": 0.0012335859339456198
+    },
+    {
+      "channel": "G",
+      "attenuation_m_inv": 0.0502327033342224,
+      "backscatter_m_inv": 0.013931988603891488,
+      "veiling": 0.9999999999999997,
+      "backscatter_identifiable": false,
+      "fit_at_upper_bound": true,
+      "jacobian_condition": 12376.355040349054,
+      "fit_mae_domain": 0.0010833641450833074
+    },
+    {
+      "channel": "B",
+      "attenuation_m_inv": 0.05026394639647809,
+      "backscatter_m_inv": 0.17351796367390884,
+      "veiling": 0.26193042958946033,
+      "backscatter_identifiable": true,
+      "fit_at_upper_bound": false,
+      "jacobian_condition": 35.702931195947734,
+      "fit_mae_domain": 0.0009676377513943757
+    }
+  ],
+  "fit_range_m": [
+    0.7167338728904724,
+    3.584275484085083
+  ],
+  "quality_warnings": [
+    "Channel R: backscatter magnitude/rate are not separately identified; use only as an effective correction within the measured range",
+    "Channel G: backscatter magnitude/rate are not separately identified; use only as an effective correction within the measured range"
+  ],
+  "physical_parameter_identification_complete": false,
+  "warning": "Paired-reference, constant-coefficient fit. Not full Sea-thru, not a sensor spectral calibration, and not valid outside measured illumination/range without validation.",
+  "holdout": [
+    {
+      "file": "/home/ache/Coding/rov_navigation/logs/rov_lighting_20261118/red_box/medium/paired.npz",
+      "pixels": 56551,
+      "raw_mae_0_255": 6.347538799785444,
+      "restored_mae_0_255": 0.4003053291129541,
+      "restoration_active_fraction": 0.6201302083333333,
+      "restoration_rejected_fraction": 0.0,
+      "restoration_domain": "renderer_ldr",
+      "restoration_range_m": [
+        0.7167338728904724,
+        3.584275484085083
+      ]
+    }
+  ],
+  "domain": "renderer_ldr",
+  "source_sha256": {
+    "/home/ache/Coding/rov_navigation/logs/rov_lighting_20261118/blue_pipe/medium/paired.npz": "7e639d96e9310a959c44e002b47e0fdfe9d532e43ac9df9397d7646fdd52e904",
+    "/home/ache/Coding/rov_navigation/logs/rov_lighting_20261118/yellow_box/medium/paired.npz": "cc1ce4f29e8e0732a028c8899c6ede60a1f97a00abb0636377f14cb37cafb804",
+    "/home/ache/Coding/rov_navigation/logs/rov_lighting_20261118/red_box/medium/paired.npz": "003f068ef302ea19aedc36656a865ff789fef9f7293461067c023431a4d70f04"
+  },
+  "train_sources": [
+    "/home/ache/Coding/rov_navigation/logs/rov_lighting_20261118/blue_pipe/medium/paired.npz",
+    "/home/ache/Coding/rov_navigation/logs/rov_lighting_20261118/yellow_box/medium/paired.npz"
+  ],
+  "holdout_sources": [
+    "/home/ache/Coding/rov_navigation/logs/rov_lighting_20261118/red_box/medium/paired.npz"
+  ],
+  "profile": {
+    "method": "calibrated_restore",
+    "detector_source": "raw",
+    "color_source": "raw",
+    "attenuation_rgb": [
+      0.054384104474432225,
+      0.0502327033342224,
+      0.05026394639647809
+    ],
+    "backscatter_rgb": [
+      0.0,
+      0.013931988603891488,
+      0.17351796367390884
+    ],
+    "veiling_rgb": [
+      0.0,
+      0.9999999999999997,
+      0.26193042958946033
+    ],
+    "restoration": {
+      "domain": "renderer_ldr",
+      "range_m": [
+        0.7167338728904724,
+        3.584275484085083
+      ]
+    }
+  }
+}

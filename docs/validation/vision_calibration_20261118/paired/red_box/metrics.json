@@ -1,0 +1,394 @@
+[
+  {
+    "case": "red_box",
+    "split": "held_out_colour_fit",
+    "method": "none",
+    "preprocessing_ms": 0.05234800119069405,
+    "all_valid": {
+      "pixels": 147379,
+      "hue_eligible_pixels": 134399,
+      "mae_0_255": 5.166620300947444,
+      "hue_error_deg": 6.065969944000244,
+      "chroma_l1": 0.18468067049980164,
+      "delta_e76": 5.849825859069824
+    },
+    "calibrated_support": {
+      "pixels": 70904,
+      "hue_eligible_pixels": 64476,
+      "mae_0_255": 4.681569446011508,
+      "hue_error_deg": 5.561872482299805,
+      "chroma_l1": 0.08581961691379547,
+      "delta_e76": 6.169857501983643
+    },
+    "processed_detector_ablation": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0
+    },
+    "objects": [
+      {
+        "id": "RedBox",
+        "expected_color": "red",
+        "all_valid": {
+          "pixels": 51488,
+          "hue_eligible_pixels": 45108,
+          "mae_0_255": 2.992270043505283,
+          "hue_error_deg": 7.457082271575928,
+          "chroma_l1": 0.32940757274627686,
+          "delta_e76": 2.433852195739746
+        },
+        "calibrated_support": {
+          "pixels": 605,
+          "hue_eligible_pixels": 0,
+          "mae_0_255": 3.6666666666666665,
+          "hue_error_deg": null,
+          "chroma_l1": 0.6673150062561035,
+          "delta_e76": 2.6586737632751465
+        }
+      }
+    ]
+  },
+  {
+    "case": "red_box",
+    "split": "held_out_colour_fit",
+    "method": "white_balance",
+    "preprocessing_ms": 4.509878999670036,
+    "all_valid": {
+      "pixels": 147379,
+      "hue_eligible_pixels": 134399,
+      "mae_0_255": 9.139341425847645,
+      "hue_error_deg": 35.52006530761719,
+      "chroma_l1": 0.15102176368236542,
+      "delta_e76": 12.920793533325195
+    },
+    "calibrated_support": {
+      "pixels": 70904,
+      "hue_eligible_pixels": 64476,
+      "mae_0_255": 9.102979615630524,
+      "hue_error_deg": 42.04283142089844,
+      "chroma_l1": 0.18795660138130188,
+      "delta_e76": 14.051139831542969
+    },
+    "processed_detector_ablation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "objects": [
+      {
+        "id": "RedBox",
+        "expected_color": "red",
+        "all_valid": {
+          "pixels": 51488,
+          "hue_eligible_pixels": 45108,
+          "mae_0_255": 8.696492386575512,
+          "hue_error_deg": 1.4468538761138916,
+          "chroma_l1": 0.11387412995100021,
+          "delta_e76": 12.329030990600586
+        },
+        "calibrated_support": {
+          "pixels": 605,
+          "hue_eligible_pixels": 0,
+          "mae_0_255": 4.889256198347107,
+          "hue_error_deg": null,
+          "chroma_l1": 0.33767086267471313,
+          "delta_e76": 3.4794180393218994
+        }
+      }
+    ]
+  },
+  {
+    "case": "red_box",
+    "split": "held_out_colour_fit",
+    "method": "range_preserve",
+    "preprocessing_ms": 21.457448001456214,
+    "all_valid": {
+      "pixels": 147379,
+      "hue_eligible_pixels": 134399,
+      "mae_0_255": 10.031080864076067,
+      "hue_error_deg": 0.514049768447876,
+      "chroma_l1": 0.0474662259221077,
+      "delta_e76": 7.9963250160217285
+    },
+    "calibrated_support": {
+      "pixels": 70904,
+      "hue_eligible_pixels": 64476,
+      "mae_0_255": 11.343516115686938,
+      "hue_error_deg": 0.49800238013267517,
+      "chroma_l1": 0.019786391407251358,
+      "delta_e76": 6.762444972991943
+    },
+    "processed_detector_ablation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "objects": [
+      {
+        "id": "RedBox",
+        "expected_color": "red",
+        "all_valid": {
+          "pixels": 51488,
+          "hue_eligible_pixels": 45108,
+          "mae_0_255": 5.914348974518334,
+          "hue_error_deg": 0.050810981541872025,
+          "chroma_l1": 0.10665612667798996,
+          "delta_e76": 10.24211597442627
+        },
+        "calibrated_support": {
+          "pixels": 605,
+          "hue_eligible_pixels": 0,
+          "mae_0_255": 4.130578512396694,
+          "hue_error_deg": null,
+          "chroma_l1": 0.19764874875545502,
+          "delta_e76": 5.529576778411865
+        }
+      }
+    ]
+  },
+  {
+    "case": "red_box",
+    "split": "held_out_colour_fit",
+    "method": "known_restore",
+    "preprocessing_ms": 46.089532999758376,
+    "all_valid": {
+      "pixels": 147379,
+      "hue_eligible_pixels": 134399,
+      "mae_0_255": 0.8161158193048761,
+      "hue_error_deg": 1.099398136138916,
+      "chroma_l1": 0.035550061613321304,
+      "delta_e76": 0.8305561542510986
+    },
+    "calibrated_support": {
+      "pixels": 70904,
+      "hue_eligible_pixels": 64476,
+      "mae_0_255": 0.7265410508104856,
+      "hue_error_deg": 0.8751827478408813,
+      "chroma_l1": 0.022408433258533478,
+      "delta_e76": 0.7221269607543945
+    },
+    "processed_detector_ablation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "objects": [
+      {
+        "id": "RedBox",
+        "expected_color": "red",
+        "all_valid": {
+          "pixels": 51488,
+          "hue_eligible_pixels": 45108,
+          "mae_0_255": 0.5538701574476901,
+          "hue_error_deg": 0.699345052242279,
+          "chroma_l1": 0.05955425277352333,
+          "delta_e76": 0.5079318284988403
+        },
+        "calibrated_support": {
+          "pixels": 605,
+          "hue_eligible_pixels": 0,
+          "mae_0_255": 1.0132231404958678,
+          "hue_error_deg": null,
+          "chroma_l1": 0.23400481045246124,
+          "delta_e76": 0.9531390070915222
+        }
+      }
+    ]
+  },
+  {
+    "case": "red_box",
+    "split": "held_out_colour_fit",
+    "method": "known_preview",
+    "preprocessing_ms": 60.73841699981131,
+    "all_valid": {
+      "pixels": 147379,
+      "hue_eligible_pixels": 134399,
+      "mae_0_255": 5.97361451314864,
+      "hue_error_deg": 1.182398796081543,
+      "chroma_l1": 0.04133966565132141,
+      "delta_e76": 4.937904357910156
+    },
+    "calibrated_support": {
+      "pixels": 70904,
+      "hue_eligible_pixels": 64476,
+      "mae_0_255": 6.682044266425966,
+      "hue_error_deg": 0.9532738924026489,
+      "chroma_l1": 0.023015199229121208,
+      "delta_e76": 4.129749298095703
+    },
+    "processed_detector_ablation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "objects": [
+      {
+        "id": "RedBox",
+        "expected_color": "red",
+        "all_valid": {
+          "pixels": 51488,
+          "hue_eligible_pixels": 45108,
+          "mae_0_255": 3.604101926662523,
+          "hue_error_deg": 0.6867460012435913,
+          "chroma_l1": 0.07495514303445816,
+          "delta_e76": 6.060654163360596
+        },
+        "calibrated_support": {
+          "pixels": 605,
+          "hue_eligible_pixels": 0,
+          "mae_0_255": 2.5922865013774103,
+          "hue_error_deg": null,
+          "chroma_l1": 0.24898673593997955,
+          "delta_e76": 2.8496413230895996
+        }
+      }
+    ]
+  },
+  {
+    "case": "red_box",
+    "split": "held_out_colour_fit",
+    "method": "fitted_restore",
+    "preprocessing_ms": 45.6294670002535,
+    "all_valid": {
+      "pixels": 147379,
+      "hue_eligible_pixels": 134399,
+      "mae_0_255": 3.1413204504486165,
+      "hue_error_deg": 3.6690213680267334,
+      "chroma_l1": 0.15385961532592773,
+      "delta_e76": 3.117379903793335
+    },
+    "calibrated_support": {
+      "pixels": 70904,
+      "hue_eligible_pixels": 64476,
+      "mae_0_255": 0.47183985858813793,
+      "hue_error_deg": 0.5654788017272949,
+      "chroma_l1": 0.021755820140242577,
+      "delta_e76": 0.490274041891098
+    },
+    "processed_detector_ablation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "objects": [
+      {
+        "id": "RedBox",
+        "expected_color": "red",
+        "all_valid": {
+          "pixels": 51488,
+          "hue_eligible_pixels": 45108,
+          "mae_0_255": 2.96640641185001,
+          "hue_error_deg": 7.457082271575928,
+          "chroma_l1": 0.32517945766448975,
+          "delta_e76": 2.4170749187469482
+        },
+        "calibrated_support": {
+          "pixels": 605,
+          "hue_eligible_pixels": 0,
+          "mae_0_255": 1.465564738292011,
+          "hue_error_deg": null,
+          "chroma_l1": 0.30748796463012695,
+          "delta_e76": 1.2308588027954102
+        }
+      }
+    ]
+  },
+  {
+    "case": "red_box",
+    "split": "held_out_colour_fit",
+    "method": "calibrated_restore",
+    "preprocessing_ms": 60.49727199933841,
+    "all_valid": {
+      "pixels": 147379,
+      "hue_eligible_pixels": 134399,
+      "mae_0_255": 6.315458783137354,
+      "hue_error_deg": 3.7318789958953857,
+      "chroma_l1": 0.15440873801708221,
+      "delta_e76": 4.961404323577881
+    },
+    "calibrated_support": {
+      "pixels": 70904,
+      "hue_eligible_pixels": 64476,
+      "mae_0_255": 7.069511828199632,
+      "hue_error_deg": 0.6965045928955078,
+      "chroma_l1": 0.022897249087691307,
+      "delta_e76": 4.323210716247559
+    },
+    "processed_detector_ablation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "objects": [
+      {
+        "id": "RedBox",
+        "expected_color": "red",
+        "all_valid": {
+          "pixels": 51488,
+          "hue_eligible_pixels": 45108,
+          "mae_0_255": 2.9800665527242596,
+          "hue_error_deg": 7.457082271575928,
+          "chroma_l1": 0.3253200352191925,
+          "delta_e76": 2.4327759742736816
+        },
+        "calibrated_support": {
+          "pixels": 605,
+          "hue_eligible_pixels": 0,
+          "mae_0_255": 2.628099173553719,
+          "hue_error_deg": null,
+          "chroma_l1": 0.3194526731967926,
+          "delta_e76": 2.567077398300171
+        }
+      }
+    ]
+  },
+  {
+    "case": "red_box",
+    "split": "held_out_colour_fit",
+    "method": "reference",
+    "preprocessing_ms": 1.5078180003911257,
+    "all_valid": {
+      "pixels": 147379,
+      "hue_eligible_pixels": 134399,
+      "mae_0_255": 0.0,
+      "hue_error_deg": 0.0,
+      "chroma_l1": 0.0,
+      "delta_e76": 0.0
+    },
+    "calibrated_support": {
+      "pixels": 70904,
+      "hue_eligible_pixels": 64476,
+      "mae_0_255": 0.0,
+      "hue_error_deg": 0.0,
+      "chroma_l1": 0.0,
+      "delta_e76": 0.0
+    },
+    "processed_detector_ablation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "objects": [
+      {
+        "id": "RedBox",
+        "expected_color": "red",
+        "all_valid": {
+          "pixels": 51488,
+          "hue_eligible_pixels": 45108,
+          "mae_0_255": 0.0,
+          "hue_error_deg": 0.0,
+          "chroma_l1": 0.0,
+          "delta_e76": 0.0
+        },
+        "calibrated_support": {
+          "pixels": 605,
+          "hue_eligible_pixels": 0,
+          "mae_0_255": 0.0,
+          "hue_error_deg": null,
+          "chroma_l1": 0.0,
+          "delta_e76": 0.0
+        }
+      }
+    ]
+  }
+]

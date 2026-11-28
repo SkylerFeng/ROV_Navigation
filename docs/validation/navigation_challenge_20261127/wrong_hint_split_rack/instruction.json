@@ -1,0 +1,22 @@
+{
+  "instruction": "请寻找黄色方块，不要黄色管子，停在离它表面一米的位置。",
+  "resolution": {
+    "status": "accepted",
+    "category": "box",
+    "color": "yellow",
+    "surface_standoff_m": 1.0,
+    "reason": "Target is explicitly 'yellow box' (synonym for cube/crate). Negation of 'yellow pipe' is ignored as per rules. Distance 1m is within [0.6, 1.5] range."
+  },
+  "provider": "qwen",
+  "model": "qwen3.8-flash",
+  "latency_wall_s": 1.2553025480001452,
+  "usage": {
+    "prompt_tokens": 418,
+    "total_tokens": 510,
+    "completion_tokens": 92,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 418
+    }
+  }
+}

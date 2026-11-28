@@ -1,0 +1,116 @@
+{
+  "runtime_access": "forbidden: offline evaluation labels only",
+  "objects": [
+    {
+      "id": "YellowPipe",
+      "category": "pipe",
+      "color": "yellow",
+      "position": [
+        -3.18,
+        1.24,
+        1.12
+      ],
+      "yaw": 25
+    },
+    {
+      "id": "BluePipe",
+      "category": "pipe",
+      "color": "blue",
+      "position": [
+        3.6,
+        -0.25,
+        1.12
+      ],
+      "yaw": 65
+    },
+    {
+      "id": "YellowBox",
+      "category": "box",
+      "color": "yellow",
+      "position": [
+        2.0,
+        1.35,
+        1.05
+      ],
+      "yaw": 10
+    },
+    {
+      "id": "RedBox",
+      "category": "box",
+      "color": "red",
+      "position": [
+        -2.8,
+        -1.0,
+        1.05
+      ],
+      "yaw": 15
+    }
+  ],
+  "obstacles": [
+    {
+      "name": "InletLowerScreen",
+      "position": [
+        -0.75,
+        -0.85,
+        1.16
+      ],
+      "size": [
+        0.24,
+        2.7,
+        1.04
+      ]
+    },
+    {
+      "name": "OutletUpperScreen",
+      "position": [
+        1.2,
+        1.1,
+        1.16
+      ],
+      "size": [
+        0.26,
+        2.65,
+        1.04
+      ]
+    },
+    {
+      "name": "PipeScreen",
+      "position": [
+        2.7,
+        0.47,
+        1.16
+      ],
+      "size": [
+        0.25,
+        1.12,
+        1.04
+      ]
+    },
+    {
+      "name": "RackNorth",
+      "position": [
+        3.7,
+        1.35,
+        1.16
+      ],
+      "size": [
+        0.65,
+        0.44,
+        1.04
+      ]
+    },
+    {
+      "name": "RackSouth",
+      "position": [
+        2.0,
+        -2.55,
+        1.16
+      ],
+      "size": [
+        0.64,
+        0.46,
+        1.04
+      ]
+    }
+  ]
+}

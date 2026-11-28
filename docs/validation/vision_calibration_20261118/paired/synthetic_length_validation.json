@@ -1,0 +1,327 @@
+{
+  "measurements": [
+    {
+      "id": "z0.7_x-0.32",
+      "pixels": [
+        [
+          18.34518591542968,
+          166.2273231296261
+        ],
+        [
+          232.7032126814551,
+          334.8459707995595
+        ]
+      ],
+      "depths_m": [
+        0.7844692473258591,
+        0.7164914514493526
+      ],
+      "known_length_m": 0.309864486509829
+    },
+    {
+      "id": "z0.7_x0",
+      "pixels": [
+        [
+          219.53119241788423,
+          169.17826708701818
+        ],
+        [
+          420.6361524373262,
+          334.89334191598255
+        ]
+      ],
+      "depths_m": [
+        0.7151615202176358,
+        0.7189881779278432
+      ],
+      "known_length_m": 0.309864486509829
+    },
+    {
+      "id": "z0.7_x0.32",
+      "pixels": [
+        [
+          406.73362366229316,
+          169.3715483715256
+        ],
+        [
+          621.0707496781931,
+          339.4385722649916
+        ]
+      ],
+      "depths_m": [
+        0.7126513874258577,
+        0.7879593898165056
+      ],
+      "known_length_m": 0.309864486509829
+    },
+    {
+      "id": "z1.5_x-0.32",
+      "pixels": [
+        [
+          78.59524332001692,
+          167.3215367494189
+        ],
+        [
+          177.8152123553022,
+          335.68813238177955
+        ]
+      ],
+      "depths_m": [
+        1.625546062097288,
+        1.5611534197509225
+      ],
+      "known_length_m": 0.48373546489791297
+    },
+    {
+      "id": "z1.5_x0",
+      "pixels": [
+        [
+          273.37335441192386,
+          169.53010885597104
+        ],
+        [
+          366.7319540514816,
+          334.4006714486784
+        ]
+      ],
+      "depths_m": [
+        1.5155197128378106,
+        1.5238110119040353
+      ],
+      "known_length_m": 0.48373546489791297
+    },
+    {
+      "id": "z1.5_x0.32",
+      "pixels": [
+        [
+          461.15571907297283,
+          168.89795063992318
+        ],
+        [
+          561.1920757677096,
+          337.72111592007593
+        ]
+      ],
+      "depths_m": [
+        1.553061492665374,
+        1.633278910657944
+      ],
+      "known_length_m": 0.48373546489791297
+    },
+    {
+      "id": "z3.0_x-0.32",
+      "pixels": [
+        [
+          104.15701566832641,
+          167.74098009538562
+        ],
+        [
+          153.3345419046912,
+          336.17140530616314
+        ]
+      ],
+      "depths_m": [
+        3.208738069709025,
+        3.1521421287752873
+      ],
+      "known_length_m": 0.8736131867136622
+    },
+    {
+      "id": "z3.0_x0",
+      "pixels": [
+        [
+          296.7093225037824,
+          169.6098624036864
+        ],
+        [
+          343.33137854198907,
+          334.3050764625076
+        ]
+      ],
+      "depths_m": [
+        3.0239047604049967,
+        3.0405262702367826
+      ],
+      "known_length_m": 0.8736131867136622
+    },
+    {
+      "id": "z3.0_x0.32",
+      "pixels": [
+        [
+          485.3979045663146,
+          168.62043918377287
+        ],
+        [
+          535.7529914428587,
+          337.06993823300564
+        ]
+      ],
+      "depths_m": [
+        3.136112242889275,
+        3.224406922210657
+      ],
+      "known_length_m": 0.8736131867136622
+    }
+  ],
+  "before": {
+    "depth_type": "ray_range",
+    "measurements": [
+      {
+        "id": "z0.7_x-0.32",
+        "known_length_m": 0.309864486509829,
+        "recovered_length_m": 0.29632866150575876,
+        "signed_error_m": -0.013535825004070245,
+        "absolute_relative_error": 0.04368304724601244,
+        "mean_depth_m": 0.7504803493876058
+      },
+      {
+        "id": "z0.7_x0",
+        "known_length_m": 0.309864486509829,
+        "recovered_length_m": 0.2810628290889239,
+        "signed_error_m": -0.028801657420905125,
+        "absolute_relative_error": 0.09294920416764677,
+        "mean_depth_m": 0.7170748490727394
+      },
+      {
+        "id": "z0.7_x0.32",
+        "known_length_m": 0.309864486509829,
+        "recovered_length_m": 0.29760473878681837,
+        "signed_error_m": -0.012259747723010639,
+        "absolute_relative_error": 0.03956486869824547,
+        "mean_depth_m": 0.7503053886211817
+      },
+      {
+        "id": "z1.5_x-0.32",
+        "known_length_m": 0.48373546489791297,
+        "recovered_length_m": 0.45301685901484456,
+        "signed_error_m": -0.030718605883068406,
+        "absolute_relative_error": 0.0635029021276148,
+        "mean_depth_m": 1.593349740924105
+      },
+      {
+        "id": "z1.5_x0",
+        "known_length_m": 0.48373546489791297,
+        "recovered_length_m": 0.4357767380056334,
+        "signed_error_m": -0.04795872689227959,
+        "absolute_relative_error": 0.09914246602200388,
+        "mean_depth_m": 1.5196653623709229
+      },
+      {
+        "id": "z1.5_x0.32",
+        "known_length_m": 0.48373546489791297,
+        "recovered_length_m": 0.4553813546639573,
+        "signed_error_m": -0.028354110233955676,
+        "absolute_relative_error": 0.058614908956364196,
+        "mean_depth_m": 1.5931702016616591
+      },
+      {
+        "id": "z3.0_x-0.32",
+        "known_length_m": 0.8736131867136622,
+        "recovered_length_m": 0.8112216724678115,
+        "signed_error_m": -0.062391514245850654,
+        "absolute_relative_error": 0.0714177798535226,
+        "mean_depth_m": 3.180440099242156
+      },
+      {
+        "id": "z3.0_x0",
+        "known_length_m": 0.8736131867136622,
+        "recovered_length_m": 0.7859000592412968,
+        "signed_error_m": -0.08771312747236537,
+        "absolute_relative_error": 0.10040270546089464,
+        "mean_depth_m": 3.03221551532089
+      },
+      {
+        "id": "z3.0_x0.32",
+        "known_length_m": 0.8736131867136622,
+        "recovered_length_m": 0.8135022616754685,
+        "signed_error_m": -0.06011092503819371,
+        "absolute_relative_error": 0.06880725468936383,
+        "mean_depth_m": 3.180259582549966
+      }
+    ],
+    "mean_absolute_relative_error": 0.07089834858018541,
+    "max_absolute_relative_error": 0.10040270546089464,
+    "warning": "Accuracy is limited to these independent range/length observations and their capture conditions. Range sensor calibration is also required."
+  },
+  "after": {
+    "depth_type": "ray_range",
+    "measurements": [
+      {
+        "id": "z0.7_x-0.32",
+        "known_length_m": 0.309864486509829,
+        "recovered_length_m": 0.3098677700786936,
+        "signed_error_m": 3.2835688645871386e-06,
+        "absolute_relative_error": 1.0596789911524704e-05,
+        "mean_depth_m": 0.7504803493876058
+      },
+      {
+        "id": "z0.7_x0",
+        "known_length_m": 0.309864486509829,
+        "recovered_length_m": 0.31001789548710607,
+        "signed_error_m": 0.0001534089772770586,
+        "absolute_relative_error": 0.0004950840898387122,
+        "mean_depth_m": 0.7170748490727394
+      },
+      {
+        "id": "z0.7_x0.32",
+        "known_length_m": 0.309864486509829,
+        "recovered_length_m": 0.31014151687660246,
+        "signed_error_m": 0.0002770303667734564,
+        "absolute_relative_error": 0.0008940371640964699,
+        "mean_depth_m": 0.7503053886211817
+      },
+      {
+        "id": "z1.5_x-0.32",
+        "known_length_m": 0.48373546489791297,
+        "recovered_length_m": 0.4837044250157401,
+        "signed_error_m": -3.103988217284526e-05,
+        "absolute_relative_error": 6.416705911648608e-05,
+        "mean_depth_m": 1.593349740924105
+      },
+      {
+        "id": "z1.5_x0",
+        "known_length_m": 0.48373546489791297,
+        "recovered_length_m": 0.4840107396571524,
+        "signed_error_m": 0.0002752747592394411,
+        "absolute_relative_error": 0.0005690605283562056,
+        "mean_depth_m": 1.5196653623709229
+      },
+      {
+        "id": "z1.5_x0.32",
+        "known_length_m": 0.48373546489791297,
+        "recovered_length_m": 0.4840472321157753,
+        "signed_error_m": 0.0003117672178623576,
+        "absolute_relative_error": 0.0006444994020195576,
+        "mean_depth_m": 1.5931702016616591
+      },
+      {
+        "id": "z3.0_x-0.32",
+        "known_length_m": 0.8736131867136622,
+        "recovered_length_m": 0.8736348043188864,
+        "signed_error_m": 2.1617605224233394e-05,
+        "absolute_relative_error": 2.474505370684021e-05,
+        "mean_depth_m": 3.180440099242156
+      },
+      {
+        "id": "z3.0_x0",
+        "known_length_m": 0.8736131867136622,
+        "recovered_length_m": 0.8741267563345014,
+        "signed_error_m": 0.0005135696208392604,
+        "absolute_relative_error": 0.0005878684395449601,
+        "mean_depth_m": 3.03221551532089
+      },
+      {
+        "id": "z3.0_x0.32",
+        "known_length_m": 0.8736131867136622,
+        "recovered_length_m": 0.8742118370040382,
+        "signed_error_m": 0.0005986502903759794,
+        "absolute_relative_error": 0.0006852578457840914,
+        "mean_depth_m": 3.180259582549966
+      }
+    ],
+    "mean_absolute_relative_error": 0.00044170181915276083,
+    "max_absolute_relative_error": 0.0008940371640964699,
+    "warning": "Accuracy is limited to these independent range/length observations and their capture conditions. Range sensor calibration is also required."
+  },
+  "note": "Synthetic independent endpoint lengths/ranges. No real camera, port or range sensor was calibrated."
+}
