@@ -1,0 +1,13 @@
+[
+  {
+    "name": "world_replay",
+    "kind": "world",
+    "weights": "artifacts/detectors/buoy_world_20261129/best.pt",
+    "prompts": [
+      "pipe",
+      "box",
+      "buoy",
+      "bottle"
+    ]
+  }
+]

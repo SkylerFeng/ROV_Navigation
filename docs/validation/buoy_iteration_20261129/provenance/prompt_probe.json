@@ -1,0 +1,398 @@
+[
+  {
+    "word": "buoy",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0.023137206211686134
+  },
+  {
+    "word": "buoy",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0.07446196675300598
+  },
+  {
+    "word": "buoy",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0.03736400231719017
+  },
+  {
+    "word": "buoy",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "buoy",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "buoy",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "floating buoy",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0.016143418848514557
+  },
+  {
+    "word": "floating buoy",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "floating buoy",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "floating buoy",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "floating buoy",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "floating buoy",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "mooring buoy",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "mooring buoy",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "mooring buoy",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "mooring buoy",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "mooring buoy",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "mooring buoy",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "fishing float",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "fishing float",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "fishing float",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "fishing float",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "fishing float",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "fishing float",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "red buoy",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0.010864450596272945
+  },
+  {
+    "word": "red buoy",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0.01150737889111042
+  },
+  {
+    "word": "red buoy",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0.023976491764187813
+  },
+  {
+    "word": "red buoy",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "red buoy",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "red buoy",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "a red buoy",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "a red buoy",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "a red buoy",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0.022116508334875107
+  },
+  {
+    "word": "a red buoy",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "a red buoy",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "a red buoy",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "orange buoy",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "orange buoy",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0.036276925355196
+  },
+  {
+    "word": "orange buoy",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0.01375608704984188
+  },
+  {
+    "word": "orange buoy",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "orange buoy",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0.012030225247144699
+  },
+  {
+    "word": "orange buoy",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "ball",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0.04845304787158966
+  },
+  {
+    "word": "ball",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0.33059951663017273
+  },
+  {
+    "word": "ball",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0.02549711801111698
+  },
+  {
+    "word": "ball",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "ball",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "ball",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "sphere",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "sphere",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "sphere",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "sphere",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "sphere",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "sphere",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "red ball",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0.24060918390750885
+  },
+  {
+    "word": "red ball",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0.24597255885601044
+  },
+  {
+    "word": "red ball",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0.22892777621746063
+  },
+  {
+    "word": "red ball",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "red ball",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0.04281625151634216
+  },
+  {
+    "word": "red ball",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "bottle",
+    "view": "targets_level_1m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "bottle",
+    "view": "targets_level_1m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "bottle",
+    "view": "targets_level_2m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "bottle",
+    "view": "targets_level_2m",
+    "object": "MarkerBuoy",
+    "score": 0
+  },
+  {
+    "word": "bottle",
+    "view": "targets_level_3m",
+    "object": "MooringBuoy",
+    "score": 0
+  },
+  {
+    "word": "bottle",
+    "view": "targets_level_3m",
+    "object": "MarkerBuoy",
+    "score": 0
+  }
+]

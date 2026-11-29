@@ -1,0 +1,8 @@
+{
+  "checked_at_utc": "2026-11-29T08:08:33.651242+00:00",
+  "fresh_metrics_recomputed_from_archived_predictions": true,
+  "all_frozen_weights_unchanged": true,
+  "script_ast_and_reproduction_shell_syntax": true,
+  "git_diff_check": true,
+  "scope": "Offline buoy detection only; no navigation deployment or Git commit/push."
+}

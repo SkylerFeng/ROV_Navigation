@@ -1,0 +1,55 @@
+{
+  "adapted_yolo_val": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "ef8b39ad0ba63221d99644b07e455cf5e110857569762f25b70c17d969546c69"
+  },
+  "adapted_yolo_test": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "ef8b39ad0ba63221d99644b07e455cf5e110857569762f25b70c17d969546c69"
+  },
+  "adapted_world_val": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "b313970ae0edb30f419b9ace71a5858329791b052c0ff3e5000b48ecb6279450"
+  },
+  "adapted_world_test": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "b313970ae0edb30f419b9ace71a5858329791b052c0ff3e5000b48ecb6279450"
+  },
+  "transfer_dark_v1": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "b313970ae0edb30f419b9ace71a5858329791b052c0ff3e5000b48ecb6279450"
+  },
+  "baseline_v2_val": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "628a8ed66cf0f34eeb2e799c0add37a9445065388a89a7842adb079910215aa9"
+  },
+  "baseline_v2_test": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "628a8ed66cf0f34eeb2e799c0add37a9445065388a89a7842adb079910215aa9"
+  },
+  "v1_mixed_test": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "628a8ed66cf0f34eeb2e799c0add37a9445065388a89a7842adb079910215aa9"
+  },
+  "world_v2_final_val": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "628a8ed66cf0f34eeb2e799c0add37a9445065388a89a7842adb079910215aa9"
+  },
+  "world_v2_test": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "628a8ed66cf0f34eeb2e799c0add37a9445065388a89a7842adb079910215aa9"
+  },
+  "world_v2_transfer": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "628a8ed66cf0f34eeb2e799c0add37a9445065388a89a7842adb079910215aa9"
+  },
+  "replay_val": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "628a8ed66cf0f34eeb2e799c0add37a9445065388a89a7842adb079910215aa9"
+  },
+  "replay_test": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "628a8ed66cf0f34eeb2e799c0add37a9445065388a89a7842adb079910215aa9"
+  },
+  "replay_transfer": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "628a8ed66cf0f34eeb2e799c0add37a9445065388a89a7842adb079910215aa9"
+  },
+  "fresh_test": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_adaptation.py": "628a8ed66cf0f34eeb2e799c0add37a9445065388a89a7842adb079910215aa9"
+  },
+  "regression_verified": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_regression.py": "e8675d055b65c5859893381d74af278630fcbc51ceff83e6d7ad599197e9e154",
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_detection.py": "8a95e76a25ca8632838930a1e4c9ce45b1511191d5be727bd61a33f95ad558cb",
+    "/home/ache/Coding/rov_navigation/scripts/semantic_detector.py": "b874a4bde620c80be4ef31c1768a1c752b7e5075e3163d604e3ca69ca48a97ba"
+  },
+  "no_water_eval": {
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_detection.py": "8a95e76a25ca8632838930a1e4c9ce45b1511191d5be727bd61a33f95ad558cb"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "model": "Ultralytics YOLO-Worldv2-S, supervised simulation adaptation",
+  "sha256": "520b8fcf58728c8577894adffbf3ba6e8d2b77d5272fa12953f78bef13810ddc",
+  "classes": [
+    "pipe",
+    "box",
+    "buoy",
+    "bottle"
+  ],
+  "threshold": 0.6,
+  "source": "logs/buoy_iteration_20261129/world_replay/weights/best.pt",
+  "report": "docs/validation/buoy_iteration_20261129/README.md",
+  "deployment": "offline candidate; not enabled in navigation",
+  "limitations": "Two shared simulated buoy designs; real-world and unseen-class generalization untested. Legacy regression persists at confidence 0.6."
+}

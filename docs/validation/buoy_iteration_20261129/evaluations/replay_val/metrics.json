@@ -1,0 +1,307 @@
+[
+  {
+    "model": "world_replay",
+    "split": "val",
+    "frames": 90,
+    "threshold": 0.6,
+    "metrics": {
+      "buoy": {
+        "tp": 108,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 108,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "MooringBuoy": {
+            "tp": 54,
+            "gt": 54
+          },
+          "MarkerBuoy": {
+            "tp": 54,
+            "gt": 54
+          }
+        }
+      },
+      "bottle": {
+        "tp": 90,
+        "fp": 1,
+        "fn": 0,
+        "ground_truth": 90,
+        "precision": 0.989010989010989,
+        "recall": 1.0,
+        "f1": 0.994475138121547,
+        "negative_frame_predictions": 36,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "Bottle": {
+            "tp": 90,
+            "gt": 90
+          }
+        }
+      },
+      "pipe": {
+        "tp": 90,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 90,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "negative_frame_predictions": 36,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "YellowPipe": {
+            "tp": 90,
+            "gt": 90
+          }
+        }
+      },
+      "box": {
+        "tp": 90,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 90,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "negative_frame_predictions": 36,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "RedBox": {
+            "tp": 90,
+            "gt": 90
+          }
+        }
+      }
+    },
+    "fixed_025": {
+      "buoy": {
+        "tp": 108,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 108,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "MooringBuoy": {
+            "tp": 54,
+            "gt": 54
+          },
+          "MarkerBuoy": {
+            "tp": 54,
+            "gt": 54
+          }
+        }
+      },
+      "bottle": {
+        "tp": 90,
+        "fp": 2,
+        "fn": 0,
+        "ground_truth": 90,
+        "precision": 0.9782608695652174,
+        "recall": 1.0,
+        "f1": 0.989010989010989,
+        "negative_frame_predictions": 37,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "Bottle": {
+            "tp": 90,
+            "gt": 90
+          }
+        }
+      },
+      "pipe": {
+        "tp": 90,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 90,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "negative_frame_predictions": 36,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "YellowPipe": {
+            "tp": 90,
+            "gt": 90
+          }
+        }
+      },
+      "box": {
+        "tp": 90,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 90,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "negative_frame_predictions": 36,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "RedBox": {
+            "tp": 90,
+            "gt": 90
+          }
+        }
+      }
+    },
+    "per_capture": {
+      "mixed_light": {
+        "buoy": {
+          "tp": 54,
+          "fp": 0,
+          "fn": 0,
+          "ground_truth": 54,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "negative_frame_predictions": 0,
+          "distractor_overlap_predictions": 0,
+          "per_object": {
+            "MooringBuoy": {
+              "tp": 27,
+              "gt": 27
+            },
+            "MarkerBuoy": {
+              "tp": 27,
+              "gt": 27
+            }
+          }
+        },
+        "bottle": {
+          "tp": 45,
+          "fp": 1,
+          "fn": 0,
+          "ground_truth": 45,
+          "precision": 0.9782608695652174,
+          "recall": 1.0,
+          "f1": 0.989010989010989,
+          "negative_frame_predictions": 18,
+          "distractor_overlap_predictions": 0,
+          "per_object": {
+            "Bottle": {
+              "tp": 45,
+              "gt": 45
+            }
+          }
+        },
+        "pipe": {
+          "tp": 45,
+          "fp": 0,
+          "fn": 0,
+          "ground_truth": 45,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "negative_frame_predictions": 18,
+          "distractor_overlap_predictions": 0,
+          "per_object": {
+            "YellowPipe": {
+              "tp": 45,
+              "gt": 45
+            }
+          }
+        },
+        "box": {
+          "tp": 45,
+          "fp": 0,
+          "fn": 0,
+          "ground_truth": 45,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "negative_frame_predictions": 18,
+          "distractor_overlap_predictions": 0,
+          "per_object": {
+            "RedBox": {
+              "tp": 45,
+              "gt": 45
+            }
+          }
+        }
+      },
+      "randomized": {
+        "buoy": {
+          "tp": 54,
+          "fp": 0,
+          "fn": 0,
+          "ground_truth": 54,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "negative_frame_predictions": 0,
+          "distractor_overlap_predictions": 0,
+          "per_object": {
+            "MooringBuoy": {
+              "tp": 27,
+              "gt": 27
+            },
+            "MarkerBuoy": {
+              "tp": 27,
+              "gt": 27
+            }
+          }
+        },
+        "bottle": {
+          "tp": 45,
+          "fp": 0,
+          "fn": 0,
+          "ground_truth": 45,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "negative_frame_predictions": 18,
+          "distractor_overlap_predictions": 0,
+          "per_object": {
+            "Bottle": {
+              "tp": 45,
+              "gt": 45
+            }
+          }
+        },
+        "pipe": {
+          "tp": 45,
+          "fp": 0,
+          "fn": 0,
+          "ground_truth": 45,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "negative_frame_predictions": 18,
+          "distractor_overlap_predictions": 0,
+          "per_object": {
+            "YellowPipe": {
+              "tp": 45,
+              "gt": 45
+            }
+          }
+        },
+        "box": {
+          "tp": 45,
+          "fp": 0,
+          "fn": 0,
+          "ground_truth": 45,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "negative_frame_predictions": 18,
+          "distractor_overlap_predictions": 0,
+          "per_object": {
+            "RedBox": {
+              "tp": 45,
+              "gt": 45
+            }
+          }
+        }
+      }
+    },
+    "median_cpu_ms": 56.296802500583
+  }
+]

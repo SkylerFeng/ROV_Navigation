@@ -1,0 +1,3274 @@
+[
+  {
+    "view": "targets_level_1m",
+    "angle": "level",
+    "buoys_present": true,
+    "camera_xyz": [
+      -1.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 1.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 12191,
+        "distance_m": 1.0516653460107925,
+        "bbox": [
+          365,
+          77,
+          486,
+          222
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 7115,
+        "distance_m": 1.0922453936730518,
+        "bbox": [
+          172,
+          38,
+          253,
+          148
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 2801,
+        "distance_m": 1.4747542168103809,
+        "bbox": [
+          100,
+          168,
+          136,
+          259
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 9405,
+        "distance_m": 1.4752965803525746,
+        "bbox": [
+          502,
+          182,
+          640,
+          272
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 15099,
+        "distance_m": 1.2222111110606055,
+        "bbox": [
+          257,
+          189,
+          381,
+          319
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_level_1m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.891248881816864,
+        "bbox": [
+          500.81402587890625,
+          179.986083984375,
+          640.0,
+          279.80712890625
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.6946082711219788,
+        "bbox": [
+          360.7786865234375,
+          85.40374755859375,
+          487.16802978515625,
+          232.52044677734375
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.1819351762533188,
+        "bbox": [
+          169.1724395751953,
+          33.96478271484375,
+          254.55552673339844,
+          153.669921875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.07381829619407654,
+        "bbox": [
+          98.30999755859375,
+          165.87139892578125,
+          139.37738037109375,
+          262.02777099609375
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.037479888647794724,
+        "bbox": [
+          254.75946044921875,
+          187.3291015625,
+          382.73614501953125,
+          334.6787109375
+        ]
+      }
+    ],
+    "inference_cpu_ms": 26.961403003952
+  },
+  {
+    "view": "targets_oblique_1m",
+    "angle": "oblique",
+    "buoys_present": true,
+    "camera_xyz": [
+      -0.9758974493306055,
+      -0.21822962308086932,
+      1.1
+    ],
+    "nominal_distance_m": 1.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 14344,
+        "distance_m": 0.983022401183332,
+        "bbox": [
+          367,
+          70,
+          498,
+          225
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 6022,
+        "distance_m": 1.1563008048225918,
+        "bbox": [
+          187,
+          49,
+          260,
+          150
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 2068,
+        "distance_m": 1.5823302397681867,
+        "bbox": [
+          143,
+          169,
+          173,
+          249
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 6241,
+        "distance_m": 1.325171348915186,
+        "bbox": [
+          549,
+          183,
+          640,
+          272
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 14695,
+        "distance_m": 1.2236228001786722,
+        "bbox": [
+          267,
+          189,
+          387,
+          314
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_oblique_1m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.8836431503295898,
+        "bbox": [
+          547.2926025390625,
+          179.58270263671875,
+          639.9774169921875,
+          289.80499267578125
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.5410207509994507,
+        "bbox": [
+          362.4140625,
+          77.74081420898438,
+          500.76593017578125,
+          238.19357299804688
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.5281396508216858,
+        "bbox": [
+          184.67852783203125,
+          50.826416015625,
+          259.46783447265625,
+          153.39083862304688
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.12833170592784882,
+        "bbox": [
+          141.77163696289062,
+          167.08441162109375,
+          175.02133178710938,
+          248.85906982421875
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.11463776975870132,
+        "bbox": [
+          263.478271484375,
+          187.24618530273438,
+          388.49560546875,
+          320.2664489746094
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.06071493774652481,
+        "bbox": [
+          366.35406494140625,
+          100.57635498046875,
+          498.43707275390625,
+          227.516845703125
+        ]
+      }
+    ],
+    "inference_cpu_ms": 27.216360002057627
+  },
+  {
+    "view": "targets_upward_1m",
+    "angle": "upward",
+    "buoys_present": true,
+    "camera_xyz": [
+      -0.9872272833756269,
+      0.15931820661424598,
+      0.87
+    ],
+    "nominal_distance_m": 1.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 9944,
+        "distance_m": 1.1351051282736404,
+        "bbox": [
+          360,
+          116,
+          469,
+          244
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 6152,
+        "distance_m": 1.1287825227361548,
+        "bbox": [
+          182,
+          65,
+          257,
+          167
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 3887,
+        "distance_m": 1.3765655428282655,
+        "bbox": [
+          50,
+          193,
+          109,
+          296
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 11409,
+        "distance_m": 1.5699169215526079,
+        "bbox": [
+          474,
+          200,
+          640,
+          290
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 18027,
+        "distance_m": 1.194249480198085,
+        "bbox": [
+          235,
+          210,
+          381,
+          351
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_upward_1m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.874789297580719,
+        "bbox": [
+          472.76556396484375,
+          203.02117919921875,
+          638.8303833007812,
+          291.61688232421875
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.6824278831481934,
+        "bbox": [
+          179.0592041015625,
+          61.62425231933594,
+          258.59722900390625,
+          173.3948974609375
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.38751286268234253,
+        "bbox": [
+          233.39215087890625,
+          207.31329345703125,
+          380.7991943359375,
+          357.54681396484375
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.07402054965496063,
+        "bbox": [
+          353.73223876953125,
+          113.69708251953125,
+          471.95538330078125,
+          257.20648193359375
+        ]
+      }
+    ],
+    "inference_cpu_ms": 24.42834999965271
+  },
+  {
+    "view": "targets_level_2m",
+    "angle": "level",
+    "buoys_present": true,
+    "camera_xyz": [
+      -2.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 2.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 2876,
+        "distance_m": 2.02632672587616,
+        "bbox": [
+          343,
+          130,
+          401,
+          201
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 1614,
+        "distance_m": 2.0476816158768436,
+        "bbox": [
+          248,
+          113,
+          286,
+          164
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 800,
+        "distance_m": 2.378003364169193,
+        "bbox": [
+          199,
+          173,
+          218,
+          223
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 3128,
+        "distance_m": 2.327337534609022,
+        "bbox": [
+          427,
+          181,
+          512,
+          228
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 4076,
+        "distance_m": 2.2121934815924216,
+        "bbox": [
+          284,
+          185,
+          351,
+          248
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_level_2m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.9203565120697021,
+        "bbox": [
+          426.868896484375,
+          179.81634521484375,
+          513.216064453125,
+          229.50372314453125
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.7552915811538696,
+        "bbox": [
+          283.0255126953125,
+          183.81448364257812,
+          352.3656005859375,
+          248.89297485351562
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.5556938052177429,
+        "bbox": [
+          246.89212036132812,
+          110.69284057617188,
+          286.3649597167969,
+          165.08407592773438
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.10922972857952118,
+        "bbox": [
+          341.87640380859375,
+          128.2322998046875,
+          402.40106201171875,
+          204.512939453125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.09054828435182571,
+        "bbox": [
+          197.3101806640625,
+          172.3414306640625,
+          218.27224731445312,
+          221.6610107421875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.020065702497959137,
+        "bbox": [
+          342.51983642578125,
+          128.916748046875,
+          403.02191162109375,
+          203.09100341796875
+        ]
+      }
+    ],
+    "inference_cpu_ms": 26.030941000499297
+  },
+  {
+    "view": "targets_oblique_2m",
+    "angle": "oblique",
+    "buoys_present": true,
+    "camera_xyz": [
+      -1.951794898661211,
+      -0.43645924616173865,
+      1.1
+    ],
+    "nominal_distance_m": 2.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 3069,
+        "distance_m": 1.9561866174924332,
+        "bbox": [
+          342,
+          128,
+          401,
+          202
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 1517,
+        "distance_m": 2.1168521683071653,
+        "bbox": [
+          251,
+          115,
+          289,
+          164
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 668,
+        "distance_m": 2.5124963632550186,
+        "bbox": [
+          217,
+          174,
+          234,
+          220
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 3181,
+        "distance_m": 2.139078822290424,
+        "bbox": [
+          447,
+          181,
+          526,
+          234
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 3736,
+        "distance_m": 2.213753715803587,
+        "bbox": [
+          293,
+          185,
+          354,
+          247
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_oblique_2m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.9262266755104065,
+        "bbox": [
+          446.826904296875,
+          180.04562377929688,
+          527.2115478515625,
+          234.49496459960938
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.8326480984687805,
+        "bbox": [
+          250.482421875,
+          112.91067504882812,
+          289.16082763671875,
+          165.55453491210938
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.44347190856933594,
+        "bbox": [
+          291.7174377441406,
+          183.8604736328125,
+          355.2850646972656,
+          248.8787841796875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.22348247468471527,
+        "bbox": [
+          216.41851806640625,
+          174.06024169921875,
+          235.3267822265625,
+          219.59552001953125
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.06072818115353584,
+        "bbox": [
+          340.5655517578125,
+          127.271240234375,
+          402.5999755859375,
+          204.6431884765625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.03288983553647995,
+        "bbox": [
+          341.24658203125,
+          127.24960327148438,
+          403.2440185546875,
+          203.64749145507812
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.012536028400063515,
+        "bbox": [
+          250.73377990722656,
+          114.40188598632812,
+          290.0819091796875,
+          165.20205688476562
+        ]
+      }
+    ],
+    "inference_cpu_ms": 29.024946001300123
+  },
+  {
+    "view": "targets_upward_2m",
+    "angle": "upward",
+    "buoys_present": true,
+    "camera_xyz": [
+      -1.9744545667512539,
+      0.31863641322849195,
+      0.87
+    ],
+    "nominal_distance_m": 2.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 2684,
+        "distance_m": 2.095334652141809,
+        "bbox": [
+          341,
+          144,
+          397,
+          212
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 1599,
+        "distance_m": 2.0418129119165633,
+        "bbox": [
+          249,
+          122,
+          287,
+          174
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 891,
+        "distance_m": 2.2628003419224054,
+        "bbox": [
+          186,
+          185,
+          207,
+          238
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 3029,
+        "distance_m": 2.4503628876463246,
+        "bbox": [
+          413,
+          192,
+          499,
+          235
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 4475,
+        "distance_m": 2.1935276706499036,
+        "bbox": [
+          275,
+          196,
+          350,
+          260
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_upward_2m.png",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.9297755360603333,
+        "bbox": [
+          247.8213653564453,
+          120.78814697265625,
+          286.62603759765625,
+          175.24188232421875
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.923067033290863,
+        "bbox": [
+          412.3548278808594,
+          191.7454833984375,
+          498.5353698730469,
+          235.58697509765625
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.5929253101348877,
+        "bbox": [
+          274.4630432128906,
+          194.24627685546875,
+          351.1007385253906,
+          262.4095458984375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.4896440804004669,
+        "bbox": [
+          184.87109375,
+          184.12530517578125,
+          210.5289306640625,
+          240.89654541015625
+        ]
+      }
+    ],
+    "inference_cpu_ms": 27.039548993343487
+  },
+  {
+    "view": "targets_level_3m",
+    "angle": "level",
+    "buoys_present": true,
+    "camera_xyz": [
+      -3.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 3.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 1257,
+        "distance_m": 3.0176149522429134,
+        "bbox": [
+          336,
+          147,
+          373,
+          194
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 692,
+        "distance_m": 3.0319960422137755,
+        "bbox": [
+          272,
+          136,
+          297,
+          169
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 356,
+        "distance_m": 3.33689975875812,
+        "bbox": [
+          237,
+          175,
+          249,
+          209
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 1140,
+        "distance_m": 3.2644295060546185,
+        "bbox": [
+          396,
+          181,
+          444,
+          211
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 1848,
+        "distance_m": 3.208395237498024,
+        "bbox": [
+          295,
+          184,
+          341,
+          225
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_level_3m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.8763113021850586,
+        "bbox": [
+          396.01837158203125,
+          180.10296630859375,
+          443.91973876953125,
+          210.98345947265625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.7089108824729919,
+        "bbox": [
+          235.89231872558594,
+          174.70562744140625,
+          250.42845153808594,
+          208.66192626953125
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.474135160446167,
+        "bbox": [
+          293.9556884765625,
+          183.91018676757812,
+          341.9283447265625,
+          225.84567260742188
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.19578059017658234,
+        "bbox": [
+          271.90069580078125,
+          135.44955444335938,
+          297.84735107421875,
+          171.19754028320312
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.1283951997756958,
+        "bbox": [
+          335.30474853515625,
+          146.9693603515625,
+          374.00445556640625,
+          195.794921875
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.04608332738280296,
+        "bbox": [
+          271.502197265625,
+          134.65301513671875,
+          297.0986328125,
+          170.92510986328125
+        ]
+      }
+    ],
+    "inference_cpu_ms": 33.30606099916622
+  },
+  {
+    "view": "targets_oblique_3m",
+    "angle": "oblique",
+    "buoys_present": true,
+    "camera_xyz": [
+      -2.9276923479918167,
+      -0.6546888692426079,
+      1.1
+    ],
+    "nominal_distance_m": 3.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 1314,
+        "distance_m": 2.9473715618640166,
+        "bbox": [
+          335,
+          146,
+          373,
+          194
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 680,
+        "distance_m": 3.1024336662852474,
+        "bbox": [
+          274,
+          137,
+          299,
+          170
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 308,
+        "distance_m": 3.4815954622923297,
+        "bbox": [
+          248,
+          176,
+          259,
+          208
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 780,
+        "distance_m": 3.0651651361642953,
+        "bbox": [
+          408,
+          181,
+          446,
+          213
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 1626,
+        "distance_m": 3.2100090765216356,
+        "bbox": [
+          302,
+          184,
+          342,
+          225
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_oblique_3m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.8666520118713379,
+        "bbox": [
+          407.57098388671875,
+          180.00970458984375,
+          446.31854248046875,
+          213.5032958984375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.4607042372226715,
+        "bbox": [
+          245.90264892578125,
+          175.76470947265625,
+          259.7181701660156,
+          207.20758056640625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.262454628944397,
+        "bbox": [
+          274.1453857421875,
+          135.702392578125,
+          298.726318359375,
+          170.52545166015625
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.12310116738080978,
+        "bbox": [
+          300.53094482421875,
+          183.66030883789062,
+          343.50152587890625,
+          225.46176147460938
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.08799353986978531,
+        "bbox": [
+          300.89404296875,
+          183.59158325195312,
+          342.8809814453125,
+          225.60562133789062
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.08731389790773392,
+        "bbox": [
+          334.2100830078125,
+          146.03173828125,
+          373.90667724609375,
+          195.697998046875
+        ]
+      }
+    ],
+    "inference_cpu_ms": 26.22593600244727
+  },
+  {
+    "view": "targets_upward_3m",
+    "angle": "upward",
+    "buoys_present": true,
+    "camera_xyz": [
+      -2.961681850126881,
+      0.4779546198427379,
+      0.87
+    ],
+    "nominal_distance_m": 3.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 1220,
+        "distance_m": 3.080972404404063,
+        "bbox": [
+          334,
+          155,
+          372,
+          201
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 698,
+        "distance_m": 3.010622850990106,
+        "bbox": [
+          273,
+          142,
+          298,
+          176
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 387,
+        "distance_m": 3.2164573805829035,
+        "bbox": [
+          230,
+          183,
+          243,
+          218
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 1222,
+        "distance_m": 3.397634091795592,
+        "bbox": [
+          386,
+          188,
+          439,
+          216
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 2044,
+        "distance_m": 3.1932578134031377,
+        "bbox": [
+          289,
+          191,
+          340,
+          233
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_upward_3m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.8688468933105469,
+        "bbox": [
+          385.9988098144531,
+          187.6055908203125,
+          438.8160095214844,
+          217.45599365234375
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.5366182327270508,
+        "bbox": [
+          288.3634033203125,
+          189.89773559570312,
+          342.058349609375,
+          234.08425903320312
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.301567405462265,
+        "bbox": [
+          272.530517578125,
+          140.3134765625,
+          297.3681640625,
+          177.65625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.17244850099086761,
+        "bbox": [
+          227.95501708984375,
+          183.73077392578125,
+          243.95416259765625,
+          220.95489501953125
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.15998367965221405,
+        "bbox": [
+          333.4033203125,
+          155.865966796875,
+          373.32763671875,
+          203.17626953125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.09750262647867203,
+        "bbox": [
+          273.19049072265625,
+          140.62222290039062,
+          296.88641357421875,
+          177.34317016601562
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.011972255073487759,
+        "bbox": [
+          334.0972900390625,
+          158.50503540039062,
+          373.1024169921875,
+          201.64260864257812
+        ]
+      }
+    ],
+    "inference_cpu_ms": 27.168961001734715
+  },
+  {
+    "view": "negative_level_1m",
+    "angle": "level",
+    "buoys_present": false,
+    "camera_xyz": [
+      -1.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 1.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 2801,
+        "distance_m": 1.4747542168103809,
+        "bbox": [
+          100,
+          168,
+          136,
+          259
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 9405,
+        "distance_m": 1.4752965803525746,
+        "bbox": [
+          502,
+          182,
+          640,
+          272
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 15142,
+        "distance_m": 1.2222111110606055,
+        "bbox": [
+          257,
+          189,
+          381,
+          319
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_level_1m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.8909507989883423,
+        "bbox": [
+          500.1807861328125,
+          179.96380615234375,
+          640.0,
+          281.6221923828125
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.22159767150878906,
+        "bbox": [
+          253.8811492919922,
+          187.2501220703125,
+          382.29254150390625,
+          318.53985595703125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.16966576874256134,
+        "bbox": [
+          97.79551696777344,
+          166.51519775390625,
+          138.4834747314453,
+          258.90753173828125
+        ]
+      }
+    ],
+    "inference_cpu_ms": 25.17344600346405
+  },
+  {
+    "view": "negative_upward_1m",
+    "angle": "upward",
+    "buoys_present": false,
+    "camera_xyz": [
+      -0.9872272833756269,
+      0.15931820661424598,
+      0.87
+    ],
+    "nominal_distance_m": 1.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 3887,
+        "distance_m": 1.3765655428282655,
+        "bbox": [
+          50,
+          193,
+          109,
+          296
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 11409,
+        "distance_m": 1.5699169215526079,
+        "bbox": [
+          474,
+          200,
+          640,
+          290
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 18046,
+        "distance_m": 1.194249480198085,
+        "bbox": [
+          235,
+          210,
+          381,
+          351
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_upward_1m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.875836968421936,
+        "bbox": [
+          472.7681579589844,
+          198.48074340820312,
+          638.5714111328125,
+          291.9231262207031
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.4830836355686188,
+        "bbox": [
+          233.41778564453125,
+          207.3880615234375,
+          380.99761962890625,
+          358.7310791015625
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.019328465685248375,
+        "bbox": [
+          601.9932861328125,
+          189.4610595703125,
+          639.9263916015625,
+          289.17333984375
+        ]
+      }
+    ],
+    "inference_cpu_ms": 25.308097996457946
+  },
+  {
+    "view": "negative_level_2m",
+    "angle": "level",
+    "buoys_present": false,
+    "camera_xyz": [
+      -2.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 2.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 800,
+        "distance_m": 2.378003364169193,
+        "bbox": [
+          199,
+          173,
+          218,
+          223
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 3128,
+        "distance_m": 2.327337534609022,
+        "bbox": [
+          427,
+          181,
+          512,
+          228
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 4085,
+        "distance_m": 2.2121934815924216,
+        "bbox": [
+          284,
+          185,
+          351,
+          248
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_level_2m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.9226617217063904,
+        "bbox": [
+          426.90142822265625,
+          179.708984375,
+          513.1626586914062,
+          229.105224609375
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.8674517273902893,
+        "bbox": [
+          283.10791015625,
+          184.0052490234375,
+          352.0283203125,
+          248.0726318359375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.7249594330787659,
+        "bbox": [
+          198.41986083984375,
+          172.56069946289062,
+          219.04083251953125,
+          222.70712280273438
+        ]
+      }
+    ],
+    "inference_cpu_ms": 24.494835997757036
+  },
+  {
+    "view": "negative_upward_2m",
+    "angle": "upward",
+    "buoys_present": false,
+    "camera_xyz": [
+      -1.9744545667512539,
+      0.31863641322849195,
+      0.87
+    ],
+    "nominal_distance_m": 2.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 891,
+        "distance_m": 2.2628003419224054,
+        "bbox": [
+          186,
+          185,
+          207,
+          238
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 3029,
+        "distance_m": 2.4503628876463246,
+        "bbox": [
+          413,
+          192,
+          499,
+          235
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 4481,
+        "distance_m": 2.1935276706499036,
+        "bbox": [
+          275,
+          196,
+          350,
+          260
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_upward_2m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.9279305338859558,
+        "bbox": [
+          411.93353271484375,
+          191.32229614257812,
+          499.48394775390625,
+          235.98904418945312
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.7628856301307678,
+        "bbox": [
+          274.70330810546875,
+          194.44879150390625,
+          351.18438720703125,
+          262.1116943359375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.5702539682388306,
+        "bbox": [
+          185.34103393554688,
+          183.4124755859375,
+          210.68154907226562,
+          239.74615478515625
+        ]
+      }
+    ],
+    "inference_cpu_ms": 24.942423995526042
+  },
+  {
+    "view": "negative_level_3m",
+    "angle": "level",
+    "buoys_present": false,
+    "camera_xyz": [
+      -3.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 3.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 356,
+        "distance_m": 3.33689975875812,
+        "bbox": [
+          237,
+          175,
+          249,
+          209
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 1140,
+        "distance_m": 3.2644295060546185,
+        "bbox": [
+          396,
+          181,
+          444,
+          211
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 1853,
+        "distance_m": 3.208395237498024,
+        "bbox": [
+          295,
+          184,
+          341,
+          225
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_level_3m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.8770438432693481,
+        "bbox": [
+          396.128662109375,
+          180.29693603515625,
+          443.7525634765625,
+          211.13690185546875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.7001783847808838,
+        "bbox": [
+          235.64785766601562,
+          174.87973022460938,
+          250.75405883789062,
+          210.32400512695312
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.5764157772064209,
+        "bbox": [
+          294.08355712890625,
+          184.08514404296875,
+          341.42425537109375,
+          226.63214111328125
+        ]
+      }
+    ],
+    "inference_cpu_ms": 25.69543400022667
+  },
+  {
+    "view": "negative_upward_3m",
+    "angle": "upward",
+    "buoys_present": false,
+    "camera_xyz": [
+      -2.961681850126881,
+      0.4779546198427379,
+      0.87
+    ],
+    "nominal_distance_m": 3.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 387,
+        "distance_m": 3.2164573805829035,
+        "bbox": [
+          230,
+          183,
+          243,
+          218
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 1222,
+        "distance_m": 3.397634091795592,
+        "bbox": [
+          386,
+          188,
+          439,
+          216
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 2050,
+        "distance_m": 3.1932578134031377,
+        "bbox": [
+          289,
+          191,
+          340,
+          233
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_yolo11n",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_upward_3m.png",
+    "predictions": [
+      {
+        "category": "box",
+        "score": 0.8683066368103027,
+        "bbox": [
+          288.88885498046875,
+          190.57882690429688,
+          340.96942138671875,
+          233.76199340820312
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.8676963448524475,
+        "bbox": [
+          386.1744384765625,
+          187.68792724609375,
+          438.705078125,
+          217.28424072265625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.38546860218048096,
+        "bbox": [
+          227.81365966796875,
+          183.50604248046875,
+          244.38592529296875,
+          220.09552001953125
+        ]
+      }
+    ],
+    "inference_cpu_ms": 24.925121004343964
+  },
+  {
+    "view": "targets_level_1m",
+    "angle": "level",
+    "buoys_present": true,
+    "camera_xyz": [
+      -1.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 1.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 12191,
+        "distance_m": 1.0516653460107925,
+        "bbox": [
+          365,
+          77,
+          486,
+          222
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 7115,
+        "distance_m": 1.0922453936730518,
+        "bbox": [
+          172,
+          38,
+          253,
+          148
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 2801,
+        "distance_m": 1.4747542168103809,
+        "bbox": [
+          100,
+          168,
+          136,
+          259
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 9405,
+        "distance_m": 1.4752965803525746,
+        "bbox": [
+          502,
+          182,
+          640,
+          272
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 15099,
+        "distance_m": 1.2222111110606055,
+        "bbox": [
+          257,
+          189,
+          381,
+          319
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_level_1m.png",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.22602663934230804,
+        "bbox": [
+          361.5572204589844,
+          76.04017639160156,
+          488.1113586425781,
+          224.674560546875
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.019009338691830635,
+        "bbox": [
+          500.0709228515625,
+          128.12481689453125,
+          639.807861328125,
+          278.367919921875
+        ]
+      }
+    ],
+    "inference_cpu_ms": 61.02778000058606
+  },
+  {
+    "view": "targets_oblique_1m",
+    "angle": "oblique",
+    "buoys_present": true,
+    "camera_xyz": [
+      -0.9758974493306055,
+      -0.21822962308086932,
+      1.1
+    ],
+    "nominal_distance_m": 1.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 14344,
+        "distance_m": 0.983022401183332,
+        "bbox": [
+          367,
+          70,
+          498,
+          225
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 6022,
+        "distance_m": 1.1563008048225918,
+        "bbox": [
+          187,
+          49,
+          260,
+          150
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 2068,
+        "distance_m": 1.5823302397681867,
+        "bbox": [
+          143,
+          169,
+          173,
+          249
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 6241,
+        "distance_m": 1.325171348915186,
+        "bbox": [
+          549,
+          183,
+          640,
+          272
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 14695,
+        "distance_m": 1.2236228001786722,
+        "bbox": [
+          267,
+          189,
+          387,
+          314
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_oblique_1m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.22649630904197693,
+        "bbox": [
+          548.4696655273438,
+          159.0238037109375,
+          640.0,
+          277.7860107421875
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.19621889293193817,
+        "bbox": [
+          364.09368896484375,
+          66.10221862792969,
+          499.98333740234375,
+          226.90167236328125
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.021023200824856758,
+        "bbox": [
+          185.54727172851562,
+          45.5465087890625,
+          266.7218933105469,
+          152.4923095703125
+        ]
+      }
+    ],
+    "inference_cpu_ms": 56.60391799756326
+  },
+  {
+    "view": "targets_upward_1m",
+    "angle": "upward",
+    "buoys_present": true,
+    "camera_xyz": [
+      -0.9872272833756269,
+      0.15931820661424598,
+      0.87
+    ],
+    "nominal_distance_m": 1.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 9944,
+        "distance_m": 1.1351051282736404,
+        "bbox": [
+          360,
+          116,
+          469,
+          244
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 6152,
+        "distance_m": 1.1287825227361548,
+        "bbox": [
+          182,
+          65,
+          257,
+          167
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 3887,
+        "distance_m": 1.3765655428282655,
+        "bbox": [
+          50,
+          193,
+          109,
+          296
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 11409,
+        "distance_m": 1.5699169215526079,
+        "bbox": [
+          474,
+          200,
+          640,
+          290
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 18027,
+        "distance_m": 1.194249480198085,
+        "bbox": [
+          235,
+          210,
+          381,
+          351
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_upward_1m.png",
+    "predictions": [
+      {
+        "category": "box",
+        "score": 0.4314468801021576,
+        "bbox": [
+          236.10797119140625,
+          204.24981689453125,
+          383.090576171875,
+          360.0
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.05768600106239319,
+        "bbox": [
+          472.5105285644531,
+          171.3880615234375,
+          640.0,
+          291.8958740234375
+        ]
+      }
+    ],
+    "inference_cpu_ms": 54.47813799401047
+  },
+  {
+    "view": "targets_level_2m",
+    "angle": "level",
+    "buoys_present": true,
+    "camera_xyz": [
+      -2.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 2.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 2876,
+        "distance_m": 2.02632672587616,
+        "bbox": [
+          343,
+          130,
+          401,
+          201
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 1614,
+        "distance_m": 2.0476816158768436,
+        "bbox": [
+          248,
+          113,
+          286,
+          164
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 800,
+        "distance_m": 2.378003364169193,
+        "bbox": [
+          199,
+          173,
+          218,
+          223
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 3128,
+        "distance_m": 2.327337534609022,
+        "bbox": [
+          427,
+          181,
+          512,
+          228
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 4076,
+        "distance_m": 2.2121934815924216,
+        "bbox": [
+          284,
+          185,
+          351,
+          248
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_level_2m.png",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.8852704763412476,
+        "bbox": [
+          341.84710693359375,
+          127.84320068359375,
+          402.7425537109375,
+          201.90191650390625
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.5734017491340637,
+        "bbox": [
+          246.45599365234375,
+          110.57536315917969,
+          288.05145263671875,
+          164.76141357421875
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.4927099049091339,
+        "bbox": [
+          283.49505615234375,
+          184.3759765625,
+          354.45184326171875,
+          246.314697265625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.022605588659644127,
+        "bbox": [
+          197.70419311523438,
+          173.31805419921875,
+          220.17337036132812,
+          223.1337890625
+        ]
+      }
+    ],
+    "inference_cpu_ms": 58.66366400005063
+  },
+  {
+    "view": "targets_oblique_2m",
+    "angle": "oblique",
+    "buoys_present": true,
+    "camera_xyz": [
+      -1.951794898661211,
+      -0.43645924616173865,
+      1.1
+    ],
+    "nominal_distance_m": 2.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 3069,
+        "distance_m": 1.9561866174924332,
+        "bbox": [
+          342,
+          128,
+          401,
+          202
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 1517,
+        "distance_m": 2.1168521683071653,
+        "bbox": [
+          251,
+          115,
+          289,
+          164
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 668,
+        "distance_m": 2.5124963632550186,
+        "bbox": [
+          217,
+          174,
+          234,
+          220
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 3181,
+        "distance_m": 2.139078822290424,
+        "bbox": [
+          447,
+          181,
+          526,
+          234
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 3736,
+        "distance_m": 2.213753715803587,
+        "bbox": [
+          293,
+          185,
+          354,
+          247
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_oblique_2m.png",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.8425107002258301,
+        "bbox": [
+          340.67510986328125,
+          125.6771240234375,
+          403.17156982421875,
+          202.63671875
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.6320242881774902,
+        "bbox": [
+          250.83029174804688,
+          112.5758056640625,
+          290.0448913574219,
+          164.21429443359375
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.3682670295238495,
+        "bbox": [
+          445.98956298828125,
+          181.9849853515625,
+          528.1483154296875,
+          236.26953125
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.045762091875076294,
+        "bbox": [
+          293.03033447265625,
+          183.83642578125,
+          354.93096923828125,
+          248.4874267578125
+        ]
+      }
+    ],
+    "inference_cpu_ms": 56.29438799951458
+  },
+  {
+    "view": "targets_upward_2m",
+    "angle": "upward",
+    "buoys_present": true,
+    "camera_xyz": [
+      -1.9744545667512539,
+      0.31863641322849195,
+      0.87
+    ],
+    "nominal_distance_m": 2.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 2684,
+        "distance_m": 2.095334652141809,
+        "bbox": [
+          341,
+          144,
+          397,
+          212
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 1599,
+        "distance_m": 2.0418129119165633,
+        "bbox": [
+          249,
+          122,
+          287,
+          174
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 891,
+        "distance_m": 2.2628003419224054,
+        "bbox": [
+          186,
+          185,
+          207,
+          238
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 3029,
+        "distance_m": 2.4503628876463246,
+        "bbox": [
+          413,
+          192,
+          499,
+          235
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 4475,
+        "distance_m": 2.1935276706499036,
+        "bbox": [
+          275,
+          196,
+          350,
+          260
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_upward_2m.png",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.45507872104644775,
+        "bbox": [
+          340.12579345703125,
+          142.5880126953125,
+          399.43988037109375,
+          213.013671875
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.2973649203777313,
+        "bbox": [
+          274.30633544921875,
+          194.8568115234375,
+          352.58795166015625,
+          260.9134521484375
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.23848974704742432,
+        "bbox": [
+          248.07327270507812,
+          123.47128295898438,
+          288.8484191894531,
+          174.51748657226562
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.15303832292556763,
+        "bbox": [
+          417.2967529296875,
+          199.61337280273438,
+          499.629150390625,
+          237.48641967773438
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.11736836284399033,
+        "bbox": [
+          184.75946044921875,
+          184.7742919921875,
+          208.8052978515625,
+          237.7801513671875
+        ]
+      }
+    ],
+    "inference_cpu_ms": 56.65716700605117
+  },
+  {
+    "view": "targets_level_3m",
+    "angle": "level",
+    "buoys_present": true,
+    "camera_xyz": [
+      -3.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 3.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 1257,
+        "distance_m": 3.0176149522429134,
+        "bbox": [
+          336,
+          147,
+          373,
+          194
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 692,
+        "distance_m": 3.0319960422137755,
+        "bbox": [
+          272,
+          136,
+          297,
+          169
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 356,
+        "distance_m": 3.33689975875812,
+        "bbox": [
+          237,
+          175,
+          249,
+          209
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 1140,
+        "distance_m": 3.2644295060546185,
+        "bbox": [
+          396,
+          181,
+          444,
+          211
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 1848,
+        "distance_m": 3.208395237498024,
+        "bbox": [
+          295,
+          184,
+          341,
+          225
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_level_3m.png",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.8178026080131531,
+        "bbox": [
+          271.8885498046875,
+          134.5015869140625,
+          298.10205078125,
+          168.97998046875
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.6349300146102905,
+        "bbox": [
+          335.09490966796875,
+          136.56036376953125,
+          374.98406982421875,
+          194.99603271484375
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.6022084951400757,
+        "bbox": [
+          396.01397705078125,
+          179.87664794921875,
+          444.39483642578125,
+          211.81719970703125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.2295578122138977,
+        "bbox": [
+          237.6912078857422,
+          175.15432739257812,
+          249.57374572753906,
+          208.12838745117188
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.1806057244539261,
+        "bbox": [
+          294.1605529785156,
+          183.72052001953125,
+          342.7968444824219,
+          228.11920166015625
+        ]
+      }
+    ],
+    "inference_cpu_ms": 57.38098299480043
+  },
+  {
+    "view": "targets_oblique_3m",
+    "angle": "oblique",
+    "buoys_present": true,
+    "camera_xyz": [
+      -2.9276923479918167,
+      -0.6546888692426079,
+      1.1
+    ],
+    "nominal_distance_m": 3.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 1314,
+        "distance_m": 2.9473715618640166,
+        "bbox": [
+          335,
+          146,
+          373,
+          194
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 680,
+        "distance_m": 3.1024336662852474,
+        "bbox": [
+          274,
+          137,
+          299,
+          170
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 308,
+        "distance_m": 3.4815954622923297,
+        "bbox": [
+          248,
+          176,
+          259,
+          208
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 780,
+        "distance_m": 3.0651651361642953,
+        "bbox": [
+          408,
+          181,
+          446,
+          213
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 1626,
+        "distance_m": 3.2100090765216356,
+        "bbox": [
+          302,
+          184,
+          342,
+          225
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_oblique_3m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.9032233953475952,
+        "bbox": [
+          408.17083740234375,
+          180.07925415039062,
+          446.507568359375,
+          213.47109985351562
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.789573609828949,
+        "bbox": [
+          272.91290283203125,
+          136.6767578125,
+          299.23101806640625,
+          169.8299560546875
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.530437707901001,
+        "bbox": [
+          333.25201416015625,
+          145.86541748046875,
+          375.2154541015625,
+          195.15423583984375
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.010120255872607231,
+        "bbox": [
+          300.77423095703125,
+          183.02008056640625,
+          344.23272705078125,
+          228.18206787109375
+        ]
+      }
+    ],
+    "inference_cpu_ms": 54.75283199484693
+  },
+  {
+    "view": "targets_upward_3m",
+    "angle": "upward",
+    "buoys_present": true,
+    "camera_xyz": [
+      -2.961681850126881,
+      0.4779546198427379,
+      0.87
+    ],
+    "nominal_distance_m": 3.0,
+    "objects": [
+      {
+        "id": "MooringBuoy",
+        "category": "buoy",
+        "pixels": 1220,
+        "distance_m": 3.080972404404063,
+        "bbox": [
+          334,
+          155,
+          372,
+          201
+        ]
+      },
+      {
+        "id": "MarkerBuoy",
+        "category": "buoy",
+        "pixels": 698,
+        "distance_m": 3.010622850990106,
+        "bbox": [
+          273,
+          142,
+          298,
+          176
+        ]
+      },
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 387,
+        "distance_m": 3.2164573805829035,
+        "bbox": [
+          230,
+          183,
+          243,
+          218
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 1222,
+        "distance_m": 3.397634091795592,
+        "bbox": [
+          386,
+          188,
+          439,
+          216
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 2044,
+        "distance_m": 3.1932578134031377,
+        "bbox": [
+          289,
+          191,
+          340,
+          233
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/targets_upward_3m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.37536585330963135,
+        "bbox": [
+          385.62115478515625,
+          185.88601684570312,
+          439.76129150390625,
+          216.95065307617188
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.3688806891441345,
+        "bbox": [
+          288.51055908203125,
+          189.256591796875,
+          340.74859619140625,
+          232.822509765625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.26597169041633606,
+        "bbox": [
+          229.80978393554688,
+          186.59356689453125,
+          244.13076782226562,
+          217.84136962890625
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.2556208372116089,
+        "bbox": [
+          333.8015441894531,
+          153.61312866210938,
+          373.0653381347656,
+          202.13430786132812
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.06934164464473724,
+        "bbox": [
+          272.86309814453125,
+          141.3148193359375,
+          298.41717529296875,
+          176.6083984375
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.03076314926147461,
+        "bbox": [
+          273.291748046875,
+          140.865234375,
+          297.627685546875,
+          156.1859130859375
+        ]
+      }
+    ],
+    "inference_cpu_ms": 55.34483100200305
+  },
+  {
+    "view": "negative_level_1m",
+    "angle": "level",
+    "buoys_present": false,
+    "camera_xyz": [
+      -1.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 1.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 2801,
+        "distance_m": 1.4747542168103809,
+        "bbox": [
+          100,
+          168,
+          136,
+          259
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 9405,
+        "distance_m": 1.4752965803525746,
+        "bbox": [
+          502,
+          182,
+          640,
+          272
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 15142,
+        "distance_m": 1.2222111110606055,
+        "bbox": [
+          257,
+          189,
+          381,
+          319
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_level_1m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.06682880222797394,
+        "bbox": [
+          501.19183349609375,
+          130.7030029296875,
+          640.0,
+          276.34765625
+        ]
+      }
+    ],
+    "inference_cpu_ms": 54.89849500008859
+  },
+  {
+    "view": "negative_upward_1m",
+    "angle": "upward",
+    "buoys_present": false,
+    "camera_xyz": [
+      -0.9872272833756269,
+      0.15931820661424598,
+      0.87
+    ],
+    "nominal_distance_m": 1.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 3887,
+        "distance_m": 1.3765655428282655,
+        "bbox": [
+          50,
+          193,
+          109,
+          296
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 11409,
+        "distance_m": 1.5699169215526079,
+        "bbox": [
+          474,
+          200,
+          640,
+          290
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 18046,
+        "distance_m": 1.194249480198085,
+        "bbox": [
+          235,
+          210,
+          381,
+          351
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_upward_1m.png",
+    "predictions": [
+      {
+        "category": "box",
+        "score": 0.30480822920799255,
+        "bbox": [
+          235.90057373046875,
+          204.76712036132812,
+          381.623779296875,
+          358.9820861816406
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.10378516465425491,
+        "bbox": [
+          471.745849609375,
+          169.932373046875,
+          640.0,
+          293.6976318359375
+        ]
+      }
+    ],
+    "inference_cpu_ms": 55.53051800234243
+  },
+  {
+    "view": "negative_level_2m",
+    "angle": "level",
+    "buoys_present": false,
+    "camera_xyz": [
+      -2.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 2.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 800,
+        "distance_m": 2.378003364169193,
+        "bbox": [
+          199,
+          173,
+          218,
+          223
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 3128,
+        "distance_m": 2.327337534609022,
+        "bbox": [
+          427,
+          181,
+          512,
+          228
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 4085,
+        "distance_m": 2.2121934815924216,
+        "bbox": [
+          284,
+          185,
+          351,
+          248
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_level_2m.png",
+    "predictions": [
+      {
+        "category": "box",
+        "score": 0.5160098075866699,
+        "bbox": [
+          283.4151611328125,
+          184.6632080078125,
+          354.64837646484375,
+          247.86651611328125
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.3173479735851288,
+        "bbox": [
+          425.97039794921875,
+          180.91531372070312,
+          513.687255859375,
+          229.44717407226562
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.10933950543403625,
+        "bbox": [
+          202.23489379882812,
+          172.75372314453125,
+          219.173828125,
+          222.61968994140625
+        ]
+      }
+    ],
+    "inference_cpu_ms": 58.32991799979936
+  },
+  {
+    "view": "negative_upward_2m",
+    "angle": "upward",
+    "buoys_present": false,
+    "camera_xyz": [
+      -1.9744545667512539,
+      0.31863641322849195,
+      0.87
+    ],
+    "nominal_distance_m": 2.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 891,
+        "distance_m": 2.2628003419224054,
+        "bbox": [
+          186,
+          185,
+          207,
+          238
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 3029,
+        "distance_m": 2.4503628876463246,
+        "bbox": [
+          413,
+          192,
+          499,
+          235
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 4481,
+        "distance_m": 2.1935276706499036,
+        "bbox": [
+          275,
+          196,
+          350,
+          260
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_upward_2m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.4005697965621948,
+        "bbox": [
+          417.1302490234375,
+          196.97528076171875,
+          500.9305419921875,
+          237.77557373046875
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.1722293496131897,
+        "bbox": [
+          274.41741943359375,
+          194.74847412109375,
+          352.33245849609375,
+          261.01263427734375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.10350431501865387,
+        "bbox": [
+          184.8016815185547,
+          185.88104248046875,
+          209.0870819091797,
+          237.70489501953125
+        ]
+      }
+    ],
+    "inference_cpu_ms": 66.46562999958405
+  },
+  {
+    "view": "negative_level_3m",
+    "angle": "level",
+    "buoys_present": false,
+    "camera_xyz": [
+      -3.0,
+      0.0,
+      1.1
+    ],
+    "nominal_distance_m": 3.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 356,
+        "distance_m": 3.33689975875812,
+        "bbox": [
+          237,
+          175,
+          249,
+          209
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 1140,
+        "distance_m": 3.2644295060546185,
+        "bbox": [
+          396,
+          181,
+          444,
+          211
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 1853,
+        "distance_m": 3.208395237498024,
+        "bbox": [
+          295,
+          184,
+          341,
+          225
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_level_3m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.8680713176727295,
+        "bbox": [
+          396.0706787109375,
+          179.87298583984375,
+          444.4542236328125,
+          212.06494140625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.5702511668205261,
+        "bbox": [
+          237.12957763671875,
+          175.2196044921875,
+          249.86773681640625,
+          209.089599609375
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.1763339340686798,
+        "bbox": [
+          293.726318359375,
+          183.69775390625,
+          343.2923583984375,
+          230.0101318359375
+        ]
+      }
+    ],
+    "inference_cpu_ms": 55.24968200188596
+  },
+  {
+    "view": "negative_upward_3m",
+    "angle": "upward",
+    "buoys_present": false,
+    "camera_xyz": [
+      -2.961681850126881,
+      0.4779546198427379,
+      0.87
+    ],
+    "nominal_distance_m": 3.0,
+    "objects": [
+      {
+        "id": "Bottle",
+        "category": "bottle",
+        "pixels": 387,
+        "distance_m": 3.2164573805829035,
+        "bbox": [
+          230,
+          183,
+          243,
+          218
+        ]
+      },
+      {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "pixels": 1222,
+        "distance_m": 3.397634091795592,
+        "bbox": [
+          386,
+          188,
+          439,
+          216
+        ]
+      },
+      {
+        "id": "RedBox",
+        "category": "box",
+        "pixels": 2050,
+        "distance_m": 3.1932578134031377,
+        "bbox": [
+          289,
+          191,
+          340,
+          233
+        ]
+      }
+    ],
+    "split": "test",
+    "model": "adapted_world",
+    "path": "logs/buoy_detection_20261128/capture/underwater/negative_upward_3m.png",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.8694101572036743,
+        "bbox": [
+          385.78076171875,
+          185.7767333984375,
+          439.564453125,
+          216.8428955078125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.5118781328201294,
+        "bbox": [
+          229.39529418945312,
+          184.702880859375,
+          244.18804931640625,
+          218.42340087890625
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.18586406111717224,
+        "bbox": [
+          288.7794189453125,
+          189.703857421875,
+          340.5814208984375,
+          232.61676025390625
+        ]
+      }
+    ],
+    "inference_cpu_ms": 56.739110994385555
+  }
+]

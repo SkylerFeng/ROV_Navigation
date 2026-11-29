@@ -1,0 +1,4034 @@
+[
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 10,
+    "localized_wrong_class": 10,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 11,
+    "fn": 0,
+    "precision": 0.5769230769230769,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.9375,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 7,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 9,
+    "localized_wrong_class": 9,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 10,
+    "fn": 0,
+    "precision": 0.6,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 8,
+    "localized_wrong_class": 8,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 8,
+    "fn": 0,
+    "precision": 0.6521739130434783,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 35.929054000007454
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 1,
+    "fn": 18,
+    "precision": 0.0,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 1,
+    "localized_wrong_class": 1,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 8,
+    "fp": 0,
+    "fn": 7,
+    "precision": 1.0,
+    "recall": 0.5333333333333333,
+    "localized_ignoring_class": 8,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 3,
+    "detected_by_distance": {
+      "1.0": 1,
+      "2.0": 5,
+      "3.0": 2
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 4,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.26666666666666666,
+    "localized_ignoring_class": 4,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 1,
+    "detected_by_distance": {
+      "1.0": 1,
+      "2.0": 3,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 2,
+    "fp": 0,
+    "fn": 13,
+    "precision": 1.0,
+    "recall": 0.13333333333333333,
+    "localized_ignoring_class": 2,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 1,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 2,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.488769002608024
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.15358999907039
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 5,
+    "localized_wrong_class": 5,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 12,
+    "fp": 14,
+    "fn": 3,
+    "precision": 0.46153846153846156,
+    "recall": 0.8,
+    "localized_ignoring_class": 12,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 10,
+    "detected_by_distance": {
+      "1.0": 2,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 7,
+    "fp": 9,
+    "fn": 8,
+    "precision": 0.4375,
+    "recall": 0.4666666666666667,
+    "localized_ignoring_class": 7,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 7,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 3,
+      "3.0": 4
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 1,
+    "localized_wrong_class": 1,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 4,
+    "localized_wrong_class": 4,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 11,
+    "fp": 9,
+    "fn": 4,
+    "precision": 0.55,
+    "recall": 0.7333333333333333,
+    "localized_ignoring_class": 11,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 7,
+    "detected_by_distance": {
+      "1.0": 1,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 5,
+    "fp": 4,
+    "fn": 10,
+    "precision": 0.5555555555555556,
+    "recall": 0.3333333333333333,
+    "localized_ignoring_class": 5,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 5,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 3,
+      "3.0": 2
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 4,
+    "localized_wrong_class": 4,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 11,
+    "fp": 7,
+    "fn": 4,
+    "precision": 0.6111111111111112,
+    "recall": 0.7333333333333333,
+    "localized_ignoring_class": 11,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 1,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 4,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.26666666666666666,
+    "localized_ignoring_class": 4,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 2,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 3,
+      "3.0": 1
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.678878001112025
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 7,
+    "fp": 0,
+    "fn": 8,
+    "precision": 1.0,
+    "recall": 0.4666666666666667,
+    "localized_ignoring_class": 7,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 3,
+    "detected_by_distance": {
+      "1.0": 1,
+      "2.0": 5,
+      "3.0": 1
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 4,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.26666666666666666,
+    "localized_ignoring_class": 4,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 2,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 4,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 1,
+    "fp": 0,
+    "fn": 14,
+    "precision": 1.0,
+    "recall": 0.06666666666666667,
+    "localized_ignoring_class": 1,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 1,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 1,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.970036000275286
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.99031600024318
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 11,
+    "localized_wrong_class": 11,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 11,
+    "fn": 0,
+    "precision": 0.5769230769230769,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 7,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 4,
+    "fn": 0,
+    "precision": 0.7894736842105263,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 10,
+    "localized_wrong_class": 10,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 10,
+    "fn": 0,
+    "precision": 0.6,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 7,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.8333333333333334,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 10,
+    "localized_wrong_class": 10,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 10,
+    "fn": 0,
+    "precision": 0.6,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 7,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.8333333333333334,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.53618899988942
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 11,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.7333333333333333,
+    "localized_ignoring_class": 11,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 4,
+    "detected_by_distance": {
+      "1.0": 3,
+      "2.0": 5,
+      "3.0": 3
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 4,
+    "fp": 0,
+    "fn": 11,
+    "precision": 1.0,
+    "recall": 0.26666666666666666,
+    "localized_ignoring_class": 4,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 1,
+    "detected_by_distance": {
+      "1.0": 1,
+      "2.0": 3,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 62.08750800215057
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "underwater",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 60.87666200255626
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 7,
+    "localized_wrong_class": 7,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 13,
+    "fp": 12,
+    "fn": 2,
+    "precision": 0.52,
+    "recall": 0.8666666666666667,
+    "localized_ignoring_class": 13,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 9,
+    "detected_by_distance": {
+      "1.0": 3,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 10,
+    "fn": 0,
+    "precision": 0.6,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 11,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 7,
+    "localized_wrong_class": 7,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 12,
+    "fp": 9,
+    "fn": 3,
+    "precision": 0.5714285714285714,
+    "recall": 0.8,
+    "localized_ignoring_class": 12,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 7,
+    "detected_by_distance": {
+      "1.0": 2,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 15,
+    "fp": 5,
+    "fn": 0,
+    "precision": 0.75,
+    "recall": 1.0,
+    "localized_ignoring_class": 15,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 7,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 7,
+    "localized_wrong_class": 7,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 12,
+    "fp": 6,
+    "fn": 3,
+    "precision": 0.6666666666666666,
+    "recall": 0.8,
+    "localized_ignoring_class": 12,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 2,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 14,
+    "fp": 3,
+    "fn": 1,
+    "precision": 0.8235294117647058,
+    "recall": 0.9333333333333333,
+    "localized_ignoring_class": 14,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 6,
+    "detected_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 4
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "project_yolo11n",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 36.38020499784034
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 9,
+    "fp": 0,
+    "fn": 6,
+    "precision": 1.0,
+    "recall": 0.6,
+    "localized_ignoring_class": 9,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 3,
+    "detected_by_distance": {
+      "1.0": 3,
+      "2.0": 5,
+      "3.0": 1
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 5,
+    "fp": 0,
+    "fn": 10,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "localized_ignoring_class": 5,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 2,
+    "detected_by_distance": {
+      "1.0": 2,
+      "2.0": 3,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_nouns",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 2,
+    "fp": 0,
+    "fn": 13,
+    "precision": 1.0,
+    "recall": 0.13333333333333333,
+    "localized_ignoring_class": 2,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 2,
+    "detected_by_distance": {
+      "1.0": 1,
+      "2.0": 1,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.68782399981865
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.1,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 1,
+    "fp": 0,
+    "fn": 14,
+    "precision": 1.0,
+    "recall": 0.06666666666666667,
+    "localized_ignoring_class": 1,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 1,
+    "detected_by_distance": {
+      "1.0": 1,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.25,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 1,
+    "fp": 0,
+    "fn": 14,
+    "precision": 1.0,
+    "recall": 0.06666666666666667,
+    "localized_ignoring_class": 1,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 1,
+    "detected_by_distance": {
+      "1.0": 1,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "buoy",
+    "frames": 15,
+    "ground_truth": 18,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 6,
+      "2.0": 6,
+      "3.0": 6
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "pipe",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "box",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.205821999465115
+  },
+  {
+    "capture": "capture_lit_v2",
+    "channel": "reference",
+    "model": "world_descriptive",
+    "confidence": 0.45,
+    "category": "bottle",
+    "frames": 15,
+    "ground_truth": 15,
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": null,
+    "recall": 0.0,
+    "localized_ignoring_class": 0,
+    "localized_wrong_class": 0,
+    "negative_frame_predictions": 0,
+    "detected_by_distance": {
+      "1.0": 0,
+      "2.0": 0,
+      "3.0": 0
+    },
+    "gt_by_distance": {
+      "1.0": 5,
+      "2.0": 5,
+      "3.0": 5
+    },
+    "median_cpu_ms": 61.205821999465115
+  }
+]
