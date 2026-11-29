@@ -1,0 +1,10 @@
+Title: Nav2 replanning and recovery behavior tree
+Source: https://raw.githubusercontent.com/ros-navigation/navigation2/5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5/nav2_bt_navigator/behavior_trees/navigate_to_pose_w_replanning_and_recovery.xml
+Accessed: 2026-11-29
+Reading scope: complete fetched primary-source file
+
+Research note (our paraphrase):
+Context-dependent recovery and finite retries; never blindly clear observed obstacles or reverse into unknown water.
+
+The complete fetched source remains in local logs/navigation_research_plan_20261129/.
+Original fetched UTF-8 SHA256: 269d9c0337c3cc3f29a3ec59f3d46fca92cb181e350ae10323b1640f39f06b04

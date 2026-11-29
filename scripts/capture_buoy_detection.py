@@ -18,6 +18,8 @@ def main():
     parser.add_argument('--layouts', type=int, default=1, help='Independent randomized object layouts when greater than one')
     parser.add_argument('--seed', type=int, default=291129)
     parser.add_argument('--lamp-levels', type=float, nargs='+', help='Cycle lamp intensities across views for domain adaptation')
+    parser.add_argument('--buoy-set', choices=('original', 'novel'), default='original')
+    parser.add_argument('--paired-lighting', action='store_true', help='Capture every lamp level at exactly the same camera pose')
     args = parser.parse_args()
     if not 0 <= args.lamp_intensity <= 10000:
         parser.error('--lamp-intensity must be between 0 and 10000')
@@ -64,14 +66,18 @@ def main():
         colors = {
             'red': (0.8, .045, .025), 'orange': (.95, .24, .025),
             'white': (.86, .86, .86), 'blue': (.03, .17, .75),
+            'green': (.04, .65, .15), 'yellow': (.95, .8, .025), 'black': (.025, .025, .025),
         }
 
         def part(path, shape, color, scale, position=(0, 0, 0)):
             cls = {'sphere': UsdGeom.Sphere, 'cylinder': UsdGeom.Cylinder,
-                   'cone': UsdGeom.Cone}[shape]
+                   'cone': UsdGeom.Cone, 'cube': UsdGeom.Cube}[shape]
             obj = cls.Define(stage, path)
-            obj.CreateRadiusAttr(1.)
-            if shape != 'sphere':
+            if shape == 'cube':
+                obj.CreateSizeAttr(2.)
+            else:
+                obj.CreateRadiusAttr(1.)
+            if shape in ('cylinder', 'cone'):
                 obj.CreateHeightAttr(2.)
                 obj.CreateAxisAttr('Z')
             obj.AddTranslateOp().Set(Gf.Vec3d(*position))
@@ -85,6 +91,7 @@ def main():
             shader.CreateInput('roughness', Sdf.ValueTypeNames.Float).Set(.55)
             material.CreateSurfaceOutput().ConnectToSource(shader.ConnectableAPI(), 'surface')
             UsdShade.MaterialBindingAPI.Apply(obj.GetPrim()).Bind(material)
+            return obj
 
         objects = {}
 
@@ -126,6 +133,11 @@ def main():
         hard_negative = fixture('RedBall', 'distractor', (.2, -.4, 1.14))
         part(hard_negative+'/Shell', 'sphere', 'red', (.15, .15, .15))
         UsdGeom.Imageable(stage.GetPrimAtPath(hard_negative)).MakeInvisible()
+        shape_descriptions = {}
+        if args.buoy_set == 'novel':
+            from buoy_shape_library import build_novel_buoys
+            shape_descriptions = build_novel_buoys(fixture, part, stage)
+        buoy_ids = list(shape_descriptions) if shape_descriptions else ['MooringBuoy', 'MarkerBuoy']
         scales = {name: UsdGeom.Xformable(stage.GetPrimAtPath(path)).AddScaleOp(opSuffix='variation')
                   for name, (path, _, _, _) in objects.items()}
 
@@ -143,8 +155,9 @@ def main():
             (args.output/folder).mkdir()
         rows = []
 
-        def capture_view(view, label, sideways, height, distance, present, layout):
-            intensity = args.lamp_levels[len(rows) % len(args.lamp_levels)] if args.lamp_levels else args.lamp_intensity
+        def capture_view(view, label, sideways, height, distance, present, layout, intensity_override=None):
+            intensity = (intensity_override if intensity_override is not None else
+                         args.lamp_levels[len(rows) % len(args.lamp_levels)] if args.lamp_levels else args.lamp_intensity)
             lamp.GetIntensityAttr().Set(intensity)
             x, y = -distance*np.cos(sideways), distance*np.sin(sideways)
             cp = np.array([x, y, height])
@@ -175,6 +188,7 @@ def main():
                 if len(xs) >= 35:
                     visible.append({
                         'id': name, 'category': category, 'pixels': len(xs),
+                        'shape': name,
                         'distance_m': float(np.linalg.norm(cp-position)),
                         'bbox': [int(xs.min()), int(ys.min()), int(xs.max()+1), int(ys.max()+1)],
                     })
@@ -189,6 +203,8 @@ def main():
 
         rng = np.random.default_rng(args.seed)
         for layout in range(args.layouts):
+            pair_index = layout % (len(buoy_ids)//2)
+            active_buoys = set(buoy_ids[2*pair_index:2*pair_index+2])
             randomized = args.layouts > 1
             for name, (path, category, pose, position) in objects.items():
                 if randomized:
@@ -201,7 +217,7 @@ def main():
                 for name, (path, category, _, _) in objects.items():
                     if category == 'buoy':
                         imageable = UsdGeom.Imageable(stage.GetPrimAtPath(path))
-                        imageable.MakeVisible() if present else imageable.MakeInvisible()
+                        imageable.MakeVisible() if present and name in active_buoys else imageable.MakeInvisible()
                 if randomized:
                     imageable = UsdGeom.Imageable(stage.GetPrimAtPath(hard_negative))
                     imageable.MakeInvisible() if present else imageable.MakeVisible()
@@ -217,7 +233,11 @@ def main():
                         base_view = f'{"targets" if present else "negative"}_{label}_{distance:.0f}m'
                         view = (base_view if not randomized else
                                 f'layout{layout:03d}_{"targets" if present else "negative"}_{label}_{distance_index}')
-                        capture_view(view, label, sideways, height, distance, present, layout)
+                        if args.paired_lighting:
+                            for intensity in args.lamp_levels or [args.lamp_intensity]:
+                                capture_view(view+f'_lamp{intensity:g}', label, sideways, height, distance, present, layout, intensity)
+                        else:
+                            capture_view(view, label, sideways, height, distance, present, layout)
 
         for path, category, _, _ in objects.values():
             imageable = UsdGeom.Imageable(stage.GetPrimAtPath(path))
@@ -230,6 +250,9 @@ def main():
             'lamp_intensity_usd': args.lamp_intensity,
             'hide_water': args.hide_water, 'layouts': args.layouts, 'seed': args.seed,
             'lamp_levels': args.lamp_levels,
+            'buoy_set': args.buoy_set, 'paired_lighting': args.paired_lighting,
+            'shape_descriptions': shape_descriptions,
+            'shape_library_sha256': hashlib.sha256((ROOT/'scripts/buoy_shape_library.py').read_bytes()).hexdigest() if shape_descriptions else None,
             'script_sha256': hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
             'camera_intrinsics': cam.get_intrinsics_matrix().tolist(),
             'water_attenuation_rgb': list(cam._atten_coeff),

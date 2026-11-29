@@ -1,0 +1,1036 @@
+[INFO] [launch]: All log files can be found below /home/ache/.ros/log/2026-11-29-18-13-02-241789-ache-ROG-Strix-G713PV-G713PV-380164
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ego_planner_node-1]: process started with pid [380261]
+[INFO] [traj_server-2]: process started with pid [380263]
+[INFO] [python3-3]: process started with pid [380265]
+[INFO] [python3-4]: process started with pid [380267]
+[INFO] [python3-5]: process started with pid [380269]
+[ego_planner_node-1] hit: 0.619039
+[ego_planner_node-1] miss: -0.619039
+[ego_planner_node-1] min log: -1.99243
+[ego_planner_node-1] max: 2.19722
+[ego_planner_node-1] thresh log: 1.38629
+[traj_server-2] [WARN] [1795947183.323270715] [rov_trajectory_server]: [Traj server]: ready.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: INIT
+[ego_planner_node-1] no odom.
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: from INIT to WAIT_TARGET
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from WAIT_TARGET to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to WAIT_TARGET
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] [FSM]: state: WAIT_TARGET
+[ego_planner_node-1] wait for goal or trigger.
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from WAIT_TARGET to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 0]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.042,total_t(ms)=0.047,cost=0.020
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 1]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.032,total_t(ms)=0.034,cost=0.018
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 2]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.041,total_t(ms)=0.042,cost=0.015
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 3]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.037,total_t(ms)=0.038,cost=0.014
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 4]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.034,total_t(ms)=0.035,cost=0.013
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 5]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.038,total_t(ms)=0.039,cost=0.012
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 6]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.040,total_t(ms)=0.041,cost=0.011
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 7]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.028,total_t(ms)=0.029,cost=0.011
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 8]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.038,total_t(ms)=0.040,cost=0.010
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 9]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.029,total_t(ms)=0.030,cost=0.010
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 10]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.043,total_t(ms)=0.044,cost=0.010
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 11]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.030,total_t(ms)=0.032,cost=0.010
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 12]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.040,total_t(ms)=0.041,cost=0.010
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 13]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.029,total_t(ms)=0.030,cost=0.010
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 14]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.139,total_t(ms)=0.140,cost=0.010
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 15]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=16,time(ms)=0.028,total_t(ms)=0.029,cost=0.011
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [GUIDE_HANDOFF]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [GUIDE_HANDOFF]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [WARN] [1795947504.882720296] [rov_ego_planner]: Tracking deviation 0.250 m at sim 258.900: hold actual pose and replan
+[ego_planner_node-1] [TRACKING]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 16]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=8,time(ms)=0.021,total_t(ms)=0.022,cost=0.020
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 17]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=8,time(ms)=0.016,total_t(ms)=0.017,cost=0.017
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] [47;30m
+[ego_planner_node-1] [drone 0 replan 18]==============================================[0m
+[ego_planner_node-1] [1;33mmulti-trajs=1[1;0m
+[ego_planner_node-1] [32miter(+1)=8,time(ms)=0.025,total_t(ms)=0.027,cost=0.015
+[ego_planner_node-1] [0mtraj 1 success.
+[ego_planner_node-1] plan_success=1
+[ego_planner_node-1] Need to reallocate time.
+[ego_planner_node-1] total time:[42m0[0m,optimize:0,refine:0,avg_time=0
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: from EXEC_TRAJ to REPLAN_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from REPLAN_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] [FSM]: state: GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [TERMINAL]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] Triggered!
+[ego_planner_node-1] [TRIG]: from EXEC_TRAJ to GEN_NEW_TRAJ
+[ego_planner_node-1] refine_success=1
+[ego_planner_node-1] [FSM]: from GEN_NEW_TRAJ to EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[ego_planner_node-1] [FSM]: state: EXEC_TRAJ
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [python3-5]: sending signal 'SIGINT' to process[python3-5]
+[INFO] [python3-4]: sending signal 'SIGINT' to process[python3-4]
+[INFO] [python3-3]: sending signal 'SIGINT' to process[python3-3]
+[INFO] [traj_server-2]: sending signal 'SIGINT' to process[traj_server-2]
+[INFO] [ego_planner_node-1]: sending signal 'SIGINT' to process[ego_planner_node-1]
+[traj_server-2] [INFO] [1795947831.117335506] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ego_planner_node-1] [INFO] [1795947831.117525641] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [traj_server-2]: process has finished cleanly [pid 380263]
+[INFO] [python3-3]: process has finished cleanly [pid 380265]
+[INFO] [python3-5]: process has finished cleanly [pid 380269]
+[INFO] [python3-4]: process has finished cleanly [pid 380267]
+[INFO] [ego_planner_node-1]: process has finished cleanly [pid 380261]

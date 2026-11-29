@@ -1,0 +1,67 @@
+[
+  {
+    "name": "rule_yellow_red_v1",
+    "policy": "rule",
+    "runtime_status": "SUCCEEDED",
+    "completed_steps": 2,
+    "planned_steps": 2,
+    "simulation_seconds": 202.800010577,
+    "path_length_m": 2.7835139429139986,
+    "contact_pairs": 0,
+    "contact_evidence": "no_reports",
+    "offline_verified": true,
+    "llm_calls": 0
+  },
+  {
+    "name": "qwen_yellow_red_yellow_v2",
+    "policy": "qwen",
+    "runtime_status": "FAILED",
+    "completed_steps": 1,
+    "planned_steps": 3,
+    "simulation_seconds": 511.500026677,
+    "path_length_m": 16.251841360199656,
+    "contact_pairs": 1,
+    "contact_evidence": "positive_separation_zero_impulse_only",
+    "offline_verified": false,
+    "llm_calls": 21
+  },
+  {
+    "name": "qwen_yellow_red_yellow_v5",
+    "policy": "qwen",
+    "runtime_status": "FAILED",
+    "completed_steps": 1,
+    "planned_steps": 3,
+    "simulation_seconds": 512.300026719,
+    "path_length_m": 14.481674466977555,
+    "contact_pairs": 1,
+    "contact_evidence": "positive_separation_zero_impulse_only",
+    "offline_verified": false,
+    "llm_calls": 24
+  },
+  {
+    "name": "qwen_yellow_pipe_box_pipe_v6",
+    "policy": "qwen",
+    "runtime_status": "SUCCEEDED",
+    "completed_steps": 3,
+    "planned_steps": 3,
+    "simulation_seconds": 152.000007928,
+    "path_length_m": 3.4014596247719027,
+    "contact_pairs": 0,
+    "contact_evidence": "no_reports",
+    "offline_verified": true,
+    "llm_calls": 11
+  },
+  {
+    "name": "missing_middle_v7",
+    "policy": "rule",
+    "runtime_status": "FAILED",
+    "completed_steps": 1,
+    "planned_steps": 3,
+    "simulation_seconds": 35.933335207999995,
+    "path_length_m": 0.2067704323712319,
+    "contact_pairs": 0,
+    "contact_evidence": "no_reports",
+    "offline_verified": false,
+    "llm_calls": 0
+  }
+]

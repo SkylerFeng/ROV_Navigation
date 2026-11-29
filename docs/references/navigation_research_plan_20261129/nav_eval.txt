@@ -1,0 +1,10 @@
+Title: On Evaluation of Embodied Navigation Agents
+Source: https://arxiv.org/abs/1807.06757
+Accessed: 2026-11-29
+Reading scope: arXiv abstract only
+
+Research note (our paraphrase):
+Fix task definitions, generalization protocol, success and path metrics before comparison.
+
+The complete fetched source remains in local logs/navigation_research_plan_20261129/.
+Original fetched UTF-8 SHA256: 7760fe77a7a96919b49e62b38d9c5adea3f23b38269287365342d424834293e4

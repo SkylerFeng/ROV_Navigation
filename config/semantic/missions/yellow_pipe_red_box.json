@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "instruction": "先到黄色管子附近，在它表面一米处停稳，再寻找红色方块，在它表面一米处停稳。",
+  "timeout_sim_s": 600,
+  "transition_hold_s": 1.0,
+  "failure_policy": "stop",
+  "steps": [
+    {"id": "A_yellow_pipe", "category": "pipe", "color": "yellow", "surface_standoff_m": 1.0, "timeout_sim_s": 300},
+    {"id": "B_red_box", "category": "box", "color": "red", "surface_standoff_m": 1.0, "timeout_sim_s": 300}
+  ]
+}

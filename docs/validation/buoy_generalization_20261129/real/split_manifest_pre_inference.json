@@ -1,0 +1,188 @@
+{
+  "frames": [
+    {
+      "view": "photo00",
+      "angle": "real_photo",
+      "buoys_present": true,
+      "objects": [
+        {
+          "id": "photo00_buoy",
+          "category": "buoy",
+          "bbox": [
+            75,
+            105,
+            738,
+            713
+          ]
+        }
+      ],
+      "split": "test",
+      "capture_id": "real_photo",
+      "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo00.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Badentarbat_Bay_-_corroded_buoy_on_the_beach.jpg",
+      "domain": "above_water_real",
+      "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+      "resolution": [
+        960,
+        754
+      ]
+    },
+    {
+      "view": "photo01",
+      "angle": "real_photo",
+      "buoys_present": true,
+      "objects": [
+        {
+          "id": "photo01_buoy",
+          "category": "buoy",
+          "bbox": [
+            373,
+            860,
+            560,
+            1050
+          ]
+        }
+      ],
+      "split": "test",
+      "capture_id": "real_photo",
+      "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo01.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Buoy_on_the_Nile.jpg",
+      "domain": "above_water_real",
+      "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+      "resolution": [
+        960,
+        1593
+      ]
+    },
+    {
+      "view": "photo04",
+      "angle": "real_photo",
+      "buoys_present": false,
+      "objects": [],
+      "split": "test",
+      "capture_id": "real_photo",
+      "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo04.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:KrakenBuoy.jpg",
+      "domain": "unrelated_negative",
+      "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+      "resolution": [
+        960,
+        640
+      ]
+    },
+    {
+      "view": "photo05",
+      "angle": "real_photo",
+      "buoys_present": true,
+      "objects": [
+        {
+          "id": "photo05_buoy",
+          "category": "buoy",
+          "bbox": [
+            298,
+            54,
+            672,
+            479
+          ]
+        }
+      ],
+      "split": "test",
+      "capture_id": "real_photo",
+      "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo05.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Orange_buoy_in_water.jpg",
+      "domain": "above_water_real",
+      "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+      "resolution": [
+        960,
+        640
+      ]
+    },
+    {
+      "view": "photo06",
+      "angle": "real_photo",
+      "buoys_present": true,
+      "objects": [
+        {
+          "id": "photo06_buoy",
+          "category": "buoy",
+          "bbox": [
+            477,
+            154,
+            706,
+            460
+          ]
+        }
+      ],
+      "split": "test",
+      "capture_id": "real_photo",
+      "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo06.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Submerged_buoy_with_algae_at_R%C3%A5g%C3%A5rdsdal_2.jpg",
+      "domain": "underwater_real",
+      "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+      "resolution": [
+        960,
+        640
+      ]
+    },
+    {
+      "view": "photo07",
+      "angle": "real_photo",
+      "buoys_present": true,
+      "objects": [
+        {
+          "id": "photo07_buoy",
+          "category": "buoy",
+          "bbox": [
+            180,
+            199,
+            568,
+            1083
+          ]
+        }
+      ],
+      "split": "test",
+      "capture_id": "real_photo",
+      "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo07.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Waltershofer_Hafen,_Buoy,_WPAhoi,_Hamburg_(P1080505).jpg",
+      "domain": "above_water_real",
+      "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+      "resolution": [
+        960,
+        1280
+      ]
+    },
+    {
+      "view": "photo08",
+      "angle": "real_photo",
+      "buoys_present": true,
+      "objects": [
+        {
+          "id": "photo08_buoy",
+          "category": "buoy",
+          "bbox": [
+            194,
+            151,
+            582,
+            619
+          ]
+        }
+      ],
+      "split": "test",
+      "capture_id": "real_photo",
+      "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo08.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Cone_Buoy.jpg",
+      "domain": "above_water_real",
+      "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+      "resolution": [
+        960,
+        720
+      ]
+    }
+  ],
+  "policy": "Manual visible boxes fixed before model inference. Six single-main-buoy positives and one unrelated mascot negative. Small exploratory sample; pretraining overlap unknown. No tuning.",
+  "excluded_before_inference": {
+    "photo03": "lifesaving ring, different target definition; not scored",
+    "photo09": "spar marker with ambiguous small background buoys; qualitative only",
+    "photo10": "crowded fishing floats require exhaustive occlusion annotation; qualitative only"
+  }
+}

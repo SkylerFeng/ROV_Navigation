@@ -1,0 +1,4 @@
+Read the arXiv abstract only: navigation to sequences of category, language or image targets and explicit/implicit memory evaluation. Our implementation uses restricted color/category targets in Highbay and does not reproduce GOAT-Bench.
+Source: https://arxiv.org/abs/2404.06609
+Accessed: 2026-11-29
+Fetched UTF-8 SHA256: c1e4b6b5e835b4d7646d35973a617bfc05a1c4bc753c544cea4d1dba30a6580e

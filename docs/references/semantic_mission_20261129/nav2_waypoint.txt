@@ -1,0 +1,4 @@
+Read the official README: ordered waypoint execution, current-index feedback, per-waypoint task executor and stop-on-failure. Borrow orchestration only; semantic targets must still be found from observations, not fed in as world coordinates.
+Source: https://raw.githubusercontent.com/ros-navigation/navigation2/main/nav2_waypoint_follower/README.md
+Accessed: 2026-11-29
+Fetched UTF-8 SHA256: 638c5050cfc0db720d2e77aeea5f03d457bcb3aefc068d3e74d1bc20db41b497

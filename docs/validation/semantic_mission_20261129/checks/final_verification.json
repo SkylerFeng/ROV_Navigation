@@ -1,0 +1,15 @@
+{
+  "verified_at": "2026-11-29T18:34:20.122188+08:00",
+  "regression_tests": 153,
+  "test_result": "OK",
+  "test_log_sha256": "c4676792bd11bd7028b68637ffd7cd9c41f9850174ce3014f0551d7ab5b0aa65",
+  "archived_audit_equals_offline_recomputation": {
+    "rule_yellow_red_v1": true,
+    "qwen_yellow_red_yellow_v2": true,
+    "qwen_yellow_red_yellow_v5": true,
+    "qwen_yellow_pipe_box_pipe_v6": true,
+    "missing_middle_v7": true
+  },
+  "documentation_correction": "Clarified that multiple objects sharing both color and category are not individually distinguished.",
+  "git_commit_or_push_performed": false
+}

@@ -1,0 +1,1062 @@
+{
+  "project_yolo11n": {
+    "by_light_fixed025": {
+      "0": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 108,
+        "ground_truth": 108,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "250": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 108,
+        "ground_truth": 108,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "1500": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 108,
+        "ground_truth": 108,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "10000": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 108,
+        "ground_truth": 108,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      }
+    },
+    "by_angle_fixed025": {
+      "level": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 144,
+        "ground_truth": 144,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      },
+      "oblique": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 144,
+        "ground_truth": 144,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      },
+      "upward": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 144,
+        "ground_truth": 144,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      }
+    }
+  },
+  "adapted_yolo11n": {
+    "by_light_fixed025": {
+      "0": {
+        "tp": 3,
+        "fp": 9,
+        "fn": 105,
+        "ground_truth": 108,
+        "precision": 0.25,
+        "recall": 0.027777777777777776,
+        "f1": 0.049999999999999996,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 3,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "250": {
+        "tp": 4,
+        "fp": 11,
+        "fn": 104,
+        "ground_truth": 108,
+        "precision": 0.26666666666666666,
+        "recall": 0.037037037037037035,
+        "f1": 0.06504065040650406,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 4,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "1500": {
+        "tp": 7,
+        "fp": 16,
+        "fn": 101,
+        "ground_truth": 108,
+        "precision": 0.30434782608695654,
+        "recall": 0.06481481481481481,
+        "f1": 0.10687022900763359,
+        "negative_frame_predictions": 2,
+        "distractor_overlap_predictions": 2,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 7,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "10000": {
+        "tp": 7,
+        "fp": 16,
+        "fn": 101,
+        "ground_truth": 108,
+        "precision": 0.30434782608695654,
+        "recall": 0.06481481481481481,
+        "f1": 0.10687022900763359,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 7,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      }
+    },
+    "by_angle_fixed025": {
+      "level": {
+        "tp": 8,
+        "fp": 21,
+        "fn": 136,
+        "ground_truth": 144,
+        "precision": 0.27586206896551724,
+        "recall": 0.05555555555555555,
+        "f1": 0.09248554913294797,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 8,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      },
+      "oblique": {
+        "tp": 11,
+        "fp": 18,
+        "fn": 133,
+        "ground_truth": 144,
+        "precision": 0.3793103448275862,
+        "recall": 0.0763888888888889,
+        "f1": 0.1271676300578035,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 11,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      },
+      "upward": {
+        "tp": 2,
+        "fp": 13,
+        "fn": 142,
+        "ground_truth": 144,
+        "precision": 0.13333333333333333,
+        "recall": 0.013888888888888888,
+        "f1": 0.025157232704402514,
+        "negative_frame_predictions": 2,
+        "distractor_overlap_predictions": 2,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 2,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      }
+    }
+  },
+  "world_pretrained": {
+    "by_light_fixed025": {
+      "0": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 108,
+        "ground_truth": 108,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "250": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 108,
+        "ground_truth": 108,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "1500": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 108,
+        "ground_truth": 108,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "10000": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 108,
+        "ground_truth": 108,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      }
+    },
+    "by_angle_fixed025": {
+      "level": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 144,
+        "ground_truth": 144,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      },
+      "oblique": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 144,
+        "ground_truth": 144,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      },
+      "upward": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 144,
+        "ground_truth": 144,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      }
+    }
+  },
+  "world_replay": {
+    "by_light_fixed025": {
+      "0": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 99,
+        "ground_truth": 108,
+        "precision": 1.0,
+        "recall": 0.08333333333333333,
+        "f1": 0.15384615384615385,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 8,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 1,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "250": {
+        "tp": 9,
+        "fp": 1,
+        "fn": 99,
+        "ground_truth": 108,
+        "precision": 0.9,
+        "recall": 0.08333333333333333,
+        "f1": 0.15254237288135591,
+        "negative_frame_predictions": 1,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 8,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 1,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "1500": {
+        "tp": 10,
+        "fp": 1,
+        "fn": 98,
+        "ground_truth": 108,
+        "precision": 0.9090909090909091,
+        "recall": 0.09259259259259259,
+        "f1": 0.1680672268907563,
+        "negative_frame_predictions": 1,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 9,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 1,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      },
+      "10000": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 103,
+        "ground_truth": 108,
+        "precision": 0.8333333333333334,
+        "recall": 0.046296296296296294,
+        "f1": 0.08771929824561403,
+        "negative_frame_predictions": 1,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 4,
+            "gt": 18
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 18
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 18
+          },
+          "NetRingFloat": {
+            "tp": 1,
+            "gt": 18
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 18
+          }
+        }
+      }
+    },
+    "by_angle_fixed025": {
+      "level": {
+        "tp": 14,
+        "fp": 3,
+        "fn": 130,
+        "ground_truth": 144,
+        "precision": 0.8235294117647058,
+        "recall": 0.09722222222222222,
+        "f1": 0.17391304347826086,
+        "negative_frame_predictions": 3,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 14,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      },
+      "oblique": {
+        "tp": 14,
+        "fp": 0,
+        "fn": 130,
+        "ground_truth": 144,
+        "precision": 1.0,
+        "recall": 0.09722222222222222,
+        "f1": 0.17721518987341772,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 10,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 4,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      },
+      "upward": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 139,
+        "ground_truth": 144,
+        "precision": 1.0,
+        "recall": 0.034722222222222224,
+        "f1": 0.06711409395973154,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "ConicalBuoy": {
+            "tp": 5,
+            "gt": 24
+          },
+          "CanBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "SparBuoy": {
+            "tp": 0,
+            "gt": 24
+          },
+          "TorpedoFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "NetRingFloat": {
+            "tp": 0,
+            "gt": 24
+          },
+          "CrossbarMarker": {
+            "tp": 0,
+            "gt": 24
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "instruction": "先找到黄色管子并在距离它表面一米处停稳，再找到黄色方块并在距离它表面一米处停稳，最后返回黄色管子并在距离它表面一米处停稳。",
+  "resolution": {
+    "status": "accepted",
+    "reason": "The request specifies an ordered sequence of visits to stationary objects with explicit categories, colors, and valid surface standoff distances.",
+    "steps": [
+      {
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0
+      },
+      {
+        "category": "box",
+        "color": "yellow",
+        "surface_standoff_m": 1.0
+      },
+      {
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0
+      }
+    ]
+  },
+  "provider": "qwen",
+  "model": "qwen3.8-flash",
+  "latency_wall_s": 1.6800269809973543,
+  "usage": {
+    "prompt_tokens": 378,
+    "total_tokens": 529,
+    "completion_tokens": 151,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 378
+    }
+  },
+  "mission": {
+    "version": 1,
+    "instruction": "先找到黄色管子并在距离它表面一米处停稳，再找到黄色方块并在距离它表面一米处停稳，最后返回黄色管子并在距离它表面一米处停稳。",
+    "timeout_sim_s": 1262.0,
+    "transition_hold_s": 1.0,
+    "failure_policy": "stop",
+    "steps": [
+      {
+        "id": "step_01",
+        "instruction": "Find yellow pipe and hold 1 m from its surface.",
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0,
+        "timeout_sim_s": 420,
+        "search_region": null
+      },
+      {
+        "id": "step_02",
+        "instruction": "Find yellow box and hold 1 m from its surface.",
+        "category": "box",
+        "color": "yellow",
+        "surface_standoff_m": 1.0,
+        "timeout_sim_s": 420,
+        "search_region": null
+      },
+      {
+        "id": "step_03",
+        "instruction": "Find yellow pipe and hold 1 m from its surface.",
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0,
+        "timeout_sim_s": 420,
+        "search_region": null
+      }
+    ]
+  }
+}

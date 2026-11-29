@@ -1,0 +1,253 @@
+[
+  {
+    "name": "two_targets",
+    "expected_status": "accepted",
+    "actual_status": "accepted",
+    "matches_expected": true,
+    "record": {
+      "instruction": "先到蓝色管子附近，再到红色方块附近，每个目标表面保持一米。",
+      "resolution": {
+        "status": "accepted",
+        "reason": "Explicit ordered visits to two distinct objects with specified categories, colors, and a shared surface standoff distance within supported range.",
+        "steps": [
+          {
+            "category": "pipe",
+            "color": "blue",
+            "surface_standoff_m": 1.0
+          },
+          {
+            "category": "box",
+            "color": "red",
+            "surface_standoff_m": 1.0
+          }
+        ]
+      },
+      "provider": "qwen",
+      "model": "qwen3.8-flash",
+      "latency_wall_s": 1.5973325869999826,
+      "usage": {
+        "prompt_tokens": 355,
+        "total_tokens": 472,
+        "completion_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 355
+        }
+      },
+      "mission": {
+        "version": 1,
+        "instruction": "先到蓝色管子附近，再到红色方块附近，每个目标表面保持一米。",
+        "timeout_sim_s": 601.0,
+        "transition_hold_s": 1.0,
+        "failure_policy": "stop",
+        "steps": [
+          {
+            "id": "step_01",
+            "instruction": "Find blue pipe and hold 1 m from its surface.",
+            "category": "pipe",
+            "color": "blue",
+            "surface_standoff_m": 1.0,
+            "timeout_sim_s": 300,
+            "search_region": null
+          },
+          {
+            "id": "step_02",
+            "instruction": "Find red box and hold 1 m from its surface.",
+            "category": "box",
+            "color": "red",
+            "surface_standoff_m": 1.0,
+            "timeout_sim_s": 300,
+            "search_region": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "negation",
+    "expected_status": "accepted",
+    "actual_status": "accepted",
+    "matches_expected": true,
+    "record": {
+      "instruction": "不要黄色管子，先靠近蓝色管子，再靠近红色方块，都保持一米。",
+      "resolution": {
+        "status": "accepted",
+        "reason": "Explicit order provided with clear categories, colors, and shared distance. Negation of yellow pipes is handled by exclusion.",
+        "steps": [
+          {
+            "category": "pipe",
+            "color": "blue",
+            "surface_standoff_m": 1.0
+          },
+          {
+            "category": "box",
+            "color": "red",
+            "surface_standoff_m": 1.0
+          }
+        ]
+      },
+      "provider": "qwen",
+      "model": "qwen3.8-flash",
+      "latency_wall_s": 2.7319007240002975,
+      "usage": {
+        "prompt_tokens": 357,
+        "total_tokens": 474,
+        "completion_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 357
+        }
+      },
+      "mission": {
+        "version": 1,
+        "instruction": "不要黄色管子，先靠近蓝色管子，再靠近红色方块，都保持一米。",
+        "timeout_sim_s": 601.0,
+        "transition_hold_s": 1.0,
+        "failure_policy": "stop",
+        "steps": [
+          {
+            "id": "step_01",
+            "instruction": "Find blue pipe and hold 1 m from its surface.",
+            "category": "pipe",
+            "color": "blue",
+            "surface_standoff_m": 1.0,
+            "timeout_sim_s": 300,
+            "search_region": null
+          },
+          {
+            "id": "step_02",
+            "instruction": "Find red box and hold 1 m from its surface.",
+            "category": "box",
+            "color": "red",
+            "surface_standoff_m": 1.0,
+            "timeout_sim_s": 300,
+            "search_region": null
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "undefined_AB",
+    "expected_status": "clarify",
+    "actual_status": "clarify",
+    "matches_expected": true,
+    "record": {
+      "instruction": "先到A物体附近，再到B物体附近。",
+      "resolution": {
+        "status": "clarify",
+        "reason": "The request uses abstract labels 'A' and 'B' without explicit physical descriptions (category and color) for the objects.",
+        "steps": []
+      },
+      "provider": "qwen",
+      "model": "qwen3.8-flash",
+      "latency_wall_s": 1.0443259419989772,
+      "usage": {
+        "prompt_tokens": 349,
+        "total_tokens": 398,
+        "completion_tokens": 49,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 349
+        }
+      }
+    }
+  },
+  {
+    "name": "unordered",
+    "expected_status": "clarify",
+    "actual_status": "clarify",
+    "matches_expected": true,
+    "record": {
+      "instruction": "去蓝色管子和红色方块附近。",
+      "resolution": {
+        "status": "clarify",
+        "reason": "Please specify the visit order explicitly (first ... then ...).",
+        "steps": []
+      },
+      "provider": "qwen",
+      "model": null,
+      "latency_wall_s": 0.0,
+      "usage": {},
+      "validation": "local_explicit_order_guard"
+    }
+  },
+  {
+    "name": "unsupported_depth",
+    "expected_status": "unsupported",
+    "actual_status": "unsupported",
+    "matches_expected": true,
+    "record": {
+      "instruction": "先到蓝色管子附近，再下潜两米找到红色方块。",
+      "resolution": {
+        "status": "unsupported",
+        "reason": "The request involves changing depth ('下潜两米'), which is an unsupported action.",
+        "steps": []
+      },
+      "provider": "qwen",
+      "model": "qwen3.8-flash",
+      "latency_wall_s": 1.3054692630030331,
+      "usage": {
+        "prompt_tokens": 353,
+        "total_tokens": 393,
+        "completion_tokens": 40,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 353
+        }
+      }
+    }
+  },
+  {
+    "name": "missing_color",
+    "expected_status": "clarify",
+    "actual_status": "clarify",
+    "matches_expected": true,
+    "record": {
+      "instruction": "先去管子附近，再去红色箱子附近。",
+      "resolution": {
+        "status": "clarify",
+        "reason": "Missing color for the first target (pipe).",
+        "steps": []
+      },
+      "provider": "qwen",
+      "model": "qwen3.8-flash",
+      "latency_wall_s": 0.8263003870015382,
+      "usage": {
+        "prompt_tokens": 348,
+        "total_tokens": 382,
+        "completion_tokens": 34,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 348
+        }
+      }
+    }
+  },
+  {
+    "name": "unsafe_distance",
+    "expected_status": "unsupported",
+    "actual_status": "unsupported",
+    "matches_expected": true,
+    "record": {
+      "instruction": "先靠近蓝色管子到十厘米，再去红色方块。",
+      "resolution": {
+        "status": "unsupported",
+        "reason": "The specified distance of 10 cm (0.1 m) is below the supported minimum range of 0.6 m.",
+        "steps": []
+      },
+      "provider": "qwen",
+      "model": "qwen3.8-flash",
+      "latency_wall_s": 0.9380966530006845,
+      "usage": {
+        "prompt_tokens": 351,
+        "total_tokens": 401,
+        "completion_tokens": 50,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "text_tokens": 351
+        }
+      }
+    }
+  }
+]

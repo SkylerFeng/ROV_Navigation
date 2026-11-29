@@ -8,6 +8,8 @@ def main():
     p.add_argument('--gui',action='store_true');p.add_argument('--domain',type=int,default=137);p.add_argument('--wall-limit',type=float,default=600)
     p.add_argument('--scene-file',type=Path,default=ROOT/'scenes/pool_platform_semantic.usda')
     p.add_argument('--instruction',help='Resolve a natural-language command with the selected cloud model before launch')
+    p.add_argument('--mission-config',type=Path,help='Ordered semantic targets; same simulation and continuous map')
+    p.add_argument('--mission-instruction',help='Resolve an explicitly ordered multi-target command before launch')
     p.add_argument('--navigation-config',type=Path,help='Navigation tuning JSON patch')
     p.add_argument('--task-config',type=Path,help='JSON patch over config/semantic/task.json')
     p.add_argument('--vision-config',type=Path,help='Underwater image processing patch')
@@ -25,6 +27,11 @@ def main():
     a=p.parse_args()
     if not a.check_config and a.output is None:p.error('--output is required unless --check-config is used')
     if a.instruction and a.policy=='rule':p.error('--instruction requires qwen or deepseek; rule uses task-config')
+    if sum(bool(v) for v in (a.instruction,a.mission_config,a.mission_instruction))>1:
+        p.error('choose only one of --instruction, --mission-config or --mission-instruction')
+    if a.mission_instruction and a.policy=='rule':p.error('--mission-instruction requires qwen or deepseek')
+    if (a.mission_config or a.mission_instruction) and a.search_region:
+        p.error('set search_region separately inside each mission step')
     if a.wall_limit<=0:p.error('--wall-limit must be positive')
     from semantic_config import load_task,load_runtime,load_providers,effective_provider
     from semantic_vision import load_vision
@@ -36,6 +43,13 @@ def main():
         from semantic_agent import resolve_region
         agent=resolve_region(agent,a.search_region,a.regions_config)
     task=load_task(a.task_config);runtime=load_runtime(a.runtime_config);providers=load_providers(a.providers_config)
+    from semantic_mission import load_mission,stage_task,stage_agent
+    mission=load_mission(a.mission_config,task) if a.mission_config else None
+    if mission:
+        for step in mission['steps']:
+            stage_agent(agent,step,a.regions_config)
+            if runtime['verification']['distance_near_margin_m']>=step['surface_standoff_m']:
+                p.error('verification near margin must be smaller than every mission standoff')
     if runtime['verification']['distance_near_margin_m']>=task['surface_standoff_m']:
         p.error('verification.distance_near_margin_m must be smaller than task.surface_standoff_m')
     from semantic_credentials import load_credentials
@@ -63,8 +77,12 @@ def main():
                'vision':vision,'lighting':lighting,'agent':agent,'providers':providers,'experiment':experiment,'domain':a.domain,'view':a.view,
                'wall_limit_s':a.wall_limit,'sim_limit_s':task['timeout_sim_s']+10,
                'credential_present':bool(os.getenv(providers[a.policy]['key_env'])) if a.policy!='rule' else None}
+    if mission:
+        effective['mission']=mission;effective['sim_limit_s']=mission['timeout_sim_s']+10
+        effective['first_stage_task']=stage_task(task,mission['steps'][0])
     if a.check_config:
         if a.instruction:effective['instruction_pending_resolution']=a.instruction
+        if a.mission_instruction:effective['mission_instruction_pending_resolution']=a.mission_instruction
         print(json.dumps(effective,ensure_ascii=False,indent=2));return
     a.output=a.output.resolve()
     if a.output.exists():raise FileExistsError('Choose a new output directory')
@@ -72,6 +90,24 @@ def main():
         conf=providers[a.policy]
         if not os.environ.get(conf['key_env']):raise RuntimeError('Set '+conf['key_env']+' locally before starting')
     a.output.mkdir(parents=True)
+    if a.mission_instruction:
+        from semantic_mission_instruction import resolve_mission_instruction
+        try:
+            parsed=resolve_mission_instruction(a.mission_instruction,a.policy,providers[a.policy],runtime['llm'],task)
+            (a.output/'mission_instruction.json').write_text(json.dumps(parsed,ensure_ascii=False,indent=2))
+        except Exception as exc:
+            (a.output/'instruction_error.json').write_text(json.dumps({'type':type(exc).__name__}))
+            raise RuntimeError('Mission instruction API failed; no simulation started') from None
+        if parsed['resolution']['status']!='accepted':
+            summary={'stop_reason':'mission_instruction_'+parsed['resolution']['status'],'reason':parsed['resolution']['reason']}
+            (a.output/'summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2));print(json.dumps(summary,ensure_ascii=False));return
+        mission=parsed['mission']
+        for step in mission['steps']:
+            stage_agent(agent,step,a.regions_config)
+            if runtime['verification']['distance_near_margin_m']>=step['surface_standoff_m']:
+                raise ValueError('verification near margin must be smaller than every mission standoff')
+        effective['mission']=mission;effective['sim_limit_s']=mission['timeout_sim_s']+10
+        effective['first_stage_task']=stage_task(task,mission['steps'][0])
     if a.instruction:
         from semantic_instruction import resolve_instruction,apply_resolution
         try:
@@ -87,6 +123,9 @@ def main():
     snapshots=a.output/'config';snapshots.mkdir()
     for name,value in [('vision',vision),('lighting',lighting),('agent',agent),('task',task),('runtime',runtime),('providers',providers),('experiment',experiment)]:
         (snapshots/(name+'.json')).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
+    if mission:
+        (snapshots/'mission.json').write_text(json.dumps(mission,ensure_ascii=False,indent=2)+'\n')
+        (snapshots/'regions.json').write_text(a.regions_config.read_text())
     (a.output/'effective_config.json').write_text(json.dumps(effective,ensure_ascii=False,indent=2)+'\n')
     env=dict(os.environ,ROS_DOMAIN_ID=str(a.domain),ROV_SCENARIO='platform_semantic',ROV_SEMANTIC='1',
              ROV_EXPERIMENT_OVERRIDES=str(snapshots/'experiment.json'),ROV_SEMANTIC_RUNTIME_CONFIG=str(snapshots/'runtime.json'),
@@ -103,6 +142,7 @@ def main():
     sources += [a.model,a.overrides,*snapshots.glob('*.json'),ROOT/'scripts/static_collision_prior.py']
     sources += [ROOT/'scripts/underwater_optics.py',ROOT/'scripts/semantic_vision.py']
     sources += [ROOT/'scripts/rov_lighting.py',ROOT/'config/lighting.json']
+    if a.mission_config:sources.append(a.mission_config)
     if experiment.get('static_collision_prior'):
         sources += [ROOT/experiment['static_collision_prior'],(ROOT/experiment['static_collision_prior']).with_suffix('.json')]
     (a.output/'manifest.json').write_text(json.dumps({'policy':a.policy,'scene':str(a.scene_file),'sha256':{str(f.relative_to(ROOT) if f.is_relative_to(ROOT) else f):hashlib.sha256(f.read_bytes()).hexdigest() for f in sources if f.is_file()},'hydrodynamics':experiment.get('hydrodynamics',{}).get('component_model_file'),'domain':a.domain},indent=2))
@@ -115,8 +155,9 @@ def main():
         semantic=launch('semantic',['bash','scripts/start_semantic.sh','--policy',a.policy,'--output',str(a.output/'semantic'),
                                    '--vision-config',str(snapshots/'vision.json'),'--agent-config',str(snapshots/'agent.json'),
                                    '--model',str(a.model),'--task-config',str(snapshots/'task.json'),
-                                   '--runtime-config',str(snapshots/'runtime.json'),'--providers-config',str(snapshots/'providers.json')])
-        sim=launch('simulation',['bash','scripts/start_sim.sh',* ([] if a.gui else ['--headless']),'--scenario','platform_semantic','--scene-file',str(a.scene_file),'--output-dir',str(a.output/'sim'),'--sim-time-limit',str(task['timeout_sim_s']+10),'--wall-time-limit',str(a.wall_limit),'--view',a.view])
+                                   '--runtime-config',str(snapshots/'runtime.json'),'--providers-config',str(snapshots/'providers.json'),
+                                   *(['--mission-config',str(snapshots/'mission.json'),'--regions-config',str(snapshots/'regions.json')] if mission else [])])
+        sim=launch('simulation',['bash','scripts/start_sim.sh',* ([] if a.gui else ['--headless']),'--scenario','platform_semantic','--scene-file',str(a.scene_file),'--output-dir',str(a.output/'sim'),'--sim-time-limit',str(effective['sim_limit_s']),'--wall-time-limit',str(a.wall_limit),'--view',a.view])
         while time.monotonic()-start<a.wall_limit+100:
             result=a.output/'semantic/result.json'
             if result.exists():

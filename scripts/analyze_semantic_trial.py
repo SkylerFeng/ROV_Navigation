@@ -15,6 +15,8 @@ def analyze(directory,output):
                          'If Isaac has closed, stop the matching semantic node gracefully so it can save interrupted results. '
                          'Check semantic.log and simulation.log; do not treat this as a successful trial.')
     semantic=json.loads((directory/'semantic/result.json').read_text())
+    if 'mission' in semantic:
+        raise ValueError('Multi-stage mission: use scripts/analyze_semantic_mission.py to audit every stage')
     runfile=directory/'sim/run.json';run=json.loads(runfile.read_text()) if runfile.exists() else {}
     events=[json.loads(l) for l in (directory/'semantic/events.jsonl').read_text().splitlines()]
     manifest=json.loads((directory/'manifest.json').read_text());scene=Path(manifest['scene']).stem

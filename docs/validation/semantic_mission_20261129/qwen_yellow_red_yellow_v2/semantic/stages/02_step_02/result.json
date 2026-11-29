@@ -1,0 +1,39 @@
+{
+  "index": 2,
+  "step_id": "step_02",
+  "target": {
+    "id": "step_02",
+    "instruction": "Find red box and hold 1 m from its surface.",
+    "category": "box",
+    "color": "red",
+    "surface_standoff_m": 1.0,
+    "timeout_sim_s": 420,
+    "search_region": null
+  },
+  "status": "FAILED",
+  "reason": "task_timeout",
+  "started_s": 91.800004787,
+  "ended_s": 511.800026692,
+  "duration_s": 420.00002190500004,
+  "evidence": {},
+  "task_id": "94ce25fcf94c",
+  "task": {
+    "instruction": "Find red box and hold 1 m from its surface.",
+    "category": "box",
+    "color": "red",
+    "depth_m": 1.0,
+    "surface_standoff_m": 1.0,
+    "arrival_tolerance_m": 0.18,
+    "hold_seconds": 2.0,
+    "max_speed_at_completion": 0.045,
+    "max_observation_age_s": 2.0,
+    "detector_confidence": 0.45,
+    "confirmation_frames": 3,
+    "grid_resolution_m": 0.05,
+    "clearance_m": 0.4,
+    "timeout_sim_s": 420,
+    "action_timeout_sim_s": 75
+  },
+  "llm_calls": 14,
+  "frames": 2099
+}

@@ -1,0 +1,41 @@
+{
+  "phase": "VERIFY",
+  "coarse_region_xyxy": null,
+  "region_name": null,
+  "effective_region_xyxy": null,
+  "alternative_region_index": -1,
+  "search_elapsed_s": 0.0,
+  "search_expansion": 0,
+  "search_events": [],
+  "visited_viewpoints": [],
+  "viewpoint_attempts": {},
+  "region_evidence": null,
+  "recent_results": [
+    {
+      "tool_id": 1,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 134.100006993,
+      "observation_id": 18,
+      "status": "SUCCEEDED",
+      "reason": "target_observed",
+      "ended_s": 144.500007536,
+      "duration_s": 10.400000543000004
+    },
+    {
+      "tool_id": 2,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "started_s": 145.900007609,
+      "observation_id": 20,
+      "status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "ended_s": 152.300007943,
+      "duration_s": 6.400000333999998
+    }
+  ],
+  "consecutive_holds": 0,
+  "max_consecutive_holds": 3
+}

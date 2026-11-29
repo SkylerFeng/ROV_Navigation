@@ -1,0 +1,2157 @@
+[
+  {
+    "view": "photo00",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo00_buoy",
+        "category": "buoy",
+        "bbox": [
+          75,
+          105,
+          738,
+          713
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo00.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Badentarbat_Bay_-_corroded_buoy_on_the_beach.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      754
+    ],
+    "model": "project_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo00.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 39.56622400437482
+  },
+  {
+    "view": "photo01",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo01_buoy",
+        "category": "buoy",
+        "bbox": [
+          373,
+          860,
+          560,
+          1050
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo01.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Buoy_on_the_Nile.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      1593
+    ],
+    "model": "project_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo01.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 31.34411900100531
+  },
+  {
+    "view": "photo04",
+    "angle": "real_photo",
+    "buoys_present": false,
+    "objects": [],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo04.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:KrakenBuoy.jpg",
+    "domain": "unrelated_negative",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "project_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo04.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 32.18025500245858
+  },
+  {
+    "view": "photo05",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo05_buoy",
+        "category": "buoy",
+        "bbox": [
+          298,
+          54,
+          672,
+          479
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo05.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Orange_buoy_in_water.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "project_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo05.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 32.127897000464145
+  },
+  {
+    "view": "photo06",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo06_buoy",
+        "category": "buoy",
+        "bbox": [
+          477,
+          154,
+          706,
+          460
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo06.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Submerged_buoy_with_algae_at_R%C3%A5g%C3%A5rdsdal_2.jpg",
+    "domain": "submerged_subject_from_above",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "project_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo06.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 32.84771200560499,
+    "capture_note": "Source author says photographed from a jetty through the water surface; this is NOT an underwater-camera view."
+  },
+  {
+    "view": "photo07",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo07_buoy",
+        "category": "buoy",
+        "bbox": [
+          174,
+          130,
+          592,
+          950
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo07.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Waltershofer_Hafen,_Buoy,_WPAhoi,_Hamburg_(P1080505).jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      1280
+    ],
+    "model": "project_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo07.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 32.14233399921795,
+    "annotation_correction": "After-inference visual quality review found the initial manual box included water below the buoy and clipped the upper structure. Coordinates corrected using original photograph, independent of prediction boxes; initial annotation retained."
+  },
+  {
+    "view": "photo08",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo08_buoy",
+        "category": "buoy",
+        "bbox": [
+          194,
+          151,
+          582,
+          619
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo08.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cone_Buoy.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      720
+    ],
+    "model": "project_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo08.jpg",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.053777486085891724,
+        "bbox": [
+          420.6847229003906,
+          406.9730529785156,
+          526.5103912353516,
+          502.3875274658203
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.05290582776069641,
+        "bbox": [
+          455.3910827636719,
+          350.1517639160156,
+          533.6663360595703,
+          442.5340576171875
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.02541261911392212,
+        "bbox": [
+          301.53277587890625,
+          349.08416748046875,
+          452.81268310546875,
+          456.84759521484375
+        ]
+      }
+    ],
+    "inference_cpu_ms": 32.866497997019906
+  },
+  {
+    "view": "photo00",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo00_buoy",
+        "category": "buoy",
+        "bbox": [
+          75,
+          105,
+          738,
+          713
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo00.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Badentarbat_Bay_-_corroded_buoy_on_the_beach.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      754
+    ],
+    "model": "adapted_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo00.jpg",
+    "predictions": [
+      {
+        "category": "bottle",
+        "score": 0.278125137090683,
+        "bbox": [
+          944.09765625,
+          201.56332397460938,
+          959.8377685546875,
+          237.17660522460938
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.14484038949012756,
+        "bbox": [
+          942.8695678710938,
+          201.8931121826172,
+          959.7760620117188,
+          288.4829406738281
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.12950381636619568,
+        "bbox": [
+          463.7391357421875,
+          242.76727294921875,
+          541.282470703125,
+          338.0039367675781
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.12176308780908585,
+        "bbox": [
+          0.1583576202392578,
+          240.1479949951172,
+          20.024621963500977,
+          313.8592529296875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.10308891534805298,
+        "bbox": [
+          1.3945083618164062,
+          472.5482482910156,
+          28.770240783691406,
+          507.1294250488281
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.08994940668344498,
+        "bbox": [
+          64.37727355957031,
+          682.5263061523438,
+          124.93106079101562,
+          754.0
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.08748036623001099,
+        "bbox": [
+          0.13282442092895508,
+          277.99755859375,
+          23.47627067565918,
+          370.30328369140625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.06475743651390076,
+        "bbox": [
+          942.5874633789062,
+          147.0322265625,
+          959.8184204101562,
+          202.5929718017578
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.06388833373785019,
+        "bbox": [
+          0.0028810501098632812,
+          696.8441772460938,
+          21.52764892578125,
+          754.0
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.04870665818452835,
+        "bbox": [
+          0.30592775344848633,
+          370.9624328613281,
+          21.30341148376465,
+          475.45440673828125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.04722520709037781,
+        "bbox": [
+          0.24763011932373047,
+          314.5805969238281,
+          19.347885131835938,
+          415.6866149902344
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.044566623866558075,
+        "bbox": [
+          0.08387947082519531,
+          159.44805908203125,
+          33.903785705566406,
+          268.33953857421875
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.042324088513851166,
+        "bbox": [
+          865.7821655273438,
+          552.2137451171875,
+          927.330322265625,
+          595.300537109375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.04123029112815857,
+        "bbox": [
+          0.124420166015625,
+          583.856201171875,
+          23.691455841064453,
+          653.0882568359375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.03251466155052185,
+        "bbox": [
+          939.728759765625,
+          268.66790771484375,
+          959.64990234375,
+          324.43011474609375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.030925104394555092,
+        "bbox": [
+          722.0440063476562,
+          694.37548828125,
+          776.9588012695312,
+          754.0
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.0245321337133646,
+        "bbox": [
+          0.25971221923828125,
+          188.48622131347656,
+          22.852340698242188,
+          298.6521301269531
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.022508403286337852,
+        "bbox": [
+          0.5345134735107422,
+          713.3721923828125,
+          33.5537223815918,
+          753.4872436523438
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.020800642669200897,
+        "bbox": [
+          659.1167602539062,
+          687.4609375,
+          698.2169189453125,
+          746.9451904296875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.02031587064266205,
+        "bbox": [
+          0.0,
+          705.6377563476562,
+          43.71236801147461,
+          754.0
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01997578702867031,
+        "bbox": [
+          927.4513549804688,
+          720.6756591796875,
+          959.6325073242188,
+          754.0
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01943965256214142,
+        "bbox": [
+          938.1421508789062,
+          77.2554702758789,
+          959.8101196289062,
+          200.84085083007812
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.018416868522763252,
+        "bbox": [
+          0.5005302429199219,
+          470.6522216796875,
+          31.44279670715332,
+          574.0872802734375
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.018198678269982338,
+        "bbox": [
+          357.4933776855469,
+          114.64128875732422,
+          413.91961669921875,
+          203.7081298828125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.017762552946805954,
+        "bbox": [
+          785.1998291015625,
+          653.70654296875,
+          815.96337890625,
+          704.3150024414062
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.016709066927433014,
+        "bbox": [
+          945.629150390625,
+          689.1712646484375,
+          959.6319580078125,
+          723.3080444335938
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.016261685639619827,
+        "bbox": [
+          723.5537109375,
+          722.0143432617188,
+          766.5974731445312,
+          753.4744262695312
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01261133886873722,
+        "bbox": [
+          0.06835556030273438,
+          613.06787109375,
+          42.93757247924805,
+          750.2108154296875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.011789637617766857,
+        "bbox": [
+          708.8885498046875,
+          551.0308227539062,
+          743.8434448242188,
+          622.4447631835938
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.01092033926397562,
+        "bbox": [
+          599.0438842773438,
+          730.3280639648438,
+          657.555908203125,
+          752.1110229492188
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.010582390241324902,
+        "bbox": [
+          932.644775390625,
+          358.5933532714844,
+          959.9051513671875,
+          461.5036926269531
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01054027397185564,
+        "bbox": [
+          928.1414794921875,
+          691.4609375,
+          959.4517822265625,
+          721.2086791992188
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.010310957208275795,
+        "bbox": [
+          813.4473266601562,
+          711.681884765625,
+          847.7316284179688,
+          743.921875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01027439534664154,
+        "bbox": [
+          0.16671466827392578,
+          504.3902282714844,
+          37.133331298828125,
+          609.207275390625
+        ]
+      }
+    ],
+    "inference_cpu_ms": 34.22393400251167
+  },
+  {
+    "view": "photo01",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo01_buoy",
+        "category": "buoy",
+        "bbox": [
+          373,
+          860,
+          560,
+          1050
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo01.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Buoy_on_the_Nile.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      1593
+    ],
+    "model": "adapted_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo01.jpg",
+    "predictions": [
+      {
+        "category": "bottle",
+        "score": 0.44758340716362,
+        "bbox": [
+          454.3517150878906,
+          857.63818359375,
+          486.03045654296875,
+          949.352783203125
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.31003516912460327,
+        "bbox": [
+          381.169189453125,
+          955.7893676757812,
+          541.3134765625,
+          1064.5028076171875
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.09345582127571106,
+        "bbox": [
+          422.7252197265625,
+          153.77294921875,
+          960.0,
+          327.4659118652344
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.08724834024906158,
+        "bbox": [
+          46.46772766113281,
+          1559.5897216796875,
+          127.9820327758789,
+          1592.4102783203125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.06897225230932236,
+        "bbox": [
+          148.1344451904297,
+          1562.4688720703125,
+          286.07611083984375,
+          1592.3753662109375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.06480718404054642,
+        "bbox": [
+          598.8294067382812,
+          1559.5987548828125,
+          690.578125,
+          1592.55615234375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.06148567795753479,
+        "bbox": [
+          758.3106079101562,
+          1560.1910400390625,
+          919.1561889648438,
+          1592.244384765625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.04361000657081604,
+        "bbox": [
+          359.86749267578125,
+          1561.5616455078125,
+          507.9250793457031,
+          1592.34130859375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.024131326004862785,
+        "bbox": [
+          505.02947998046875,
+          1558.508056640625,
+          618.199951171875,
+          1592.84326171875
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.024088848382234573,
+        "bbox": [
+          749.7322387695312,
+          1577.333984375,
+          916.6561279296875,
+          1593.0
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.02191021852195263,
+        "bbox": [
+          0.0,
+          83.94769287109375,
+          121.66305541992188,
+          227.14462280273438
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.01586431823670864,
+        "bbox": [
+          351.0618591308594,
+          1565.2861328125,
+          498.5769348144531,
+          1593.0
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.015378433279693127,
+        "bbox": [
+          665.2732543945312,
+          113.62200164794922,
+          960.0,
+          345.15631103515625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01387299969792366,
+        "bbox": [
+          635.435546875,
+          1533.9541015625,
+          669.9083862304688,
+          1563.0604248046875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.012492616660892963,
+        "bbox": [
+          420.70819091796875,
+          875.643798828125,
+          478.5286865234375,
+          946.8458251953125
+        ]
+      }
+    ],
+    "inference_cpu_ms": 38.29708499688422
+  },
+  {
+    "view": "photo04",
+    "angle": "real_photo",
+    "buoys_present": false,
+    "objects": [],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo04.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:KrakenBuoy.jpg",
+    "domain": "unrelated_negative",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "adapted_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo04.jpg",
+    "predictions": [
+      {
+        "category": "bottle",
+        "score": 0.058973025530576706,
+        "bbox": [
+          384.38140869140625,
+          217.6103973388672,
+          400.67962646484375,
+          257.0252990722656
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.05128965526819229,
+        "bbox": [
+          92.37700653076172,
+          321.42938232421875,
+          121.25015258789062,
+          363.3318176269531
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.048517197370529175,
+        "bbox": [
+          760.2178344726562,
+          197.7455291748047,
+          776.1271362304688,
+          236.26431274414062
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.04446440190076828,
+        "bbox": [
+          398.35546875,
+          105.10218048095703,
+          461.40545654296875,
+          200.35987854003906
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.036789484322071075,
+        "bbox": [
+          766.4415893554688,
+          227.63356018066406,
+          959.4054565429688,
+          249.8331298828125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.03477117791771889,
+        "bbox": [
+          227.79653930664062,
+          213.041015625,
+          263.03399658203125,
+          261.0057373046875
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.03386802598834038,
+        "bbox": [
+          492.5373229980469,
+          540.9950561523438,
+          553.583740234375,
+          583.7706909179688
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.026073820888996124,
+        "bbox": [
+          931.2852172851562,
+          135.74246215820312,
+          959.66162109375,
+          214.94346618652344
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.022406402975320816,
+        "bbox": [
+          514.8116455078125,
+          318.53289794921875,
+          590.1569213867188,
+          417.7101135253906
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.01877293922007084,
+        "bbox": [
+          457.7932434082031,
+          469.0709228515625,
+          524.1369018554688,
+          506.5081481933594
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01862601935863495,
+        "bbox": [
+          489.782958984375,
+          545.1903686523438,
+          514.4053955078125,
+          579.2089233398438
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.016182459890842438,
+        "bbox": [
+          892.064208984375,
+          196.71609497070312,
+          960.0,
+          249.87603759765625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.016000382602214813,
+        "bbox": [
+          599.4558715820312,
+          316.68023681640625,
+          641.8497314453125,
+          362.4878234863281
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01439367514103651,
+        "bbox": [
+          231.2662811279297,
+          246.6133575439453,
+          269.7995300292969,
+          333.6140441894531
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01419271994382143,
+        "bbox": [
+          903.3875122070312,
+          192.1237335205078,
+          959.718994140625,
+          250.69268798828125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01370598841458559,
+        "bbox": [
+          931.4512939453125,
+          167.13206481933594,
+          958.9725952148438,
+          202.2866668701172
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.012613262049853802,
+        "bbox": [
+          555.7053833007812,
+          327.7390441894531,
+          589.2557983398438,
+          415.0868225097656
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.010708771646022797,
+        "bbox": [
+          63.247352600097656,
+          223.72586059570312,
+          152.0074462890625,
+          294.2331848144531
+        ]
+      }
+    ],
+    "inference_cpu_ms": 30.474218001472764
+  },
+  {
+    "view": "photo05",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo05_buoy",
+        "category": "buoy",
+        "bbox": [
+          298,
+          54,
+          672,
+          479
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo05.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Orange_buoy_in_water.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "adapted_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo05.jpg",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.7438260316848755,
+        "bbox": [
+          432.78570556640625,
+          452.6190185546875,
+          681.1038208007812,
+          592.3184204101562
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.3090730905532837,
+        "bbox": [
+          424.19927978515625,
+          261.3904113769531,
+          672.8756103515625,
+          486.50311279296875
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.1641424298286438,
+        "bbox": [
+          420.2566223144531,
+          455.8439025878906,
+          641.9100952148438,
+          600.4441528320312
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.15100517868995667,
+        "bbox": [
+          435.6888732910156,
+          572.7830200195312,
+          653.302734375,
+          619.67578125
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.11646716296672821,
+        "bbox": [
+          429.21875,
+          212.5049285888672,
+          663.1620483398438,
+          465.2738037109375
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.04700310528278351,
+        "bbox": [
+          627.3026733398438,
+          467.0528869628906,
+          668.3250732421875,
+          503.14874267578125
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.03713611885905266,
+        "bbox": [
+          546.5059204101562,
+          431.2352600097656,
+          655.9191284179688,
+          532.4171752929688
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.02470974065363407,
+        "bbox": [
+          573.6168823242188,
+          496.9429626464844,
+          671.4736328125,
+          580.8748168945312
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.011661971919238567,
+        "bbox": [
+          106.09716796875,
+          335.38623046875,
+          162.9616241455078,
+          371.2999572753906
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.011257683858275414,
+        "bbox": [
+          234.19976806640625,
+          313.99591064453125,
+          319.8298645019531,
+          339.97137451171875
+        ]
+      }
+    ],
+    "inference_cpu_ms": 28.12415699736448
+  },
+  {
+    "view": "photo06",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo06_buoy",
+        "category": "buoy",
+        "bbox": [
+          477,
+          154,
+          706,
+          460
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo06.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Submerged_buoy_with_algae_at_R%C3%A5g%C3%A5rdsdal_2.jpg",
+    "domain": "submerged_subject_from_above",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "adapted_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo06.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 25.58129100361839,
+    "capture_note": "Source author says photographed from a jetty through the water surface; this is NOT an underwater-camera view."
+  },
+  {
+    "view": "photo07",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo07_buoy",
+        "category": "buoy",
+        "bbox": [
+          174,
+          130,
+          592,
+          950
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo07.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Waltershofer_Hafen,_Buoy,_WPAhoi,_Hamburg_(P1080505).jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      1280
+    ],
+    "model": "adapted_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo07.jpg",
+    "predictions": [
+      {
+        "category": "bottle",
+        "score": 0.23011624813079834,
+        "bbox": [
+          475.66754150390625,
+          293.6363525390625,
+          519.2262573242188,
+          404.08477783203125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.11582758277654648,
+        "bbox": [
+          567.0143432617188,
+          1254.692626953125,
+          628.2733764648438,
+          1279.888916015625
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.0628143846988678,
+        "bbox": [
+          192.74224853515625,
+          784.4285888671875,
+          224.7379150390625,
+          853.2125244140625
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.0593969002366066,
+        "bbox": [
+          326.02166748046875,
+          787.9054565429688,
+          587.4318237304688,
+          930.9512329101562
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.0532677061855793,
+        "bbox": [
+          195.25750732421875,
+          1255.9298095703125,
+          305.60833740234375,
+          1279.4149169921875
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.04912017285823822,
+        "bbox": [
+          0.0,
+          939.23193359375,
+          6.748565673828125,
+          1280.0
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.044988472014665604,
+        "bbox": [
+          0.0,
+          475.504150390625,
+          343.94671630859375,
+          727.433349609375
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.03766500949859619,
+        "bbox": [
+          651.7389526367188,
+          1254.48291015625,
+          751.4756469726562,
+          1279.9580078125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.03479022532701492,
+        "bbox": [
+          286.71905517578125,
+          1254.421630859375,
+          394.8863525390625,
+          1280.0
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.024737944826483727,
+        "bbox": [
+          454.57843017578125,
+          1253.245361328125,
+          541.6015014648438,
+          1280.0
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.017779672518372536,
+        "bbox": [
+          259.4994201660156,
+          388.39776611328125,
+          451.1820068359375,
+          555.8457641601562
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.0171503983438015,
+        "bbox": [
+          531.2857666015625,
+          1266.5714111328125,
+          632.6822509765625,
+          1280.0
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.015612252987921238,
+        "bbox": [
+          329.83526611328125,
+          173.71505737304688,
+          482.56707763671875,
+          300.0763244628906
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.013885647058486938,
+        "bbox": [
+          37.82177734375,
+          336.8370361328125,
+          104.69158935546875,
+          487.92919921875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.012285390868782997,
+        "bbox": [
+          305.38458251953125,
+          1266.181640625,
+          392.24237060546875,
+          1280.0
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.012100248597562313,
+        "bbox": [
+          9.80950927734375,
+          1253.16162109375,
+          120.6961669921875,
+          1280.0
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.010648285038769245,
+        "bbox": [
+          414.6466064453125,
+          1267.7606201171875,
+          527.0936279296875,
+          1280.0
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.010432550683617592,
+        "bbox": [
+          457.1824951171875,
+          1266.83837890625,
+          562.8140869140625,
+          1280.0
+        ]
+      }
+    ],
+    "inference_cpu_ms": 29.165334002755117,
+    "annotation_correction": "After-inference visual quality review found the initial manual box included water below the buoy and clipped the upper structure. Coordinates corrected using original photograph, independent of prediction boxes; initial annotation retained."
+  },
+  {
+    "view": "photo08",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo08_buoy",
+        "category": "buoy",
+        "bbox": [
+          194,
+          151,
+          582,
+          619
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo08.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cone_Buoy.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      720
+    ],
+    "model": "adapted_yolo11n",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo08.jpg",
+    "predictions": [
+      {
+        "category": "pipe",
+        "score": 0.6232632398605347,
+        "bbox": [
+          632.9185180664062,
+          0.0,
+          960.0,
+          104.37215423583984
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.325160413980484,
+        "bbox": [
+          360.53729248046875,
+          507.4686584472656,
+          508.2668151855469,
+          603.6040649414062
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.06882055848836899,
+        "bbox": [
+          360.1983947753906,
+          469.4438781738281,
+          438.1625061035156,
+          582.9908447265625
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.0559760183095932,
+        "bbox": [
+          427.68182373046875,
+          503.895751953125,
+          501.5269775390625,
+          593.7369995117188
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.03748456761240959,
+        "bbox": [
+          327.1033630371094,
+          453.5920715332031,
+          375.79888916015625,
+          553.3627319335938
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.033454470336437225,
+        "bbox": [
+          344.1708679199219,
+          287.0380554199219,
+          440.39337158203125,
+          370.0324401855469
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.023231036961078644,
+        "bbox": [
+          429.60992431640625,
+          330.9591064453125,
+          537.3447875976562,
+          443.85369873046875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.019698722288012505,
+        "bbox": [
+          942.5941772460938,
+          469.8577880859375,
+          960.0,
+          512.36572265625
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.01968950591981411,
+        "bbox": [
+          412.3154296875,
+          398.4203796386719,
+          521.5567016601562,
+          504.1463928222656
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.015344520099461079,
+        "bbox": [
+          296.3246154785156,
+          337.0040588378906,
+          406.4898681640625,
+          436.1970520019531
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.013672292232513428,
+        "bbox": [
+          464.6071472167969,
+          557.3712158203125,
+          519.40380859375,
+          592.5684814453125
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01292653102427721,
+        "bbox": [
+          939.8003540039062,
+          589.8096313476562,
+          959.9481811523438,
+          650.9822387695312
+        ]
+      }
+    ],
+    "inference_cpu_ms": 28.496465005446225
+  },
+  {
+    "view": "photo00",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo00_buoy",
+        "category": "buoy",
+        "bbox": [
+          75,
+          105,
+          738,
+          713
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo00.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Badentarbat_Bay_-_corroded_buoy_on_the_beach.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      754
+    ],
+    "model": "world_pretrained",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo00.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 83.87863299867604
+  },
+  {
+    "view": "photo01",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo01_buoy",
+        "category": "buoy",
+        "bbox": [
+          373,
+          860,
+          560,
+          1050
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo01.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Buoy_on_the_Nile.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      1593
+    ],
+    "model": "world_pretrained",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo01.jpg",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.04570294916629791,
+        "bbox": [
+          376.4104919433594,
+          857.4575805664062,
+          574.7433471679688,
+          1063.631103515625
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.01902509108185768,
+        "bbox": [
+          408.06494140625,
+          883.5364990234375,
+          449.443359375,
+          919.2320556640625
+        ]
+      }
+    ],
+    "inference_cpu_ms": 79.14555999741424
+  },
+  {
+    "view": "photo04",
+    "angle": "real_photo",
+    "buoys_present": false,
+    "objects": [],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo04.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:KrakenBuoy.jpg",
+    "domain": "unrelated_negative",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "world_pretrained",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo04.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 69.11619500169763
+  },
+  {
+    "view": "photo05",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo05_buoy",
+        "category": "buoy",
+        "bbox": [
+          298,
+          54,
+          672,
+          479
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo05.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Orange_buoy_in_water.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "world_pretrained",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo05.jpg",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.70451819896698,
+        "bbox": [
+          426.46124267578125,
+          277.6336364746094,
+          670.4033203125,
+          473.5639953613281
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.015087224543094635,
+        "bbox": [
+          298.75775146484375,
+          58.85280227661133,
+          669.9594116210938,
+          472.4632263183594
+        ]
+      }
+    ],
+    "inference_cpu_ms": 66.97897900448879
+  },
+  {
+    "view": "photo06",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo06_buoy",
+        "category": "buoy",
+        "bbox": [
+          477,
+          154,
+          706,
+          460
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo06.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Submerged_buoy_with_algae_at_R%C3%A5g%C3%A5rdsdal_2.jpg",
+    "domain": "submerged_subject_from_above",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "world_pretrained",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo06.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 66.4178449951578,
+    "capture_note": "Source author says photographed from a jetty through the water surface; this is NOT an underwater-camera view."
+  },
+  {
+    "view": "photo07",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo07_buoy",
+        "category": "buoy",
+        "bbox": [
+          174,
+          130,
+          592,
+          950
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo07.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Waltershofer_Hafen,_Buoy,_WPAhoi,_Hamburg_(P1080505).jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      1280
+    ],
+    "model": "world_pretrained",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo07.jpg",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.13118501007556915,
+        "bbox": [
+          172.0364990234375,
+          69.984619140625,
+          589.6837158203125,
+          940.1541748046875
+        ]
+      },
+      {
+        "category": "bottle",
+        "score": 0.01990971900522709,
+        "bbox": [
+          366.013427734375,
+          708.0936279296875,
+          380.6690673828125,
+          736.5386962890625
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.018575290217995644,
+        "bbox": [
+          307.71539306640625,
+          624.533935546875,
+          337.20880126953125,
+          707.54833984375
+        ]
+      }
+    ],
+    "inference_cpu_ms": 65.70405999809736,
+    "annotation_correction": "After-inference visual quality review found the initial manual box included water below the buoy and clipped the upper structure. Coordinates corrected using original photograph, independent of prediction boxes; initial annotation retained."
+  },
+  {
+    "view": "photo08",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo08_buoy",
+        "category": "buoy",
+        "bbox": [
+          194,
+          151,
+          582,
+          619
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo08.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cone_Buoy.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      720
+    ],
+    "model": "world_pretrained",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo08.jpg",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.6165158152580261,
+        "bbox": [
+          194.28529357910156,
+          157.2832489013672,
+          580.275634765625,
+          607.8430786132812
+        ]
+      },
+      {
+        "category": "buoy",
+        "score": 0.011617975309491158,
+        "bbox": [
+          488.5389404296875,
+          557.7218627929688,
+          518.9813842773438,
+          602.378173828125
+        ]
+      }
+    ],
+    "inference_cpu_ms": 73.8298720025341
+  },
+  {
+    "view": "photo00",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo00_buoy",
+        "category": "buoy",
+        "bbox": [
+          75,
+          105,
+          738,
+          713
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo00.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Badentarbat_Bay_-_corroded_buoy_on_the_beach.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      754
+    ],
+    "model": "world_replay",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo00.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 86.81328099919483
+  },
+  {
+    "view": "photo01",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo01_buoy",
+        "category": "buoy",
+        "bbox": [
+          373,
+          860,
+          560,
+          1050
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo01.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Buoy_on_the_Nile.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      1593
+    ],
+    "model": "world_replay",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo01.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 68.96315400081221
+  },
+  {
+    "view": "photo04",
+    "angle": "real_photo",
+    "buoys_present": false,
+    "objects": [],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo04.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:KrakenBuoy.jpg",
+    "domain": "unrelated_negative",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "world_replay",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo04.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 64.41143499978352
+  },
+  {
+    "view": "photo05",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo05_buoy",
+        "category": "buoy",
+        "bbox": [
+          298,
+          54,
+          672,
+          479
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo05.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Orange_buoy_in_water.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "world_replay",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo05.jpg",
+    "predictions": [
+      {
+        "category": "buoy",
+        "score": 0.7812918424606323,
+        "bbox": [
+          424.21234130859375,
+          274.2151794433594,
+          674.7147827148438,
+          476.4652404785156
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.14593978226184845,
+        "bbox": [
+          0.0,
+          592.166259765625,
+          97.77246856689453,
+          614.5857543945312
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.03740818798542023,
+        "bbox": [
+          0.145111083984375,
+          592.0079956054688,
+          96.35348510742188,
+          613.4598999023438
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.014482738450169563,
+        "bbox": [
+          770.7235107421875,
+          621.6492309570312,
+          877.8576049804688,
+          640.0
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.011147750541567802,
+        "bbox": [
+          663.9310913085938,
+          567.9996337890625,
+          824.4741821289062,
+          584.5090942382812
+        ]
+      }
+    ],
+    "inference_cpu_ms": 87.09983400331112
+  },
+  {
+    "view": "photo06",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo06_buoy",
+        "category": "buoy",
+        "bbox": [
+          477,
+          154,
+          706,
+          460
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo06.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Submerged_buoy_with_algae_at_R%C3%A5g%C3%A5rdsdal_2.jpg",
+    "domain": "submerged_subject_from_above",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      640
+    ],
+    "model": "world_replay",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo06.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 68.7678730027983,
+    "capture_note": "Source author says photographed from a jetty through the water surface; this is NOT an underwater-camera view."
+  },
+  {
+    "view": "photo07",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo07_buoy",
+        "category": "buoy",
+        "bbox": [
+          174,
+          130,
+          592,
+          950
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo07.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Waltershofer_Hafen,_Buoy,_WPAhoi,_Hamburg_(P1080505).jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      1280
+    ],
+    "model": "world_replay",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo07.jpg",
+    "predictions": [
+      {
+        "category": "box",
+        "score": 0.23603370785713196,
+        "bbox": [
+          353.2911376953125,
+          794.5126953125,
+          393.0482177734375,
+          828.9276123046875
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.0599842332303524,
+        "bbox": [
+          254.68511962890625,
+          738.9571533203125,
+          380.7294921875,
+          773.918701171875
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.046830885112285614,
+        "bbox": [
+          253.0841064453125,
+          788.6146240234375,
+          346.2509765625,
+          825.886474609375
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.022162703797221184,
+        "bbox": [
+          254.03802490234375,
+          738.9490966796875,
+          307.67437744140625,
+          772.1624755859375
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.015662355348467827,
+        "bbox": [
+          206.05471801757812,
+          785.9033203125,
+          344.9946594238281,
+          827.70849609375
+        ]
+      },
+      {
+        "category": "box",
+        "score": 0.014763585291802883,
+        "bbox": [
+          252.89910888671875,
+          738.5472412109375,
+          342.75677490234375,
+          801.8724365234375
+        ]
+      },
+      {
+        "category": "pipe",
+        "score": 0.011023865081369877,
+        "bbox": [
+          257.3253173828125,
+          739.6497802734375,
+          381.98089599609375,
+          773.3570556640625
+        ]
+      }
+    ],
+    "inference_cpu_ms": 72.67723200493492,
+    "annotation_correction": "After-inference visual quality review found the initial manual box included water below the buoy and clipped the upper structure. Coordinates corrected using original photograph, independent of prediction boxes; initial annotation retained."
+  },
+  {
+    "view": "photo08",
+    "angle": "real_photo",
+    "buoys_present": true,
+    "objects": [
+      {
+        "id": "photo08_buoy",
+        "category": "buoy",
+        "bbox": [
+          194,
+          151,
+          582,
+          619
+        ]
+      }
+    ],
+    "split": "test",
+    "capture_id": "real_photo",
+    "image_path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo08.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cone_Buoy.jpg",
+    "domain": "above_water_real",
+    "annotation": "manual visible complete assembly; buoy stem/antenna included, reflection excluded",
+    "resolution": [
+      960,
+      720
+    ],
+    "model": "world_replay",
+    "path": "/home/ache/Coding/rov_navigation/logs/buoy_generalization_20261129/real_photos/photo08.jpg",
+    "predictions": [],
+    "inference_cpu_ms": 65.5330640001921
+  }
+]

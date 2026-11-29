@@ -1,0 +1,1522 @@
+[
+  {
+    "model": "project_yolo11n",
+    "frames": 7,
+    "threshold": 0.6,
+    "complete_assembly": {
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "fixed_025": {
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "body_only_posthoc": {
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "body_only_posthoc_fixed_025": {
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "original_annotation_fixed_025": {
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    }
+  },
+  {
+    "model": "adapted_yolo11n",
+    "frames": 7,
+    "threshold": 0.6,
+    "complete_assembly": {
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "fixed_025": {
+      "buoy": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "body_only_posthoc": {
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "body_only_posthoc_fixed_025": {
+      "buoy": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 5,
+        "ground_truth": 6,
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1": 0.2857142857142857,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 1,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "original_annotation_fixed_025": {
+      "buoy": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 4,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    }
+  },
+  {
+    "model": "world_pretrained",
+    "frames": 7,
+    "threshold": 0.05,
+    "complete_assembly": {
+      "buoy": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 4,
+        "ground_truth": 6,
+        "precision": 0.6666666666666666,
+        "recall": 0.3333333333333333,
+        "f1": 0.4444444444444444,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 1,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 1,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "fixed_025": {
+      "buoy": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 5,
+        "ground_truth": 6,
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1": 0.25,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 1,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "body_only_posthoc": {
+      "buoy": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 3,
+        "ground_truth": 6,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 1,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 1,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 1,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "body_only_posthoc_fixed_025": {
+      "buoy": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "ground_truth": 6,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "f1": 0.5,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 1,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 1,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "original_annotation_fixed_025": {
+      "buoy": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 5,
+        "ground_truth": 6,
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1": 0.25,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 1,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    }
+  },
+  {
+    "model": "world_replay",
+    "frames": 7,
+    "threshold": 0.6,
+    "complete_assembly": {
+      "buoy": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "fixed_025": {
+      "buoy": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "body_only_posthoc": {
+      "buoy": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 5,
+        "ground_truth": 6,
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1": 0.2857142857142857,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 1,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "body_only_posthoc_fixed_025": {
+      "buoy": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 5,
+        "ground_truth": 6,
+        "precision": 1.0,
+        "recall": 0.16666666666666666,
+        "f1": 0.2857142857142857,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 1,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    },
+    "original_annotation_fixed_025": {
+      "buoy": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 6,
+        "ground_truth": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {
+          "photo00_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo01_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo05_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo06_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo07_buoy": {
+            "tp": 0,
+            "gt": 1
+          },
+          "photo08_buoy": {
+            "tp": 0,
+            "gt": 1
+          }
+        }
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "pipe": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      },
+      "box": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "ground_truth": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "negative_frame_predictions": 0,
+        "distractor_overlap_predictions": 0,
+        "per_object": {}
+      }
+    }
+  }
+]

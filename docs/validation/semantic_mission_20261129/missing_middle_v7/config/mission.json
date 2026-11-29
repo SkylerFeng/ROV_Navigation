@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "instruction": "先到黄色管子，再找不存在的蓝色方块，最后红色方块；中间失败必须停止。",
+  "timeout_sim_s": 450,
+  "transition_hold_s": 1.0,
+  "failure_policy": "stop",
+  "steps": [
+    {
+      "id": "A_yellow_pipe",
+      "instruction": "Find yellow pipe and hold 1 m from its surface.",
+      "category": "pipe",
+      "color": "yellow",
+      "surface_standoff_m": 1.0,
+      "timeout_sim_s": 300,
+      "search_region": null
+    },
+    {
+      "id": "B_missing_blue_box",
+      "instruction": "Find blue box and hold 1 m from its surface.",
+      "category": "box",
+      "color": "blue",
+      "surface_standoff_m": 1.0,
+      "timeout_sim_s": 15,
+      "search_region": null
+    },
+    {
+      "id": "C_must_not_run",
+      "instruction": "Find red box and hold 1 m from its surface.",
+      "category": "box",
+      "color": "red",
+      "surface_standoff_m": 1.0,
+      "timeout_sim_s": 120,
+      "search_region": null
+    }
+  ]
+}

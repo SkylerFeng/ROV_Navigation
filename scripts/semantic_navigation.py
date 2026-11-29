@@ -30,10 +30,20 @@ class SemanticNavigation(Node):
         from semantic_config import load_task,load_runtime,load_providers
         self.cfg=load_task(args.task_config)
         self.runtime=load_runtime(args.runtime_config)
+        from semantic_mission import load_mission, MissionProgress, stage_task, stage_agent
+        from semantic_agent import load_agent
+        import copy
+        self.mission=None
+        self.base_task=copy.deepcopy(self.cfg)
+        self.base_agent=load_agent(getattr(args,'agent_config',None))
+        if getattr(args,'mission_config',None):
+            self.mission=MissionProgress(load_mission(args.mission_config,self.cfg))
+            self.cfg=stage_task(self.base_task,self.mission.step)
         from semantic_vision import VisionFrontend,load_vision
         from semantic_agent import TaskAgent,load_agent
         self.vision=VisionFrontend(load_vision(getattr(args,'vision_config',None)))
-        agent_cfg=load_agent(getattr(args,'agent_config',None))
+        agent_cfg=(stage_agent(self.base_agent,self.mission.step,args.regions_config)
+                   if self.mission else self.base_agent)
         self.agent=TaskAgent(agent_cfg) if agent_cfg['enabled'] else None
         self.task_id=uuid.uuid4().hex[:12];self.sequence=0;self.frame=None;self.odom=None
         self.buffers={};self.last_sensor=-math.inf;self.last_processed=-math.inf
@@ -76,6 +86,7 @@ class SemanticNavigation(Node):
         self.debug_camera_source=None;self.debug_camera_cache=None;self.debug_camera_error=None
         self.create_timer(.5,self.publish_debug)
         self.record('start',{'policy':args.policy,'model':str(args.model),'task':self.cfg,'task_id':self.task_id})
+        if self.mission:self.record('mission_created',{'mission':self.mission.config})
     def publish_debug(self):
         # Read-only view: never call observation(), which mutates decision state.
         if self.debug_publisher.get_subscription_count()==0:return
@@ -121,7 +132,9 @@ class SemanticNavigation(Node):
                                       'reason':action.get('reason_code',data.get('reason',''))})
             self.debug_stages=self.debug_stages[-6:]
 
-        self.log.write(json.dumps({'event':kind,'sim_time':self.now(),**data},ensure_ascii=False,allow_nan=False)+chr(10));self.log.flush();self.events+=1
+        mission=getattr(self,'mission',None)
+        context=({'mission_step':mission.index+1,'mission_step_id':mission.step['id']} if mission else {})
+        self.log.write(json.dumps({'event':kind,'sim_time':self.now(),**context,**data},ensure_ascii=False,allow_nan=False)+chr(10));self.log.flush();self.events+=1
     def now(self):return self.get_clock().now().nanoseconds/1e9
     def receive_odom(self,msg):self.odom=msg
     def receive_planner(self,msg):
@@ -226,12 +239,23 @@ class SemanticNavigation(Node):
                 candidates=agent.constrain([c for c in candidates if c['kind']=='explore' or c.get('object_id') in targets],self.now())
             if len(agent.search_events)>previous:self.record('agent_search_expanded',agent.search_events[-1])
             agent.update_phase(self.mode,objects,self.cfg)
+        if getattr(self,'mission',None) and not any(c['kind']=='approach' for c in candidates):
+            from semantic_mission import landmark_viewpoint
+            landmark=landmark_viewpoint(self.grid,position,objects,self.cfg,self.now(),self.failed_explores)
+            if landmark:
+                landmark['score']=max([c.get('score',0) for c in candidates],default=1.)*2+1
+                proposals=agent.constrain([landmark],self.now()) if agent else [landmark]
+                if proposals:candidates=[*proposals,*candidates]
         if not candidates and self.scan_completed and self.scans_at_viewpoint<self.runtime['scan']['max_sectors_per_viewpoint']:
             self.scan_completed=False  # a 120-degree sector is not complete coverage when frontiers run out
+        mission=getattr(self,'mission',None)
+        mission_context=({'mission_progress':{'current_step':mission.index+1,'total_steps':len(mission.config['steps']),
+                         'step_id':mission.step['id'],'completed_steps':mission.summary()['completed_steps'],
+                         'contract':'Execute current target only; local verifier advances the sequence.'}} if mission else {})
         return {'task_id':self.task_id,'observation_id':self.sequence,'instruction':self.cfg['instruction'],
             'target':{'category':self.cfg['category'],'color':self.cfg['color']},'state':self.mode,
             'scan_completed':self.scan_completed,'objects':objects,'candidates':candidates,'last_action_result':self.last_result,
-            'max_observation_age_s':self.cfg['max_observation_age_s'],**({'agent_memory':agent.summary()} if agent else {})}
+            'max_observation_age_s':self.cfg['max_observation_age_s'],**mission_context,**({'agent_memory':agent.summary()} if agent else {})}
     def remember_target(self,objects):
         obj=matching_target(objects,self.cfg,self.now(),self.cfg['max_observation_age_s'],
                             self.target_anchor,self.runtime['recovery']['association_radius_m'])
@@ -254,6 +278,16 @@ class SemanticNavigation(Node):
     def lease(self,mode,yaw=None):
         self.motion.publish(String(data=json.dumps({'mode':mode,'position':self.anchor,'yaw':self.hold_yaw if yaw is None else yaw,'stamp':self.now()})))
     def finish(self,status,reason):
+        mission=getattr(self,'mission',None)
+        if mission and mission.status=='RUNNING':
+            from semantic_mission_navigation import complete_stage
+            if complete_stage(self,status,reason):return
+        elif mission and mission.status in ('PENDING','TRANSITION'):
+            mission.status='FAILED'
+        if mission:
+            status=mission.status if mission.status in ('SUCCEEDED','FAILED') else 'FAILED'
+            if status=='SUCCEEDED':reason='all_mission_stages_verified'
+            elif mission.results and mission.results[-1]['status']=='FAILED':reason=mission.results[-1]['reason']
         self.mode=status;self.last_result=reason
         if getattr(self,'agent',None):
             self.agent_complete('SUCCEEDED' if status=='SUCCEEDED' else 'FAILED',reason)
@@ -261,7 +295,11 @@ class SemanticNavigation(Node):
             (self.args.output/'agent_memory.json').write_text(json.dumps(self.agent.summary(),ensure_ascii=False,indent=2))
         result={'status':status,'reason':reason,'policy':self.args.policy,'frames':self.frames,'llm_calls':self.llm_calls,
             'simulation_seconds':self.now()-(self.started or self.now()),'last_objects':self.memory.observe(self.now()),'path':self.path}
-        (self.args.output/'result.json').write_text(json.dumps(result,ensure_ascii=False,indent=2));self.record('result',result)
+        if mission:
+            result['mission']=mission.summary()
+            (self.args.output/'mission_result.json').write_text(json.dumps(result['mission'],ensure_ascii=False,indent=2))
+        temporary=self.args.output/'result.tmp.json'
+        temporary.write_text(json.dumps(result,ensure_ascii=False,indent=2));temporary.replace(self.args.output/'result.json');self.record('result',result)
         np.savez_compressed(self.args.output/'map.npz',free=self.grid.free,occupied=self.grid.occupied,inspected=self.grid.inspected,origin=self.grid.origin,res=self.grid.res)
     def execute(self,action,obs,position,yaw):
         validate_action(action,obs)
@@ -313,7 +351,7 @@ class SemanticNavigation(Node):
         obj=self.remember_target(obs['objects'])
         if obj and self.now()>=self.cooldown_until:self.hold_yaw=bearing(position,obj['surface_world'])
         if self.policy:
-            if self.llm_calls>=self.runtime['execution']['max_llm_calls']:
+            if self.llm_calls-getattr(self,'stage_llm_start',0)>=self.runtime['execution']['max_llm_calls']:
                 self.finish('FAILED','llm_call_budget_exhausted');return
             self.pending_observation=obs;self.future=self.executor_pool.submit(self.policy.decide,obs)
             self.llm_calls+=1;self.mode='DECIDING';self.record('llm_request',{'observation':obs})
@@ -357,8 +395,24 @@ class SemanticNavigation(Node):
             if self.started is not None and now-self.last_sensor>5.:
                 self.finish('FAILED','sensor_timeout')
             return
-        if self.started is None:self.started=now
-        if now-self.started>self.cfg['timeout_sim_s']:self.hold(p,yaw);self.finish('FAILED','task_timeout');self.lease('hold');return
+        if self.started is None:
+            self.started=now
+            if getattr(self,'mission',None):
+                self.mission.start(now)
+                self.record('mission_stage_started',{'target':self.mission.step,'task_id':self.task_id,'position':p})
+        mission=getattr(self,'mission',None)
+        if mission and now-self.started>mission.config['timeout_sim_s']:
+            self.hold(p,yaw);self.finish('FAILED','mission_timeout');self.lease('hold');return
+        stage_started=mission.stage_started if mission and mission.stage_started is not None else self.started
+        if (not mission or mission.status=='RUNNING') and now-stage_started>self.cfg['timeout_sim_s']:
+            self.hold(p,yaw);self.finish('FAILED','task_timeout');self.lease('hold');return
+        if self.mode=='MISSION_TRANSITION':
+            from semantic_mission_navigation import advance_stage
+            advance_stage(self,p,yaw)
+            self.lease('hold')
+            self.status.publish(String(data=json.dumps({'state':self.mode,'reason':self.last_result,
+                                'mission_step':mission.index+1,'total_steps':len(mission.config['steps'])})))
+            return
         agent=getattr(self,'agent',None)
         if agent:
             loop=agent.loop(now,p,yaw,self.mode)
@@ -438,7 +492,18 @@ class SemanticNavigation(Node):
             if found or self.scan_accum>=math.radians(self.runtime['scan']['sweep_deg']):
                 self.grid.mark_scanned(p)
                 self.scan_completed=True;self.last_result='target_observed' if found else 'scan_completed';self.hold(p,yaw);self.mode='READY'
-            elif now-self.action_started>self.runtime['scan']['timeout_s']:self.hold(p,yaw);self.scan_completed=True;self.mode='READY';self.last_result='bounded_scan_finished'
+                remaining=getattr(self,'mission_scan_sectors_remaining',0)
+                if remaining:
+                    self.mission_scan_sectors_remaining=0 if found else remaining-1
+                    if not found and self.mission_scan_sectors_remaining:
+                        self.scan_completed=False
+                        self.next_scan_center=yaw+self.scan_direction*math.radians(self.runtime['scan']['sweep_deg'])/2
+                        self.last_result='mission_transition_scan_next_sector'
+                        self.record('mission_scan_sector_completed',{'remaining_sectors':self.mission_scan_sectors_remaining,
+                                    'next_scan_center':self.next_scan_center,'position':p})
+            elif now-self.action_started>self.runtime['scan']['timeout_s']:
+                self.hold(p,yaw);self.scan_completed=True;self.mode='READY';self.last_result='bounded_scan_finished'
+                self.mission_scan_sectors_remaining=0
         elif self.mode=='NAV_ALIGN':
             error=abs(math.atan2(math.sin(self.hold_yaw-yaw),math.cos(self.hold_yaw-yaw)))
             if error<getattr(self,'alignment_best_error',math.pi)-math.radians(self.runtime['execution']['alignment_progress_deg']):
@@ -559,6 +624,12 @@ class SemanticNavigation(Node):
                     import shutil
                     shutil.copyfile(sensor,self.args.output/'verification_sensor.npz')
             self.verified_since=(now if self.verified_since is None else self.verified_since) if good else None
+            self.latest_verification={'object_id':self.active['object_id'],'verified':bool(good),
+                'category':obj['category'] if obj else None,'color':obj['color'] if obj else None,
+                'surface_world':list(obj['surface_world']) if obj else None,'position':p,
+                'distance_m':distance,'speed_m_s':speed,'heading_error_deg':math.degrees(error),
+                'observation_time_s':obj['last_seen'] if obj else None,'verified_at_s':now,
+                'hold_elapsed_s':now-self.verified_since if self.verified_since is not None else 0.}
             if self.verified_since is not None and now-self.verified_since>=self.cfg['hold_seconds']:self.finish('SUCCEEDED','visual_identity_range_heading_and_hold_verified')
             elif (aligned_at is not None and now-aligned_at>verify['timeout_s']) or now-self.action_started>self.cfg['action_timeout_sim_s']:
                 self.failed_approaches.append(list(self.active['position']))
@@ -577,6 +648,8 @@ def main():
     parser=argparse.ArgumentParser();parser.add_argument('--model',type=Path,default=ROOT/'logs/semantic_detector_lit/train/weights/best.onnx')
     parser.add_argument('--vision-config',type=Path);parser.add_argument('--agent-config',type=Path)
     parser.add_argument('--task-config',type=Path);parser.add_argument('--runtime-config',type=Path);parser.add_argument('--providers-config',type=Path)
+    parser.add_argument('--mission-config',type=Path)
+    parser.add_argument('--regions-config',type=Path,default=ROOT/'config/semantic/search_regions.json')
     parser.add_argument('--policy',choices=['rule','qwen','deepseek'],default='rule');parser.add_argument('--output',type=Path,required=True)
     args,ros=parser.parse_known_args();rclpy.init(args=ros);node=SemanticNavigation(args)
     try:rclpy.spin(node)

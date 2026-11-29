@@ -1,0 +1,10 @@
+Title: VLFM: Vision-Language Frontier Maps for Zero-Shot Semantic Navigation
+Source: https://arxiv.org/abs/2312.03275
+Accessed: 2026-11-29
+Reading scope: arXiv abstract only
+
+Research note (our paraphrase):
+Depth occupancy/frontiers plus language-grounded values; terrestrial tests do not establish underwater transfer.
+
+The complete fetched source remains in local logs/navigation_research_plan_20261129/.
+Original fetched UTF-8 SHA256: d3dde453ad0103aeec539020de12b4b9febcd14059883ebbbf7b18f7d7b2f286
