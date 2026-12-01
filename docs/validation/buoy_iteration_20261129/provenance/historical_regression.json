@@ -1,0 +1,47 @@
+[
+  {
+    "model": "project_yolo11n",
+    "images": 72,
+    "tp": 181,
+    "fp": 15,
+    "fn": 12,
+    "buoy_false_predictions": 0,
+    "confidence": 0.25
+  },
+  {
+    "model": "adapted_yolo11n",
+    "images": 72,
+    "tp": 92,
+    "fp": 57,
+    "fn": 101,
+    "buoy_false_predictions": 14,
+    "confidence": 0.25
+  },
+  {
+    "model": "adapted_world",
+    "images": 72,
+    "tp": 68,
+    "fp": 60,
+    "fn": 125,
+    "buoy_false_predictions": 0,
+    "confidence": 0.25
+  },
+  {
+    "model": "adapted_world_v2",
+    "images": 72,
+    "tp": 81,
+    "fp": 71,
+    "fn": 112,
+    "buoy_false_predictions": 3,
+    "confidence": 0.25
+  },
+  {
+    "model": "world_replay",
+    "images": 72,
+    "tp": 180,
+    "fp": 9,
+    "fn": 13,
+    "buoy_false_predictions": 0,
+    "confidence": 0.25
+  }
+]

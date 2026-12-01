@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "instruction": "先到黄色管子附近，再到黄色方块附近，最后返回黄色管子；各停在表面一米处。",
+  "timeout_sim_s": 900,
+  "transition_hold_s": 1.0,
+  "failure_policy": "stop",
+  "steps": [
+    {
+      "id": "A_yellow_pipe",
+      "category": "pipe",
+      "color": "yellow",
+      "surface_standoff_m": 1.0,
+      "timeout_sim_s": 300
+    },
+    {
+      "id": "B_yellow_box",
+      "category": "box",
+      "color": "yellow",
+      "surface_standoff_m": 1.0,
+      "timeout_sim_s": 300
+    },
+    {
+      "id": "return_A",
+      "category": "pipe",
+      "color": "yellow",
+      "surface_standoff_m": 1.0,
+      "timeout_sim_s": 300
+    }
+  ]
+}

@@ -78,6 +78,7 @@ def draw(fig,state):
            f"Sim time: {data['sim_time']:.1f}s   Policy: {data['policy']}",
            'Task / 任务: '+(data.get('instruction') or '[任务文本未收到]'),'State: '+data['state'],'Reason: '+data['reason'],
            'Agent phase: '+str((data.get('agent') or {}).get('phase','disabled')),
+           *([f"Mission: {data['mission']['current_step']}/{data['mission']['total_steps']} | completed {data['mission']['completed_steps']} | {data['mission']['status']}"] if data.get('mission') else []),
            'Vision: '+str((data.get('vision') or {}).get('method','none')),
            'Detection input: '+str((data.get('vision') or {}).get('detector_source','processed')),
            'Planner: '+data['planner_state'],'Tracker: '+str(state.get('tracker',{}).get('mode','waiting')),

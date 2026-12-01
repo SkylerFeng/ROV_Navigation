@@ -1,0 +1,57 @@
+{
+  "phase": "VERIFY",
+  "coarse_region_xyxy": [
+    -5.8,
+    -2.1,
+    -2.1,
+    2.1
+  ],
+  "region_name": "西侧巡检区",
+  "effective_region_xyxy": [
+    -5.8,
+    -2.1,
+    -2.1,
+    2.1
+  ],
+  "alternative_region_index": -1,
+  "search_elapsed_s": 0.0,
+  "search_expansion": 0,
+  "search_events": [],
+  "visited_viewpoints": [],
+  "viewpoint_attempts": {},
+  "region_evidence": {
+    "coverage": 0.5823191345503719,
+    "local_scans": 1,
+    "region": "西侧巡检区",
+    "uninspected_cells": 2471,
+    "productive_viewpoints": 6
+  },
+  "recent_results": [
+    {
+      "tool_id": 1,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 1.266666732,
+      "observation_id": 1,
+      "status": "SUCCEEDED",
+      "reason": "target_observed",
+      "ended_s": 10.100000526,
+      "duration_s": 8.833333794000001
+    },
+    {
+      "tool_id": 2,
+      "action": "approach",
+      "candidate_id": "approach_obj_002",
+      "object_id": "obj_002",
+      "started_s": 11.63333394,
+      "observation_id": 3,
+      "status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "ended_s": 31.066668286,
+      "duration_s": 19.433334346
+    }
+  ],
+  "consecutive_holds": 0,
+  "max_consecutive_holds": 3
+}

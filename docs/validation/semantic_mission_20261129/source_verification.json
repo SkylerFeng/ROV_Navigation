@@ -1,0 +1,197 @@
+{
+  "rule_yellow_red_v1": {
+    "semantic_debug.py": {
+      "sha256": "b8de6eb7b86c2c71b53528745d1aa7a51b6e6f1ecd14fb13a67b7c213355e1a7",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "run_semantic_trial.py": {
+      "sha256": "98950162b8410e92c98b7fb78ac29692004495b58eae5302e823e3bce3aced3f",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_config.py": {
+      "sha256": "1d13f83330fac87072da6b252dea34fa4074741f44dcfa9388eafd663d59040a",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission_instruction.py": {
+      "sha256": "6324e90d31c6cf5541d4e6577b999f27024303c7267d6f0c3e79fbc11ed2bda6",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission.py": {
+      "sha256": "9f0669216402e6c196175e8a8b628839cbce158be64df5bc7c15ead8ccee9a0a",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_navigation.py": {
+      "sha256": "cb7f250b5fc1442dc4ca0dac6071567c12928eded2d32c88afd8c7831081f4cd",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission_navigation.py": {
+      "sha256": "8defb9c885432cee17693a13c3f2abfe571f3721c432bb2180a9625259bbe5ae",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    }
+  },
+  "qwen_yellow_red_yellow_v2": {
+    "semantic_debug.py": {
+      "sha256": "b8de6eb7b86c2c71b53528745d1aa7a51b6e6f1ecd14fb13a67b7c213355e1a7",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "run_semantic_trial.py": {
+      "sha256": "98950162b8410e92c98b7fb78ac29692004495b58eae5302e823e3bce3aced3f",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_config.py": {
+      "sha256": "1d13f83330fac87072da6b252dea34fa4074741f44dcfa9388eafd663d59040a",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission_instruction.py": {
+      "sha256": "6324e90d31c6cf5541d4e6577b999f27024303c7267d6f0c3e79fbc11ed2bda6",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission.py": {
+      "sha256": "9f0669216402e6c196175e8a8b628839cbce158be64df5bc7c15ead8ccee9a0a",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_navigation.py": {
+      "sha256": "621c65d6433e10ac60d4d06e266942154c961f2b3e2035555cbabf34ee8981f8",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission_navigation.py": {
+      "sha256": "b1f71ca922c974c45ed7116107fd31eca30efc614785d015782a8114e776c353",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    }
+  },
+  "qwen_yellow_red_yellow_v5": {
+    "semantic_debug.py": {
+      "sha256": "b8de6eb7b86c2c71b53528745d1aa7a51b6e6f1ecd14fb13a67b7c213355e1a7",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "run_semantic_trial.py": {
+      "sha256": "98950162b8410e92c98b7fb78ac29692004495b58eae5302e823e3bce3aced3f",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_config.py": {
+      "sha256": "1d13f83330fac87072da6b252dea34fa4074741f44dcfa9388eafd663d59040a",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission_instruction.py": {
+      "sha256": "0dfc7c8c28badefb143d66f8ceaded10a9531a8d74c95a9c88be3ca85e7facd4",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission.py": {
+      "sha256": "3653cffd8dea46dcf809cc151a6e23e5bb80e7a5385f140ac4ffc04197fae0bd",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_navigation.py": {
+      "sha256": "ef77a6e50c792f90e023fb5ee9cfa2b7a2acdfc63ba0c4d7d2713dd7011a2b17",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission_navigation.py": {
+      "sha256": "a3e2725365681d82cc398813f21a8b5a8741f9377979bb7d9d9578bb2aef755e",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    }
+  },
+  "qwen_yellow_pipe_box_pipe_v6": {
+    "semantic_debug_viewer.py": {
+      "sha256": "7a79c4e6bdf19a496c92e82cfbd87c2927caf0e9c5f9f70c2accbc6724f49293",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_debug.py": {
+      "sha256": "b8de6eb7b86c2c71b53528745d1aa7a51b6e6f1ecd14fb13a67b7c213355e1a7",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "run_semantic_trial.py": {
+      "sha256": "98950162b8410e92c98b7fb78ac29692004495b58eae5302e823e3bce3aced3f",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_config.py": {
+      "sha256": "1d13f83330fac87072da6b252dea34fa4074741f44dcfa9388eafd663d59040a",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission_instruction.py": {
+      "sha256": "0dfc7c8c28badefb143d66f8ceaded10a9531a8d74c95a9c88be3ca85e7facd4",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission.py": {
+      "sha256": "3653cffd8dea46dcf809cc151a6e23e5bb80e7a5385f140ac4ffc04197fae0bd",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_navigation.py": {
+      "sha256": "ef77a6e50c792f90e023fb5ee9cfa2b7a2acdfc63ba0c4d7d2713dd7011a2b17",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission_navigation.py": {
+      "sha256": "a3e2725365681d82cc398813f21a8b5a8741f9377979bb7d9d9578bb2aef755e",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    }
+  },
+  "missing_middle_v7": {
+    "semantic_debug_viewer.py": {
+      "sha256": "7a79c4e6bdf19a496c92e82cfbd87c2927caf0e9c5f9f70c2accbc6724f49293",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_debug.py": {
+      "sha256": "b8de6eb7b86c2c71b53528745d1aa7a51b6e6f1ecd14fb13a67b7c213355e1a7",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "run_semantic_trial.py": {
+      "sha256": "98950162b8410e92c98b7fb78ac29692004495b58eae5302e823e3bce3aced3f",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_config.py": {
+      "sha256": "1d13f83330fac87072da6b252dea34fa4074741f44dcfa9388eafd663d59040a",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission_instruction.py": {
+      "sha256": "0dfc7c8c28badefb143d66f8ceaded10a9531a8d74c95a9c88be3ca85e7facd4",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission.py": {
+      "sha256": "3653cffd8dea46dcf809cc151a6e23e5bb80e7a5385f140ac4ffc04197fae0bd",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_navigation.py": {
+      "sha256": "ef77a6e50c792f90e023fb5ee9cfa2b7a2acdfc63ba0c4d7d2713dd7011a2b17",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    },
+    "semantic_mission_navigation.py": {
+      "sha256": "a3e2725365681d82cc398813f21a8b5a8741f9377979bb7d9d9578bb2aef755e",
+      "matches_run_manifest": true,
+      "recorded_in_manifest": true
+    }
+  }
+}

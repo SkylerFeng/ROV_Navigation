@@ -1,0 +1,29 @@
+[
+  {
+    "id": "nav2_waypoint",
+    "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/main/nav2_waypoint_follower/README.md",
+    "accessed_date_local": "2026-11-29",
+    "fetched_sha256_utf8": "638c5050cfc0db720d2e77aeea5f03d457bcb3aefc068d3e74d1bc20db41b497",
+    "local_note": "nav2_waypoint.txt",
+    "reading_scope": "complete fetched README/action definition",
+    "application_and_limits": "Read the official README: ordered waypoint execution, current-index feedback, per-waypoint task executor and stop-on-failure. Borrow orchestration only; semantic targets must still be found from observations, not fed in as world coordinates."
+  },
+  {
+    "id": "nav2_waypoint_action",
+    "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/main/nav2_msgs/action/FollowWaypoints.action",
+    "accessed_date_local": "2026-11-29",
+    "fetched_sha256_utf8": "a1267586b2ca0e9b01b0184305ce8019283def10da0a1fd16584c793cd53c108",
+    "local_note": "nav2_waypoint_action.txt",
+    "reading_scope": "complete fetched README/action definition",
+    "application_and_limits": "Read the action definition: current waypoint feedback and missed-waypoint results. Our local mission journal is not a Nav2 FollowWaypoints integration."
+  },
+  {
+    "id": "goat_paper",
+    "url": "https://arxiv.org/abs/2404.06609",
+    "accessed_date_local": "2026-11-29",
+    "fetched_sha256_utf8": "c1e4b6b5e835b4d7646d35973a617bfc05a1c4bc753c544cea4d1dba30a6580e",
+    "local_note": "goat_paper.txt",
+    "reading_scope": "abstract only",
+    "application_and_limits": "Read the arXiv abstract only: navigation to sequences of category, language or image targets and explicit/implicit memory evaluation. Our implementation uses restricted color/category targets in Highbay and does not reproduce GOAT-Bench."
+  }
+]

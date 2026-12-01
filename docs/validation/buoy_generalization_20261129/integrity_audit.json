@@ -1,0 +1,32 @@
+{
+  "frames": 360,
+  "unique_image_hashes": 360,
+  "buoy_instances": 432,
+  "per_shape": {
+    "ConicalBuoy": 72,
+    "CanBuoy": 72,
+    "SparBuoy": 72,
+    "TorpedoFloat": 72,
+    "NetRingFloat": 72,
+    "CrossbarMarker": 72
+  },
+  "paired_camera_poses": 90,
+  "lighting_levels": [
+    0,
+    250,
+    1500,
+    10000
+  ],
+  "paired_pose_and_entity_annotations_equal": true,
+  "source_scene_unchanged": true,
+  "all_four_model_hashes_unchanged": true,
+  "novel_images_not_identical_to_prior_dataset": true,
+  "metrics_recomputed_from_archived_predictions": true,
+  "real_positive_images": 6,
+  "real_negative_images": 1,
+  "qualitative_only_images": 3,
+  "real_underwater_camera_images": 0,
+  "real_annotation_caveat": "Photo07 full-resolution box corrected after inference; initial annotations retained. Body-only analysis is post-hoc.",
+  "no_training_or_test_threshold_selection": true,
+  "incomplete_run": "novel_evaluation exited with status 143 after three model summaries and wrote no JSON; excluded. Rerun one model per process, all four completed."
+}

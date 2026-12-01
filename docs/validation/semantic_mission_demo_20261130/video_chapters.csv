@@ -1,0 +1,7 @@
+stage,event,simulation_time_s,video_1x_seconds,video_2x_seconds
+1,start,0.3,3.067,3.033
+1,complete,93.3,96.067,49.533
+2,start,94.6,97.367,50.183
+2,complete,132.933,135.7,69.35
+3,start,134.033,136.8,69.9
+3,complete,157.033,159.8,81.4

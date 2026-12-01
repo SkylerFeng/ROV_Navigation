@@ -1,0 +1,12 @@
+{
+  "path": "/home/ache/Coding/rov_navigation/logs/buoy_iteration_20261129/dataset",
+  "train": "images/train",
+  "val": "images/val",
+  "test": "images/test",
+  "names": {
+    "0": "pipe",
+    "1": "box",
+    "2": "buoy",
+    "3": "bottle"
+  }
+}

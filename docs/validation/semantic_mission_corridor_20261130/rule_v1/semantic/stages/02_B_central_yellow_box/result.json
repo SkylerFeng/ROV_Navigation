@@ -1,0 +1,60 @@
+{
+  "index": 2,
+  "step_id": "B_central_yellow_box",
+  "target": {
+    "id": "B_central_yellow_box",
+    "instruction": "Find yellow box and hold 1 m from its surface.",
+    "category": "box",
+    "color": "yellow",
+    "surface_standoff_m": 1.0,
+    "timeout_sim_s": 540,
+    "search_region": "中央巡检区"
+  },
+  "status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "started_s": 30.466668255,
+  "ended_s": 86.800004526,
+  "duration_s": 56.33333627099999,
+  "evidence": {
+    "object_id": "obj_001",
+    "verified": true,
+    "category": "box",
+    "color": "yellow",
+    "surface_world": [
+      0.10802986637061021,
+      0.9054861883534231,
+      1.0514938438669619
+    ],
+    "position": [
+      -1.1526235342025757,
+      0.7617308497428894,
+      0.9991178512573242
+    ],
+    "distance_m": 1.2688233106921416,
+    "speed_m_s": 0.0081374439479829,
+    "heading_error_deg": 2.9173452305378094,
+    "observation_time_s": 86.633337851,
+    "verified_at_s": 86.800004526,
+    "hold_elapsed_s": 2.0000001039999944
+  },
+  "task_id": "576476f5b0a6",
+  "task": {
+    "instruction": "Find yellow box and hold 1 m from its surface.",
+    "category": "box",
+    "color": "yellow",
+    "depth_m": 1.0,
+    "surface_standoff_m": 1.0,
+    "arrival_tolerance_m": 0.18,
+    "hold_seconds": 2.0,
+    "max_speed_at_completion": 0.045,
+    "max_observation_age_s": 2.0,
+    "detector_confidence": 0.45,
+    "confirmation_frames": 3,
+    "grid_resolution_m": 0.05,
+    "clearance_m": 0.4,
+    "timeout_sim_s": 540,
+    "action_timeout_sim_s": 75
+  },
+  "llm_calls": 0,
+  "frames": 281
+}

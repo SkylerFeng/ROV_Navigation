@@ -1,0 +1,35 @@
+[
+  {
+    "name": "sluice_slalom",
+    "scene": "scenes/pool_platform_semantic_complex_sluice_slalom.usda",
+    "instruction": "找到蓝色管子，不要黄色管子，停在距离蓝色管子表面一米的位置。",
+    "search_region": "东侧设备区",
+    "task_config": "config/semantic/stability_task.json",
+    "wall_limit": 850,
+    "overrides": "config/experiments/hydro_components_fine_pool.json",
+    "model": "artifacts/detectors/hardening_20261116/best.onnx",
+    "navigation_config": "config/navigation/profiles/stability_circular.json"
+  },
+  {
+    "name": "occluded_service_bay",
+    "scene": "scenes/pool_platform_semantic_complex_occluded_service_bay.usda",
+    "instruction": "找到红色方块，在距离它表面一米的位置停住。",
+    "search_region": "西侧设备区",
+    "task_config": "config/semantic/stability_task.json",
+    "wall_limit": 850,
+    "overrides": "config/experiments/hydro_components_fine_pool.json",
+    "model": "artifacts/detectors/hardening_20261116/best.onnx",
+    "navigation_config": "config/navigation/profiles/stability_circular.json"
+  },
+  {
+    "name": "wrong_hint_split_rack",
+    "scene": "scenes/pool_platform_semantic_complex_wrong_hint_split_rack.usda",
+    "instruction": "请寻找黄色方块，不要黄色管子，停在离它表面一米的位置。",
+    "search_region": "东侧设备区",
+    "task_config": "config/semantic/stability_task.json",
+    "wall_limit": 850,
+    "overrides": "config/experiments/hydro_components_fine_pool.json",
+    "model": "artifacts/detectors/hardening_20261116/best.onnx",
+    "navigation_config": "config/navigation/profiles/stability_circular.json"
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "runtime_access": "forbidden: offline evaluation labels only",
+  "objects": [
+    {
+      "id": "YellowPipe",
+      "category": "pipe",
+      "color": "yellow",
+      "position": [
+        -3.4,
+        -1.1,
+        1.12
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "YellowBox",
+      "category": "box",
+      "color": "yellow",
+      "position": [
+        0.3,
+        0.9,
+        1.05
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "BluePipe",
+      "category": "pipe",
+      "color": "blue",
+      "position": [
+        4.1,
+        -0.3,
+        1.12
+      ],
+      "yaw": 65
+    },
+    {
+      "id": "RedBox",
+      "category": "box",
+      "color": "red",
+      "position": [
+        -2.7,
+        1.4,
+        1.05
+      ],
+      "yaw": 15
+    }
+  ],
+  "obstacles": [
+    {
+      "name": "WestLowerBaffle",
+      "position": [
+        -1.5,
+        -0.8,
+        1.16
+      ],
+      "size": [
+        0.24,
+        2.15,
+        1.04
+      ]
+    },
+    {
+      "name": "EastUpperBaffle",
+      "position": [
+        1.8,
+        1.0,
+        1.16
+      ],
+      "size": [
+        0.24,
+        2.1,
+        1.04
+      ]
+    },
+    {
+      "name": "CentralServiceRack",
+      "position": [
+        -0.1,
+        -1.8,
+        1.16
+      ],
+      "size": [
+        0.55,
+        0.45,
+        1.04
+      ]
+    },
+    {
+      "name": "EastEquipmentIsland",
+      "position": [
+        3.25,
+        1.45,
+        1.16
+      ],
+      "size": [
+        0.6,
+        0.5,
+        1.04
+      ]
+    }
+  ]
+}

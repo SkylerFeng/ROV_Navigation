@@ -1,0 +1,490 @@
+{
+  "policy": "rule",
+  "scene": "/home/ache/Coding/rov_navigation/scenes/pool_platform_semantic_complex_mission_cross_pool.usda",
+  "model": "/home/ache/Coding/rov_navigation/artifacts/detectors/hardening_20261116/best.onnx",
+  "task": {
+    "instruction": "找到黄色管子并靠近",
+    "category": "pipe",
+    "color": "yellow",
+    "depth_m": 1.0,
+    "surface_standoff_m": 0.8,
+    "arrival_tolerance_m": 0.18,
+    "hold_seconds": 2.0,
+    "max_speed_at_completion": 0.045,
+    "max_observation_age_s": 2.0,
+    "detector_confidence": 0.45,
+    "confirmation_frames": 3,
+    "grid_resolution_m": 0.05,
+    "clearance_m": 0.4,
+    "timeout_sim_s": 420,
+    "action_timeout_sim_s": 75
+  },
+  "runtime": {
+    "scan": {
+      "sweep_deg": 120.0,
+      "timeout_s": 25.0,
+      "yaw_step_rad": 0.8,
+      "max_sectors_per_viewpoint": 3,
+      "nearest_endpoint": true
+    },
+    "verification": {
+      "timeout_s": 20.0,
+      "freshness_s": 0.6,
+      "heading_tolerance_deg": 12.0,
+      "distance_near_margin_m": 0.12,
+      "distance_far_margin_m": 0.35
+    },
+    "execution": {
+      "tick_s": 0.1,
+      "snapshot_interval_s": 2.0,
+      "hold_s": 2.0,
+      "blocked_grace_s": 2.0,
+      "max_llm_calls": 30,
+      "progress_timeout_s": 30.0,
+      "progress_distance_m": 0.15,
+      "heading_progress_deg": 8.0,
+      "entry_align_trigger_deg": 25.0,
+      "entry_align_release_deg": 12.0,
+      "entry_align_lookahead_m": 0.6,
+      "entry_align_timeout_s": 35.0,
+      "alignment_progress_timeout_s": 8.0,
+      "alignment_progress_deg": 3.0
+    },
+    "motion": {
+      "hold_max_speed_m_s": 0.12,
+      "position_kp": 0.8,
+      "yaw_kp": 0.8,
+      "max_yaw_rate_rad_s": 0.25,
+      "lease_timeout_s": 0.6
+    },
+    "exploration": {
+      "max_candidates": 6,
+      "min_travel_m": 0.45,
+      "min_viewpoint_separation_m": 0.7,
+      "candidate_separation_m": 0.6,
+      "viewpoint_radius_m": 3.0,
+      "min_unknown_cells": 10,
+      "approach_retry_separation_m": 0.45,
+      "explore_retry_separation_m": 0.6,
+      "inspection_range_m": 2.5,
+      "gain_power": 0.5,
+      "travel_cost_weight": 2.0,
+      "viewpoint_sampling_m": 0.4
+    },
+    "llm": {
+      "timeout_s": 15.0,
+      "temperature": 0.0,
+      "max_tokens": 350,
+      "enable_thinking": false,
+      "max_consecutive_errors": 3
+    },
+    "recovery": {
+      "timeout_s": 16.0,
+      "look_s": 4.0,
+      "sweep_deg": 25.0,
+      "max_attempts": 2,
+      "association_radius_m": 0.7,
+      "target_memory_s": 30.0,
+      "cooldown_s": 12.0,
+      "explore_commit_s": 4.0,
+      "escape_hull_radius_m": 0.373,
+      "escape_max_distance_m": 0.65,
+      "escape_timeout_s": 12.0
+    },
+    "perception": {
+      "min_depth_samples": 100,
+      "min_foreground_fraction": 0.08,
+      "sparse_min_depth_samples": 200,
+      "sparse_min_foreground_fraction": 0.02,
+      "sparse_detector_confidence": 0.85,
+      "sparse_max_depth_mad_m": 0.025,
+      "sparse_confirmation_frames": 8
+    }
+  },
+  "vision": {
+    "method": "none",
+    "geometry": "auto",
+    "input_depth_type": "ray_range",
+    "color_source": "raw",
+    "max_gain": 2.0,
+    "clahe_clip": 2.0,
+    "gamma": 0.7,
+    "min_transmission": 0.25,
+    "attenuation_rgb": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "backscatter_rgb": [
+      0.05,
+      0.05,
+      0.2
+    ],
+    "veiling_rgb": [
+      0.0,
+      0.31,
+      0.24
+    ],
+    "calibration": null,
+    "neutral_gain_rgb": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "neutral_max_gain": 1.25,
+    "preview_gamma": 0.8,
+    "preview_max_gain": 2.0,
+    "detector_source": "processed",
+    "restoration": {
+      "domain": "renderer_ldr",
+      "range_m": [
+        0.08,
+        8.0
+      ],
+      "blend": 1.0,
+      "edge_guard_px": 1,
+      "edge_guard_m": 0.08,
+      "edge_guard_relative": 0.06,
+      "support_fade_px": 3.0,
+      "negative_tolerance": 0.015,
+      "transmission_fade": 0.1
+    },
+    "luma_fusion": {
+      "levels": 3,
+      "sigma_px": 1.2,
+      "detail_strength": 0.3
+    }
+  },
+  "lighting": {
+    "mode": "scene",
+    "intensity": 450.0,
+    "exposure": 0.0,
+    "color_rgb": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "radius_m": 0.025,
+    "cone_half_angle_deg": 50.0,
+    "cone_softness": 0.4,
+    "positions_body_m": [
+      [
+        0.36,
+        -0.24,
+        0.16
+      ],
+      [
+        0.36,
+        0.24,
+        0.16
+      ]
+    ],
+    "disable_scene_inspection_light": true
+  },
+  "agent": {
+    "enabled": true,
+    "coarse_region_xyxy": null,
+    "region_weight": 2.0,
+    "repeat_penalty": 4.0,
+    "memory_limit": 12,
+    "max_viewpoint_attempts": 2,
+    "failure_cooldown_s": 45.0,
+    "max_consecutive_holds": 3,
+    "loop_window_s": 20.0,
+    "loop_yaw_deg": 240.0,
+    "loop_max_displacement_m": 0.15,
+    "region_name": null,
+    "region_search_budget_s": 45.0,
+    "region_expand_step_m": 1.5,
+    "region_max_expansions": 2,
+    "localization_max_spread_m": 0.2,
+    "approach_update_distance_m": 0.35,
+    "approach_update_interval_s": 8.0,
+    "alternative_regions": [],
+    "alternative_region_weight": 12.0,
+    "category_conflict_radius_m": 0.65,
+    "evidence_region_search": true,
+    "region_coverage_threshold": 0.65,
+    "region_min_gain_area_m2": 0.05,
+    "landmark_memory_s": 900.0,
+    "landmark_class_lock_frames": 8
+  },
+  "providers": {
+    "qwen": {
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "model": "qwen3.8-flash",
+      "key_env": "DASHSCOPE_API_KEY"
+    },
+    "deepseek": {
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-chat",
+      "key_env": "DEEPSEEK_API_KEY"
+    }
+  },
+  "experiment": {
+    "platform": "/home/ache/OceanSim-Highbay/data/Platform(new1)/Platform_black_water.usda",
+    "robot": "/home/ache/OceanSim_assets/Bluerov/BROV_low.usd",
+    "water": "/home/ache/OceanSim-Highbay/data/Platform(new1)/Tile3_water.usda",
+    "environment_offset": [
+      -5,
+      -1.5,
+      1.3
+    ],
+    "source_to_world": [
+      0,
+      0,
+      0
+    ],
+    "pool_floor": 0.65,
+    "water_surface": 1.5,
+    "start": [
+      -5.0,
+      0.6,
+      1.0
+    ],
+    "goal": [
+      -5.0,
+      0.6,
+      1.0
+    ],
+    "obstacles": [],
+    "camera_resolution": [
+      640,
+      360
+    ],
+    "camera_horizontal_fov_deg": 90.0,
+    "depth_mode": "ideal",
+    "max_velocity": 0.18,
+    "max_acceleration": 0.15,
+    "command_timeout": 0.5,
+    "goal_tolerance": 0.3,
+    "align_before_translation": true,
+    "observed_global_guide": true,
+    "max_heading_error_deg": 20.0,
+    "tracking_error_limit": 0.25,
+    "planner_goal_tolerance": 0.05,
+    "render_pool_collision": false,
+    "physics_mode": "hydrodynamics",
+    "hydrodynamics": {
+      "mass_kg": 5.0,
+      "density_kg_m3": 1000.0,
+      "gravity_m_s2": 9.81,
+      "displaced_volume_m3": 0.00505,
+      "center_of_mass_body_m": [
+        0.0,
+        0.0,
+        0.116
+      ],
+      "center_of_buoyancy_offset_m": [
+        0.0,
+        0.0,
+        0.025
+      ],
+      "hull_size_m": [
+        0.48,
+        0.57,
+        0.26
+      ],
+      "inertia_kg_m2": [
+        0.1635,
+        0.1242,
+        0.2314
+      ],
+      "linear_drag": [
+        8.0,
+        12.0,
+        16.0
+      ],
+      "quadratic_drag": [
+        12.0,
+        18.0,
+        24.0
+      ],
+      "angular_drag": [
+        0,
+        0,
+        0
+      ],
+      "quadratic_angular_drag": [
+        0,
+        0,
+        0
+      ],
+      "current_world_m_s": [
+        0.0,
+        0.08,
+        0.0
+      ],
+      "force_limit_n": [
+        12.0,
+        12.0,
+        15.0
+      ],
+      "torque_limit_nm": [
+        1.5,
+        1.5,
+        1.0
+      ],
+      "force_tau_s": 0.25,
+      "torque_tau_s": 0.12,
+      "velocity_kp": [
+        30.0,
+        30.0,
+        35.0
+      ],
+      "velocity_ki": [
+        8.0,
+        8.0,
+        12.0
+      ],
+      "integral_limit_n": [
+        5.0,
+        5.0,
+        5.0
+      ],
+      "angular_kp": [
+        1.2,
+        1.2,
+        1.0
+      ],
+      "max_yaw_rate_rad_s": 0.25,
+      "thrust_offset_body_m": [
+        0,
+        0,
+        0.045
+      ],
+      "drag_offset_body_m": [
+        0,
+        0,
+        0
+      ],
+      "distributed_drag": 0,
+      "added_mass_kg": [
+        1,
+        2,
+        3
+      ],
+      "added_inertia_kg_m2": [
+        0.025,
+        0.035,
+        0.04
+      ],
+      "component_model_file": "config/hydrodynamic_components/bluerov_mesh.json",
+      "component_normal_cd": 1.0,
+      "component_tangential_cf": 0.01,
+      "component_surface_factor": 0.5
+    },
+    "water_boundary": "config/platform_water_boundary.json",
+    "collision_prim": "/World/Environment/Platform/Collision/Platform_collision_clean/mesh",
+    "collision_sections": "scenes/platform_collision_sections.json",
+    "static_collision_prior": "config/maps/platform_static_collision_005.npz",
+    "display_water_opacity": 0.38,
+    "description": "原始 Platform_black_water 场景，使用嵌入水体与扫描碰撞体，接入 A* 全局引导和 EGO 局部重规划。",
+    "title": "Highbay semantic search / component hydrodynamics",
+    "use_embedded_water": true,
+    "water_prim": "/World/Environment/Platform/Water",
+    "frame_water_boundary": true,
+    "overview_eye": [
+      -2.0,
+      -2.8,
+      2.6
+    ],
+    "overview_target": [
+      -2.0,
+      0.0,
+      1.3
+    ],
+    "scenario": "platform_semantic",
+    "scene_file": "/home/ache/Coding/rov_navigation/scenes/pool_platform_semantic_complex_mission_cross_pool.usda",
+    "navigation": {
+      "limits": {
+        "max_velocity": 0.18,
+        "max_acceleration": 0.15
+      },
+      "planner": {
+        "replan_time_s": 0.5,
+        "no_replan_distance_m": 0.2,
+        "planning_horizon_m": 3.0,
+        "map_resolution_m": 0.05,
+        "obstacle_inflation_m": 0.4,
+        "collision_distance_m": 0.1,
+        "collision_weight": 3.0,
+        "trajectory_lookahead_s": 0.5,
+        "circular_xy_inflation": true,
+        "cloud_resolution_m": 0.05,
+        "terminal_velocity_deadband_m_s": 0.025,
+        "preinflate_cloud": true
+      },
+      "tracker": {
+        "position_kp": 2.0,
+        "depth_kp": 0.8,
+        "yaw_kp": 1.0,
+        "max_yaw_rate_rad_s": 0.5,
+        "update_hz": 30.0,
+        "input_timeout_s": 0.5,
+        "yaw_acceleration_rad_s2": 0.4,
+        "near_track_crab_deg": 15.0
+      }
+    },
+    "overrides_file": "/home/ache/Coding/rov_navigation/config/experiments/mission_cross_pool.json"
+  },
+  "domain": 201,
+  "view": "perspective",
+  "wall_limit_s": 1500.0,
+  "sim_limit_s": 1513,
+  "credential_present": null,
+  "record_demo": true,
+  "mission": {
+    "version": 1,
+    "instruction": "从西向东连续巡检：先到黄色管子，再到黄色方块，最后到蓝色管子；各在距表面一米处停稳。",
+    "timeout_sim_s": 1503,
+    "transition_hold_s": 1.0,
+    "failure_policy": "stop",
+    "steps": [
+      {
+        "id": "A_west_yellow_pipe",
+        "instruction": "Find yellow pipe and hold 1 m from its surface.",
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0,
+        "timeout_sim_s": 420,
+        "search_region": "西侧巡检区"
+      },
+      {
+        "id": "B_central_yellow_box",
+        "instruction": "Find yellow box and hold 1 m from its surface.",
+        "category": "box",
+        "color": "yellow",
+        "surface_standoff_m": 1.0,
+        "timeout_sim_s": 540,
+        "search_region": "中央巡检区"
+      },
+      {
+        "id": "C_east_blue_pipe",
+        "instruction": "Find blue pipe and hold 1 m from its surface.",
+        "category": "pipe",
+        "color": "blue",
+        "surface_standoff_m": 1.0,
+        "timeout_sim_s": 540,
+        "search_region": "东侧巡检区"
+      }
+    ]
+  },
+  "first_stage_task": {
+    "instruction": "Find yellow pipe and hold 1 m from its surface.",
+    "category": "pipe",
+    "color": "yellow",
+    "depth_m": 1.0,
+    "surface_standoff_m": 1.0,
+    "arrival_tolerance_m": 0.18,
+    "hold_seconds": 2.0,
+    "max_speed_at_completion": 0.045,
+    "max_observation_age_s": 2.0,
+    "detector_confidence": 0.45,
+    "confirmation_frames": 3,
+    "grid_resolution_m": 0.05,
+    "clearance_m": 0.4,
+    "timeout_sim_s": 420,
+    "action_timeout_sim_s": 75
+  }
+}

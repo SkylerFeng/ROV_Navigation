@@ -1,0 +1,51 @@
+{
+  "models": [
+    {
+      "name": "project_yolo11n",
+      "kind": "onnx",
+      "weights": "artifacts/detectors/hardening_20261116/best.onnx"
+    },
+    {
+      "name": "adapted_yolo11n",
+      "kind": "yolo",
+      "weights": "logs/buoy_iteration_20261129/yolo11/weights/best.pt"
+    },
+    {
+      "name": "world_pretrained",
+      "kind": "world",
+      "weights": "logs/buoy_models/yolov8s-worldv2.pt",
+      "prompts": [
+        "buoy",
+        "pipe",
+        "box",
+        "bottle"
+      ]
+    },
+    {
+      "name": "world_replay",
+      "kind": "world",
+      "weights": "artifacts/detectors/buoy_world_20261129/best.pt",
+      "prompts": [
+        "pipe",
+        "box",
+        "buoy",
+        "bottle"
+      ]
+    }
+  ],
+  "sha256": {
+    "logs/buoy_generalization_20261129/models.json": "fff98f806ec223f349d45c3719d50daff93ce3439e172b76df0c2e626f5f97a2",
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_photo_probe.py": "7b0b60ab9fbcdfc7d329e9555284a7ae32237a7660a15c5324d6e83790d618b6",
+    "logs/buoy_generalization_20261129/real_photos/photo03.jpg": "153b1f6f7bc805889d7428e822adbc5192008b9f4561350a0326a605002cc319",
+    "logs/buoy_generalization_20261129/real_photos/photo09.jpg": "f79d0692dcb17d54b31e985d9e240dffb17cbb747bb74da46c94e6587ef15213",
+    "logs/buoy_generalization_20261129/real_photos/photo10.jpg": "7da04de6b60654f46377675e120b830b5d2c08b3f5a613f36326da7339983cd4",
+    "artifacts/detectors/hardening_20261116/best.onnx": "9538df1b1f64d4ea8e760878aef6adbaaf4bf0f0c7a2c06bdb0db74a22b597b0",
+    "logs/buoy_iteration_20261129/yolo11/weights/best.pt": "0c1d381bb77ab148884153e4a40dcc496a29bdcab953816063c508e21cfc7b61",
+    "logs/buoy_models/yolov8s-worldv2.pt": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
+    "artifacts/detectors/buoy_world_20261129/best.pt": "520b8fcf58728c8577894adffbf3ba6e8d2b77d5272fa12953f78bef13810ddc"
+  },
+  "inference_confidence": 0.01,
+  "nms_iou": 0.45,
+  "input_size": 640,
+  "scope": "Unlabelled qualitative probe only"
+}

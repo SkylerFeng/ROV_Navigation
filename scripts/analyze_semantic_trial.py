@@ -15,6 +15,8 @@ def analyze(directory,output):
                          'If Isaac has closed, stop the matching semantic node gracefully so it can save interrupted results. '
                          'Check semantic.log and simulation.log; do not treat this as a successful trial.')
     semantic=json.loads((directory/'semantic/result.json').read_text())
+    if 'mission' in semantic:
+        raise ValueError('Multi-stage mission: use scripts/analyze_semantic_mission.py to audit every stage')
     runfile=directory/'sim/run.json';run=json.loads(runfile.read_text()) if runfile.exists() else {}
     events=[json.loads(l) for l in (directory/'semantic/events.jsonl').read_text().splitlines()]
     manifest=json.loads((directory/'manifest.json').read_text());scene=Path(manifest['scene']).stem
@@ -41,13 +43,7 @@ def analyze(directory,output):
         r=math.hypot(p[1],p[2])
         if abs(p[0])<=.325:return min(abs(r-.13),abs(r-.09),math.hypot(.325-abs(p[0]),max(.09-r,0,r-.13)))
         return math.hypot(abs(p[0])-.325,max(.09-r,0,r-.13))
-    estimated=bool(json.loads((directory/'effective_config.json').read_text()).get('estimated_localization',False)) if (directory/'effective_config.json').exists() else False
-    path_source=semantic['path']
-    if estimated:
-        # Navigation path is now estimated; independent physical pose is mandatory for audit.
-        if not run.get('samples'):raise ValueError('Estimated localization audit requires independent simulator samples')
-        path_source=run['samples']
-    points=np.asarray(path_source);trajectory=points[:,1:4] if len(points) else np.empty((0,3))
+    points=np.asarray(semantic['path']);trajectory=points[:,1:4] if len(points) else np.empty((0,3))
     clock_valid=bool(semantic['simulation_seconds']>=0 and (not len(points) or np.all(np.diff(points[:,0])>=0)))
     errors=[]
     for event in events:
@@ -62,7 +58,7 @@ def analyze(directory,output):
         'target':target,'instruction':task['instruction'],'policy':semantic['policy'],'scene':scene,'runtime_status':semantic['status'],'reason':semantic['reason'],
         'simulation_seconds':semantic['simulation_seconds'],'frames':semantic['frames'],
         'path_length_m':float(np.linalg.norm(np.diff(trajectory,axis=0),axis=1).sum()) if len(points) else None,
-        'trajectory_source':'simulator_truth_offline' if estimated else 'semantic_path_truth_baseline','estimated_localization':estimated,'actual_ego_updates':run.get('plan_updates'),'contact_pairs':len(run.get('contacts',[])),
+        'actual_ego_updates':run.get('plan_updates'),'contact_pairs':len(run.get('contacts',[])),
         'contact_min_separation_m':min((c['min_separation_m'] for c in run.get('contacts',[]) if 'min_separation_m' in c),default=None),
         'max_contact_impulse_norm':max((c.get('max_impulse_norm',0) for c in run.get('contacts',[])),default=0),
         'physics_mode':run.get('physics_mode'),'component_model_file':run.get('config',{}).get('hydrodynamics',{}).get('component_model_file'),
@@ -71,7 +67,7 @@ def analyze(directory,output):
         'target_surface_error_p95_m':float(np.percentile(errors,95)) if errors else None,
         'llm_calls':semantic['llm_calls'],'evidence_directory':str(directory),
         'recorded_clock_valid':clock_valid,
-        'limitations':['single trial per scene; not a success-rate estimate','ideal simulated range; estimated camera/robot pose; truth trajectory offline only' if estimated else 'ideal range and true camera/robot pose','visible-surface centroid, not complete object reconstruction','fixture ground truth used offline only','horizontal surface distance is distance to rotated projected footprint; not optical range']}
+        'limitations':['single trial per scene; not a success-rate estimate','ideal range and true camera/robot pose','visible-surface centroid, not complete object reconstruction','fixture ground truth used offline only','horizontal surface distance is distance to rotated projected footprint; not optical range']}
     if len(trajectory):
         delta=local_delta(trajectory[-1]);result['final_target_center_distance_xy_m']=float(np.linalg.norm(delta[:2]))
         result['final_target_surface_distance_xy_m']=float(np.linalg.norm(np.maximum(np.abs(delta[:2])-.19,0))) if target['category']=='box' else float(np.linalg.norm(np.maximum(np.abs(delta[:2])-[.325,.13],0)))

@@ -1,0 +1,4 @@
+Read the action definition: current waypoint feedback and missed-waypoint results. Our local mission journal is not a Nav2 FollowWaypoints integration.
+Source: https://raw.githubusercontent.com/ros-navigation/navigation2/main/nav2_msgs/action/FollowWaypoints.action
+Accessed: 2026-11-29
+Fetched UTF-8 SHA256: a1267586b2ca0e9b01b0184305ce8019283def10da0a1fd16584c793cd53c108

@@ -1,0 +1,101 @@
+{
+  "created_at_utc": "2026-11-29T09:31:10.757803+00:00",
+  "sources": [
+    {
+      "id": "vlfm_paper",
+      "title": "VLFM: Vision-Language Frontier Maps for Zero-Shot Semantic Navigation",
+      "url": "https://arxiv.org/abs/2312.03275",
+      "accessed_date_local": "2026-11-29",
+      "reading_scope": "arXiv abstract only",
+      "relevance_and_limit": "Depth occupancy/frontiers plus language-grounded values; terrestrial tests do not establish underwater transfer.",
+      "original_fetched_sha256_utf8": "d3dde453ad0103aeec539020de12b4b9febcd14059883ebbbf7b18f7d7b2f286",
+      "local_note": "vlfm_paper.txt",
+      "local_note_sha256_utf8": "de377c312098b679526d22696f42a31a53dfe9460cc8e8eb13cfb8e11872d710"
+    },
+    {
+      "id": "esc_paper",
+      "title": "ESC: Exploration with Soft Commonsense Constraints for Zero-shot Object Navigation",
+      "url": "https://arxiv.org/abs/2301.13166",
+      "accessed_date_local": "2026-11-29",
+      "reading_scope": "arXiv abstract only",
+      "relevance_and_limit": "Use semantic priors as soft constraints; room-object commonsense is not automatically valid in Highbay.",
+      "original_fetched_sha256_utf8": "90b82047ab171ee0a0902b88c0317f80afbcc2e14ed7bdcf8d0d3f4f589d6668",
+      "local_note": "esc_paper.txt",
+      "local_note_sha256_utf8": "00006426fb38b898e0b2e9cf5850f3f57c157bc4bbd622e170376cb43e985bb0"
+    },
+    {
+      "id": "nav_eval",
+      "title": "On Evaluation of Embodied Navigation Agents",
+      "url": "https://arxiv.org/abs/1807.06757",
+      "accessed_date_local": "2026-11-29",
+      "reading_scope": "arXiv abstract only",
+      "relevance_and_limit": "Fix task definitions, generalization protocol, success and path metrics before comparison.",
+      "original_fetched_sha256_utf8": "7760fe77a7a96919b49e62b38d9c5adea3f23b38269287365342d424834293e4",
+      "local_note": "nav_eval.txt",
+      "local_note_sha256_utf8": "bd1f5047939bf00aa778180af05e4c8c8125b2e00f8ea5629f2f0a1cd57a6751"
+    },
+    {
+      "id": "ego_paper",
+      "title": "EGO-Planner: An ESDF-free Gradient-based Local Planner for Quadrotors",
+      "url": "https://arxiv.org/abs/2008.08835",
+      "accessed_date_local": "2026-11-29",
+      "reading_scope": "arXiv abstract only",
+      "relevance_and_limit": "Existing local planner; do not claim planner novelty or underwater guarantees from quadrotor results.",
+      "original_fetched_sha256_utf8": "71a83cf8bbaae6a373d8a9fd9750ebfd428af286b3772ba2455a274042d2cace",
+      "local_note": "ego_paper.txt",
+      "local_note_sha256_utf8": "1800ae82e4ebce0b95edc23bf06b243cf13532a44971effa0577f96758b560a0"
+    },
+    {
+      "id": "vlfm_value_map",
+      "title": "VLFM value_map.py",
+      "url": "https://raw.githubusercontent.com/bdaiinstitute/vlfm/584ed56008754fde7997d904983607def8328322/vlfm/mapping/value_map.py",
+      "accessed_date_local": "2026-11-29",
+      "reading_scope": "complete fetched primary-source file",
+      "relevance_and_limit": "Inspect confidence-weighted map fusion and waypoint value sorting; confidence is not calibrated target-existence probability.",
+      "original_fetched_sha256_utf8": "ed4768d38df0659fdced2059c134d8890d36fe2440628498809bd706484a39d2",
+      "local_note": "vlfm_value_map.txt",
+      "local_note_sha256_utf8": "d2126a688065e789bbfeba6c6ad4d8f887d565822d27c683f6d275ae8a553b0f"
+    },
+    {
+      "id": "nav2_rotation",
+      "title": "Nav2 Rotation Shim Controller",
+      "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5/nav2_rotation_shim_controller/README.md",
+      "accessed_date_local": "2026-11-29",
+      "reading_scope": "complete fetched primary-source file",
+      "relevance_and_limit": "Inspect rotation lookahead/footprint checks and controller handoff; adapt to current/inertia rather than copy thresholds.",
+      "original_fetched_sha256_utf8": "b49faf604de13ae135e0c7a008d713a9af4a80c043442b6bcb713741dd04c876",
+      "local_note": "nav2_rotation.txt",
+      "local_note_sha256_utf8": "7025baf3fde12f6c82749a25770b34de2bd88b957763ff4a7602010df15652b5"
+    },
+    {
+      "id": "nav2_collision",
+      "title": "Nav2 Collision Monitor",
+      "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5/nav2_collision_monitor/README.md",
+      "accessed_date_local": "2026-11-29",
+      "reading_scope": "complete fetched primary-source file",
+      "relevance_and_limit": "Sensor-driven monitor independent of planner; software monitor has no hard real-time safety certification.",
+      "original_fetched_sha256_utf8": "d67976118c99ce37ebfba94e4d3b276eecc0b2f9365a25839528b880d9bcdad9",
+      "local_note": "nav2_collision.txt",
+      "local_note_sha256_utf8": "d2a978cb6a93a002fefae0b95c5f1c9c7f95757230323759b5c543aac300e086"
+    },
+    {
+      "id": "nav2_recovery",
+      "title": "Nav2 replanning and recovery behavior tree",
+      "url": "https://raw.githubusercontent.com/ros-navigation/navigation2/5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5/nav2_bt_navigator/behavior_trees/navigate_to_pose_w_replanning_and_recovery.xml",
+      "accessed_date_local": "2026-11-29",
+      "reading_scope": "complete fetched primary-source file",
+      "relevance_and_limit": "Context-dependent recovery and finite retries; never blindly clear observed obstacles or reverse into unknown water.",
+      "original_fetched_sha256_utf8": "269d9c0337c3cc3f29a3ec59f3d46fca92cb181e350ae10323b1640f39f06b04",
+      "local_note": "nav2_recovery.txt",
+      "local_note_sha256_utf8": "ef20ca88e5b57ad90d20cf940b7e3b0f6246e9b977e684ba8341e2d0c15f05a3"
+    }
+  ],
+  "lookup_failures_excluded": [
+    "VLFM legacy GitHub Pages URL returned 404; used paper and official repository instead.",
+    "Nav2 previous documentation URL moved; used pinned official source instead.",
+    "Guessed ESC repository URL returned 404; no ESC code claim.",
+    "Web search tool returned no source records; direct primary source retrieval was used."
+  ],
+  "scope": "Focused related-work reading for a local roadmap, not a systematic survey or a claim of state-of-the-art novelty.",
+  "archive_policy": "Repository contains our paraphrased reading notes, source URLs and original retrieval hashes, not copies of complete third-party papers or code."
+}

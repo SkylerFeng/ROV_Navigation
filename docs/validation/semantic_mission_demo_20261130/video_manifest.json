@@ -1,0 +1,31 @@
+{
+  "source_run": "/home/ache/Coding/rov_navigation/logs/semantic_mission_demo_20261130/take01",
+  "audit": "/home/ache/Coding/rov_navigation/logs/semantic_mission_demo_20261130/take01_audit/audit.json",
+  "output_resolution": [
+    1920,
+    1080
+  ],
+  "encoded_fps": 15,
+  "nominal_capture_hz": 5,
+  "frame_interpolation": false,
+  "source_sim_time_range_s": [
+    0.23333334550261497,
+    157.2333415336907
+  ],
+  "source_recorded_frames": 786,
+  "missing_source_frames": [],
+  "overview_timestamps": "Asynchronous viewport capture request times; sensor timestamps separately displayed.",
+  "presentation_changes": "Overview gamma 0.62 and offline truth labels only; detector images unmodified apart from box/text overlay.",
+  "videos": [
+    {
+      "file": "mission_demo_1x_1080p.mp4",
+      "speed_relative_to_sim_time": 1,
+      "bytes": 8776165
+    },
+    {
+      "file": "mission_demo_2x_1080p.mp4",
+      "speed_relative_to_sim_time": 2,
+      "bytes": 5524173
+    }
+  ]
+}

@@ -31,12 +31,5 @@ class AuditTests(unittest.TestCase):
                 self.assertEqual(audit['target']['id'],target_id)
                 self.assertAlmostEqual(audit['final_target_surface_distance_xy_m'],.8)
                 self.assertAlmostEqual(audit['target_surface_error_median_m'],0.)
-                # Estimated path claims success, independent physics pose is too far.
-                (root/'effective_config.json').write_text(json.dumps({'estimated_localization':True}))
-                (root/'sim/run.json').write_text(json.dumps({'samples':[[1,*world([0,half+3.,0])],[2,*world([0,half+3.,0])]]}))
-                with patch('builtins.print'):estimated=analyze(root,root/'estimated_analysis')
-                self.assertFalse(estimated['offline_verified'])
-                self.assertAlmostEqual(estimated['final_target_surface_distance_xy_m'],3.)
-                self.assertEqual(estimated['trajectory_source'],'simulator_truth_offline')
 
 if __name__=='__main__':unittest.main()

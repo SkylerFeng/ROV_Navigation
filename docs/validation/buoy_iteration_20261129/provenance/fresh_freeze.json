@@ -1,0 +1,51 @@
+{
+  "frozen_at_utc": "2026-11-29T07:59:36.769253+00:00",
+  "seed": 291231,
+  "layouts": 6,
+  "lamp_levels": [
+    0,
+    250,
+    1500,
+    10000
+  ],
+  "models": [
+    {
+      "name": "project_yolo11n",
+      "kind": "onnx",
+      "weights": "artifacts/detectors/hardening_20261116/best.onnx"
+    },
+    {
+      "name": "world_pretrained",
+      "kind": "world",
+      "weights": "logs/buoy_models/yolov8s-worldv2.pt",
+      "prompts": [
+        "buoy",
+        "pipe",
+        "box",
+        "bottle"
+      ]
+    },
+    {
+      "name": "world_replay",
+      "kind": "world",
+      "weights": "logs/buoy_iteration_20261129/world_replay/weights/best.pt",
+      "prompts": [
+        "pipe",
+        "box",
+        "buoy",
+        "bottle"
+      ]
+    }
+  ],
+  "thresholds": {
+    "project_yolo11n": 0.6,
+    "world_pretrained": 0.05,
+    "world_replay": 0.6
+  },
+  "weight_sha256": {
+    "artifacts/detectors/hardening_20261116/best.onnx": "9538df1b1f64d4ea8e760878aef6adbaaf4bf0f0c7a2c06bdb0db74a22b597b0",
+    "logs/buoy_models/yolov8s-worldv2.pt": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
+    "logs/buoy_iteration_20261129/world_replay/weights/best.pt": "520b8fcf58728c8577894adffbf3ba6e8d2b77d5272fa12953f78bef13810ddc"
+  },
+  "policy": "No further model or threshold changes using the fresh holdout results."
+}

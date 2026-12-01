@@ -17,6 +17,7 @@ def snapshot(node):
     return {'sim_time':node.now(),'policy':node.args.policy,'instruction':node.cfg['instruction'],
             'vision':getattr(node,'vision_metadata',None),
             'agent':node.agent.summary() if getattr(node,'agent',None) else None,
+            'mission':node.mission.summary() if getattr(node,'mission',None) else None,
             'state':node.mode,'reason':node.last_result,'planner_state':node.planner_state,
             'position':position,'yaw':yaw,'active':node.active,'decision':node.debug_decision,
             'objects':node.memory.observe(node.now()),'path':node.path[-2000:],

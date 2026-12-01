@@ -1,0 +1,10 @@
+Title: Nav2 Rotation Shim Controller
+Source: https://raw.githubusercontent.com/ros-navigation/navigation2/5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5/nav2_rotation_shim_controller/README.md
+Accessed: 2026-11-29
+Reading scope: complete fetched primary-source file
+
+Research note (our paraphrase):
+Inspect rotation lookahead/footprint checks and controller handoff; adapt to current/inertia rather than copy thresholds.
+
+The complete fetched source remains in local logs/navigation_research_plan_20261129/.
+Original fetched UTF-8 SHA256: b49faf604de13ae135e0c7a008d713a9af4a80c043442b6bcb713741dd04c876

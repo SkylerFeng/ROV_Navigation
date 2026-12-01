@@ -1,0 +1,10 @@
+Title: Nav2 Collision Monitor
+Source: https://raw.githubusercontent.com/ros-navigation/navigation2/5de31cd03c388cd0eb8bbd6937fc531ff5aa08a5/nav2_collision_monitor/README.md
+Accessed: 2026-11-29
+Reading scope: complete fetched primary-source file
+
+Research note (our paraphrase):
+Sensor-driven monitor independent of planner; software monitor has no hard real-time safety certification.
+
+The complete fetched source remains in local logs/navigation_research_plan_20261129/.
+Original fetched UTF-8 SHA256: d67976118c99ce37ebfba94e4d3b276eecc0b2f9365a25839528b880d9bcdad9

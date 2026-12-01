@@ -1,0 +1,218 @@
+[
+  {
+    "id": "rtab_web",
+    "url": "https://introlab.github.io/rtabmap/",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/rtab_web.txt",
+    "sha256_fetched_bytes": "f486d4889f09622b15c3a7476b8bb1cabebecb812f35504e1ce2ec60038585eb",
+    "reading_scope": "Read official overview and publication list. JFR2019 DOI verified via Crossref; full paper PDF unavailable here, no paper performance claims."
+  },
+  {
+    "id": "rtab_ros_tree",
+    "url": "https://api.github.com/repos/introlab/rtabmap_ros/git/trees/ros2?recursive=1",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/rtab_ros_api.txt",
+    "sha256_fetched_bytes": "cbf5518a387871133275a5d1499b76d543228ad41abac813ee3647160f2dd210",
+    "reading_scope": "Recursive tree; commit c7b5cf63bfe055e3583cfb0904e2746c3232007d."
+  },
+  {
+    "id": "rtab_core_tree",
+    "url": "https://api.github.com/repos/introlab/rtabmap/git/trees/master?recursive=1",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/rtab_core_api.txt",
+    "sha256_fetched_bytes": "949c24f2378f107acee15fcb978b086948d0b9d2d3c5bae9904fcac8fdd07935",
+    "reading_scope": "Recursive tree; commit 239e8469223b06b226ea625dc187860a51d75257."
+  },
+  {
+    "id": "rtab_ros_readme",
+    "url": "https://github.com/introlab/rtabmap_ros/tree/ros2",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/rtab_readme.txt",
+    "sha256_fetched_bytes": "99df63272fa3cf65d1db1f4d435b73a6614ac2b45c64f6e3403d220e0302dd37",
+    "reading_scope": "Read ROS2 support, minimum Humble requirement and node roles; no build."
+  },
+  {
+    "id": "rtab_localization",
+    "url": "https://github.com/introlab/rtabmap_ros/blob/c7b5cf63bfe055e3583cfb0904e2746c3232007d/rtabmap_slam/doc/rtabmap.md",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/rtab_slam_pinned.txt",
+    "sha256_fetched_bytes": "3a7c1848d172a61e78f9c98a48faea7e244a996ac0869863a017c687344e9dbc",
+    "reading_scope": "Read localization, initialization, scan input, map/odom and IMU orientation-only constraints."
+  },
+  {
+    "id": "rtab_odometry",
+    "url": "https://github.com/introlab/rtabmap_ros/blob/c7b5cf63bfe055e3583cfb0904e2746c3232007d/rtabmap_odom/README.md",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/rtab_odom_pinned.txt",
+    "sha256_fetched_bytes": "664468707cfdd0d64d6a35628def58b864e54d2291bc936f112ca665d74355a4",
+    "reading_scope": "Read odometry modality, loss/reset and external guess descriptions. Ground-wheel assumptions not transferred to underwater ROV."
+  },
+  {
+    "id": "rtab_rgbd",
+    "url": "https://github.com/introlab/rtabmap_ros/blob/c7b5cf63bfe055e3583cfb0904e2746c3232007d/rtabmap_odom/doc/rgbd_odometry.md",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/rtab_rgbd_pinned.txt",
+    "sha256_fetched_bytes": "e1d4b81f4638f4efe428fd30309d5b3c5ea417cec8d5ce05a5ada9ffa9db5af1",
+    "reading_scope": "Read RGBD input and IMU role; no underwater validity experiment."
+  },
+  {
+    "id": "rtab_icp",
+    "url": "https://github.com/introlab/rtabmap_ros/blob/ros2/rtabmap_odom/doc/icp_odometry.md",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/rtab_icp.txt",
+    "sha256_fetched_bytes": "f59f3235853b5c0cc4eb2a075946bc513e5c66e1b1745dade2d0b6afde95d3f9",
+    "reading_scope": "Read geometry degeneracy, deskewing and ICP rejection documentation, no reproduction."
+  },
+  {
+    "id": "rtab_parameters",
+    "url": "https://github.com/introlab/rtabmap/blob/239e8469223b06b226ea625dc187860a51d75257/corelib/include/rtabmap/core/Parameters.h",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/rtab_params.txt",
+    "sha256_fetched_bytes": "43389c8abe0a490f66653b68761b306fb15c89ea93f3e3b4b84cebc9c67a1ebe",
+    "reading_scope": "Targeted reading of map-localization, scan, registration and odometry parameters."
+  },
+  {
+    "id": "rtab_icp_source",
+    "url": "https://github.com/introlab/rtabmap/blob/239e8469223b06b226ea625dc187860a51d75257/corelib/src/RegistrationIcp.cpp",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/rtab_reg_icp.txt",
+    "sha256_fetched_bytes": "d30c8470af3a9db42dd0f6ca4c69d41ef35fb9a8bd53faef78a5084557c67187",
+    "reading_scope": "Targeted reading of registration guess, point-to-plane and geometry complexity code only; not complete audit."
+  },
+  {
+    "id": "orb_tree",
+    "url": "https://api.github.com/repos/UZ-SLAMLab/ORB_SLAM3/git/trees/master?recursive=1",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/orb_api.txt",
+    "sha256_fetched_bytes": "8e6838e966822b4c7e6c5fb73af6a91d964dc2968526c83ee5f26c01c3550049",
+    "reading_scope": "Recursive tree; commit 4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4."
+  },
+  {
+    "id": "orb_readme",
+    "url": "https://github.com/UZ-SLAMLab/ORB_SLAM3",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/orb_readme.txt",
+    "sha256_fetched_bytes": "b6dc671f967dd52e7e6ebcd6f4072692c93b0ab570aa9a9bcb6e4917cd4707f4",
+    "reading_scope": "Read official supported modalities, publications and ROS examples. Original paper not reread this turn."
+  },
+  {
+    "id": "orb_system_header",
+    "url": "https://github.com/UZ-SLAMLab/ORB_SLAM3/blob/4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4/include/System.h",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/orb_system.txt",
+    "sha256_fetched_bytes": "1e353f2c511ffa85ee26ec48c7a6e733754bf5ecef47c9f7f83f70be3db7f310",
+    "reading_scope": "Checked IMU_RGBD enum and TrackRGBD signature."
+  },
+  {
+    "id": "orb_system_source",
+    "url": "https://github.com/UZ-SLAMLab/ORB_SLAM3/blob/4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4/src/System.cc",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/orb_track_rgbd.txt",
+    "sha256_fetched_bytes": "935dd45007a75d6750bb8c3b5c41f4edb91b7ef0b0944f655d4348955bbd168a",
+    "reading_scope": "Targeted reading of RGBD-Inertial branch and IMU input handling."
+  },
+  {
+    "id": "orb_tracking",
+    "url": "https://github.com/UZ-SLAMLab/ORB_SLAM3/blob/4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4/src/Tracking.cc",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/orb_tracking.txt",
+    "sha256_fetched_bytes": "3a3654bcc675f859cce1f2fb28ab32a129e8d734d0ac3d55417ff8b47a013264",
+    "reading_scope": "Targeted modality and IMU-preintegration branch inspection only."
+  },
+  {
+    "id": "orb_rgbdi_example",
+    "url": "https://github.com/UZ-SLAMLab/ORB_SLAM3/blob/4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4/Examples/RGB-D-Inertial/rgbd_inertial_realsense_D435i.cc",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/orb_rgbdi_example.txt",
+    "sha256_fetched_bytes": "aad52bec6c07eca9f84dd07c4d1836add26095a94ef47a0ce3a1c2381bd7156f",
+    "reading_scope": "Verified real official RGBD+IMU example, not a promise it works underwater or on ROS2 unmodified."
+  },
+  {
+    "id": "sonar_slam_readme",
+    "url": "https://github.com/jake3991/sonar-SLAM/blob/2143ae0675a74f4a279aea42af44d886c8e4e000/README.md",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/sonar_single_readme_pinned.txt",
+    "sha256_fetched_bytes": "fdc503e8f2b728a69ed886691b15630a6410411ac33b708ae6736034b28c1718",
+    "reading_scope": "Read imaging-sonar ICP, iSAM2, fixed-depth3DoF and DVL+IMU requirements. No installation."
+  },
+  {
+    "id": "bruce_tree",
+    "url": "https://api.github.com/repos/jinkunw/bruce/git/trees/master?recursive=1",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/bruce_tree.txt",
+    "sha256_fetched_bytes": "58cbf8a38350d7c7b113fda8760961df1526a9a2882e752f327d3118abb69c5c",
+    "reading_scope": "Tree commit8059222dc79cd160ab844420b379726e7c4ee947."
+  },
+  {
+    "id": "bruce_slam",
+    "url": "https://github.com/jinkunw/bruce/blob/8059222dc79cd160ab844420b379726e7c4ee947/bruce_slam/src/bruce_slam/slam.py",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/bruce_slam.txt",
+    "sha256_fetched_bytes": "8e7b132858392f68888f33f8dc1301b220685cec8d2c087ac409b93093d4a8e8",
+    "reading_scope": "Targeted ICP, Pose2, sequential/nonsequential registration and graph factor inspection."
+  },
+  {
+    "id": "bruce_localization",
+    "url": "https://github.com/jinkunw/bruce/blob/8059222dc79cd160ab844420b379726e7c4ee947/bruce_slam/scripts/localization_node.py",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/bruce_loc_node.txt",
+    "sha256_fetched_bytes": "7fdbd6caefe740e13eec9101cf0420c65112f4bcfc5befc76fc21cee85a0dfc3",
+    "reading_scope": "Read IMU/DVL-driven dead reckoning input; no DVL availability assumed for user."
+  },
+  {
+    "id": "bruce_sonar",
+    "url": "https://github.com/jinkunw/bruce/blob/8059222dc79cd160ab844420b379726e7c4ee947/bruce_slam/src/bruce_slam/sonar.py",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/bruce_sonar.txt",
+    "sha256_fetched_bytes": "c61cd2cb18e113549975dd3bdd6b5998d30128fd63ed161a204dffa5c80007a5",
+    "reading_scope": "Targeted Oculus model and elevation-aperture metadata inspection."
+  },
+  {
+    "id": "russo_paper",
+    "url": "https://arxiv.org/pdf/2503.01434v1",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/russo_paper.pdf",
+    "sha256_fetched_bytes": "ecd983d3f87c0b9f7de69dea5d12b60c202ef89b6f6711dbd37a0c539726b758",
+    "reading_scope": "Read abstract, sonar observation/elevation-loss model, sonar+IMU method, pool setup and experiment tableII. No implementation/reproduction."
+  },
+  {
+    "id": "russo_repo",
+    "url": "https://api.github.com/repos/CLASS-Lab/RUSSO/git/trees/main?recursive=1",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/russo_tree.txt",
+    "sha256_fetched_bytes": "c476c7ca4e4ad09fa0a6bebb9fa6864bab105f7b5910ebd9f2ff3f57841fbefe",
+    "reading_scope": "Tree SHA1513356eac76985a4d5c2c612ac9b1c2937ca6ee contains only README."
+  },
+  {
+    "id": "russo_readme",
+    "url": "https://github.com/CLASS-Lab/RUSSO/blob/1513356eac76985a4d5c2c612ac9b1c2937ca6ee/README.md",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/russo_code_latest.txt",
+    "sha256_fetched_bytes": "287938cdff729bc09b2940cb011bc1903f17dbcaa9d6cdc4a1c8cd4bcaf20f55",
+    "reading_scope": "Read coming-soon notice; no algorithm source found in this official tree."
+  },
+  {
+    "id": "small_gicp",
+    "url": "https://github.com/koide3/small_gicp",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/small_gicp.txt",
+    "sha256_fetched_bytes": "aa812fee69b528ddd51668ae6fa2d82fe4e70c4cd9fd907bf17b2dd2f0e81c6e",
+    "reading_scope": "Read README features, registration API and resultH/inliers. Registration library, not complete SLAM."
+  },
+  {
+    "id": "ping_example",
+    "url": "https://bluerobotics.com/store/sonars/echosounders/ping-sonar-r2-rp/",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/bluerobotics_ping.txt",
+    "sha256_fetched_bytes": "670e23431f90c9a186c89df7780594e8eb5da7601872a0438d943d76a4c1eb4a",
+    "reading_scope": "Read manufacturer single-beam measurement explanation; illustrative only, not user hardware identification."
+  },
+  {
+    "id": "ping360_example",
+    "url": "https://bluerobotics.com/store/sonars/imaging-sonars/ping360-sonar-r1-rp/",
+    "accessed_date_local": "2026-12-01",
+    "raw_file": "logs/hardware_localization_research_20261201/bluerobotics_ping360.txt",
+    "sha256_fetched_bytes": "c8dccf0572098fcc43d32866b825cfad3422e0e7bf10bafcae2ec85cc6719c97",
+    "reading_scope": "Read mechanical scanning, beam widths and scan timing; illustrative only, not user hardware specifications."
+  }
+]

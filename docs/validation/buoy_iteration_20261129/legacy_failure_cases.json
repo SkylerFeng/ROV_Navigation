@@ -1,0 +1,493 @@
+[
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout030_view01.png",
+    "object": {
+      "id": "0",
+      "category": "pipe",
+      "bbox": [
+        196.99967999999998,
+        161.99999999999997,
+        224.0,
+        186.99984
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "pipe",
+      "score": 0.9397836923599243,
+      "bbox": [
+        190.46774291992188,
+        164.00637817382812,
+        250.39022827148438,
+        220.78134155273438
+      ]
+    },
+    "candidate_best_iou": 0.17962452863353812
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout030_view01.png",
+    "object": {
+      "id": "2",
+      "category": "box",
+      "bbox": [
+        152.00032,
+        200.00016000000002,
+        195.0,
+        209.00016
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "box",
+      "score": 0.9263759851455688,
+      "bbox": [
+        116.51065826416016,
+        145.9716796875,
+        196.72653198242188,
+        204.0914306640625
+      ]
+    },
+    "candidate_best_iou": 0.03610016315143408
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout030_view04.png",
+    "object": {
+      "id": "1",
+      "category": "pipe",
+      "bbox": [
+        73.00032,
+        157.99985999999998,
+        90.0,
+        217.99997999999997
+      ]
+    },
+    "original_detected_at_06": true,
+    "candidate_best": {
+      "category": "pipe",
+      "score": 0.5358126759529114,
+      "bbox": [
+        71.9124755859375,
+        158.5948486328125,
+        110.70677185058594,
+        216.4117431640625
+      ]
+    },
+    "candidate_best_iou": 0.4310676650441507
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout030_view06.png",
+    "object": {
+      "id": "0",
+      "category": "pipe",
+      "bbox": [
+        211.0,
+        129.99996000000002,
+        305.0,
+        168.00012
+      ]
+    },
+    "original_detected_at_06": true,
+    "candidate_best": {
+      "category": "pipe",
+      "score": 0.2935003936290741,
+      "bbox": [
+        209.79783630371094,
+        130.70703125,
+        305.05810546875,
+        168.300048828125
+      ]
+    },
+    "candidate_best_iou": 0.9610604544922828
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout030_view06.png",
+    "object": {
+      "id": "2",
+      "category": "box",
+      "bbox": [
+        306.00032000000004,
+        140.99993999999998,
+        313.0,
+        179.99982
+      ]
+    },
+    "original_detected_at_06": true,
+    "candidate_best": {
+      "category": "box",
+      "score": 0.42763012647628784,
+      "bbox": [
+        306.43798828125,
+        141.06439208984375,
+        313.92315673828125,
+        180.50836181640625
+      ]
+    },
+    "candidate_best_iou": 0.8169643380138054
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout030_view07.png",
+    "object": {
+      "id": "3",
+      "category": "box",
+      "bbox": [
+        322.0,
+        196.99992,
+        353.00032,
+        203.99976
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "box",
+      "score": 0.9534780979156494,
+      "bbox": [
+        352.4230651855469,
+        165.09719848632812,
+        451.1126403808594,
+        249.95761108398438
+      ]
+    },
+    "candidate_best_iou": 0.00047051559811983173
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout031_view00.png",
+    "object": {
+      "id": "2",
+      "category": "box",
+      "bbox": [
+        586.0,
+        158.00003999999998,
+        638.99968,
+        167.00004
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": null,
+    "candidate_best_iou": 0
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout031_view02.png",
+    "object": {
+      "id": "0",
+      "category": "pipe",
+      "bbox": [
+        0.0003199999999997649,
+        154.99998000000002,
+        7.0,
+        194.99994
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "pipe",
+      "score": 0.36794179677963257,
+      "bbox": [
+        0.018342018127441406,
+        155.1883544921875,
+        6.654144287109375,
+        197.4346923828125
+      ]
+    },
+    "candidate_best_iou": 0.8920737724509397
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout032_view00.png",
+    "object": {
+      "id": "3",
+      "category": "box",
+      "bbox": [
+        157.0,
+        189.00018,
+        170.00032000000002,
+        201.00006000000002
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "box",
+      "score": 0.9348549842834473,
+      "bbox": [
+        0.18233871459960938,
+        125.19189453125,
+        38.3187255859375,
+        244.426513671875
+      ]
+    },
+    "candidate_best_iou": 0.0
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout032_view04.png",
+    "object": {
+      "id": "2",
+      "category": "box",
+      "bbox": [
+        0.0,
+        155.00016000000002,
+        28.999679999999998,
+        226.00008000000003
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "box",
+      "score": 0.9027408361434937,
+      "bbox": [
+        0.0,
+        196.7386474609375,
+        29.319625854492188,
+        226.8427734375
+      ]
+    },
+    "candidate_best_iou": 0.4054248172375163
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout032_view06.png",
+    "object": {
+      "id": "1",
+      "category": "box",
+      "bbox": [
+        386.0,
+        142.00001999999998,
+        426.99968000000007,
+        189.9999
+      ]
+    },
+    "original_detected_at_06": true,
+    "candidate_best": {
+      "category": "box",
+      "score": 0.5743106007575989,
+      "bbox": [
+        385.4306945800781,
+        142.59710693359375,
+        421.3003845214844,
+        190.47430419921875
+      ]
+    },
+    "candidate_best_iou": 0.8316853194149268
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout033_view00.png",
+    "object": {
+      "id": "3",
+      "category": "box",
+      "bbox": [
+        466.99999999999994,
+        158.99975999999998,
+        517.99968,
+        178.99992
+      ]
+    },
+    "original_detected_at_06": true,
+    "candidate_best": {
+      "category": "box",
+      "score": 0.6624670624732971,
+      "bbox": [
+        465.01922607421875,
+        157.91180419921875,
+        519.6831665039062,
+        201.69854736328125
+      ]
+    },
+    "candidate_best_iou": 0.426144946711121
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout033_view08.png",
+    "object": {
+      "id": "3",
+      "category": "box",
+      "bbox": [
+        552.0,
+        163.00008,
+        632.99968,
+        199.00008
+      ]
+    },
+    "original_detected_at_06": true,
+    "candidate_best": {
+      "category": "box",
+      "score": 0.9331989288330078,
+      "bbox": [
+        271.76214599609375,
+        176.763916015625,
+        338.06951904296875,
+        235.0753173828125
+      ]
+    },
+    "candidate_best_iou": 0.0
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout035_view00.png",
+    "object": {
+      "id": "2",
+      "category": "box",
+      "bbox": [
+        269.0,
+        145.99998,
+        306.00032,
+        206.00010000000003
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "box",
+      "score": 0.9425373673439026,
+      "bbox": [
+        331.6744079589844,
+        123.9022216796875,
+        416.7324523925781,
+        211.7613525390625
+      ]
+    },
+    "candidate_best_iou": 0.0
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout035_view04.png",
+    "object": {
+      "id": "0",
+      "category": "pipe",
+      "bbox": [
+        399.0,
+        163.00008,
+        456.99999999999994,
+        196.99992
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "pipe",
+      "score": 0.8641307353973389,
+      "bbox": [
+        377.34503173828125,
+        163.74658203125,
+        461.21112060546875,
+        202.882080078125
+      ]
+    },
+    "candidate_best_iou": 0.5799817776683726
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout035_view04.png",
+    "object": {
+      "id": "2",
+      "category": "box",
+      "bbox": [
+        459.00000000000006,
+        160.00001999999998,
+        505.0,
+        201.00005999999996
+      ]
+    },
+    "original_detected_at_06": true,
+    "candidate_best": {
+      "category": "box",
+      "score": 0.4117591083049774,
+      "bbox": [
+        456.8205261230469,
+        158.939697265625,
+        508.1560974121094,
+        201.781494140625
+      ]
+    },
+    "candidate_best_iou": 0.8575432541184843
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout035_view06.png",
+    "object": {
+      "id": "0",
+      "category": "pipe",
+      "bbox": [
+        258.00032,
+        120.00006,
+        369.0,
+        187.00001999999998
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "pipe",
+      "score": 0.4914916157722473,
+      "bbox": [
+        277.8541259765625,
+        119.1741943359375,
+        369.7647705078125,
+        187.737548828125
+      ]
+    },
+    "candidate_best_iou": 0.8001631134583924
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout035_view08.png",
+    "object": {
+      "id": "0",
+      "category": "pipe",
+      "bbox": [
+        363.99968,
+        147.99978,
+        461.99968,
+        189.9999
+      ]
+    },
+    "original_detected_at_06": true,
+    "candidate_best": {
+      "category": "pipe",
+      "score": 0.8807699680328369,
+      "bbox": [
+        359.6549987792969,
+        148.36801147460938,
+        448.1778869628906,
+        200.54330444335938
+      ]
+    },
+    "candidate_best_iou": 0.6700476496902128
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout035_view09.png",
+    "object": {
+      "id": "0",
+      "category": "pipe",
+      "bbox": [
+        226.00032000000002,
+        158.99994,
+        240.00032000000002,
+        172.99998
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "pipe",
+      "score": 0.3964437246322632,
+      "bbox": [
+        187.29998779296875,
+        162.83621215820312,
+        266.1824951171875,
+        200.62973022460938
+      ]
+    },
+    "candidate_best_iou": 0.04688462822343947
+  },
+  {
+    "path": "logs/semantic_dataset_lit/images/test/layout035_view09.png",
+    "object": {
+      "id": "1",
+      "category": "pipe",
+      "bbox": [
+        188.0,
+        163.99979999999996,
+        288.0,
+        200.99988
+      ]
+    },
+    "original_detected_at_06": false,
+    "candidate_best": {
+      "category": "pipe",
+      "score": 0.3964437246322632,
+      "bbox": [
+        187.29998779296875,
+        162.83621215820312,
+        266.1824951171875,
+        200.62973022460938
+      ]
+    },
+    "candidate_best_iou": 0.7501944360925907
+  }
+]

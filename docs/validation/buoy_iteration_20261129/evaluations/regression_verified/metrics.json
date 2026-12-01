@@ -1,0 +1,130 @@
+[
+  {
+    "model": "project_yolo11n",
+    "images": 72,
+    "confidence": 0.25,
+    "tp": 181,
+    "fp": 15,
+    "fn": 12,
+    "ground_truth": 193,
+    "buoy_false_predictions": 0,
+    "per_class": {
+      "pipe": {
+        "tp": 94,
+        "fp": 9,
+        "fn": 6
+      },
+      "box": {
+        "tp": 87,
+        "fp": 6,
+        "fn": 6
+      },
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "model": "project_yolo11n",
+    "images": 72,
+    "confidence": 0.6,
+    "tp": 178,
+    "fp": 2,
+    "fn": 15,
+    "ground_truth": 193,
+    "buoy_false_predictions": 0,
+    "per_class": {
+      "pipe": {
+        "tp": 91,
+        "fp": 1,
+        "fn": 9
+      },
+      "box": {
+        "tp": 87,
+        "fp": 1,
+        "fn": 6
+      },
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "model": "world_replay",
+    "images": 72,
+    "confidence": 0.25,
+    "tp": 180,
+    "fp": 9,
+    "fn": 13,
+    "ground_truth": 193,
+    "buoy_false_predictions": 0,
+    "per_class": {
+      "pipe": {
+        "tp": 95,
+        "fp": 5,
+        "fn": 5
+      },
+      "box": {
+        "tp": 85,
+        "fp": 4,
+        "fn": 8
+      },
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  },
+  {
+    "model": "world_replay",
+    "images": 72,
+    "confidence": 0.6,
+    "tp": 173,
+    "fp": 4,
+    "fn": 20,
+    "ground_truth": 193,
+    "buoy_false_predictions": 0,
+    "per_class": {
+      "pipe": {
+        "tp": 91,
+        "fp": 2,
+        "fn": 9
+      },
+      "box": {
+        "tp": 82,
+        "fp": 2,
+        "fn": 11
+      },
+      "buoy": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "bottle": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  }
+]

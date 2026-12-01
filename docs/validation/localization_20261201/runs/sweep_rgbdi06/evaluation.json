@@ -1,4 +1,0 @@
-{
-  "passed": false,
-  "reason": "invalid experiment: overlapping ROS domain 162 with another replay; discard accuracy/availability"
-}

@@ -1,0 +1,60 @@
+{
+  "index": 3,
+  "step_id": "C_east_blue_pipe",
+  "target": {
+    "id": "C_east_blue_pipe",
+    "instruction": "Find blue pipe and hold 1 m from its surface.",
+    "category": "pipe",
+    "color": "blue",
+    "surface_standoff_m": 1.0,
+    "timeout_sim_s": 540,
+    "search_region": "东侧巡检区"
+  },
+  "status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "started_s": 92.633338164,
+  "ended_s": 168.833342138,
+  "duration_s": 76.20000397400001,
+  "evidence": {
+    "object_id": "obj_005",
+    "verified": true,
+    "category": "pipe",
+    "color": "blue",
+    "surface_world": [
+      3.980755577920113,
+      -0.3945951291576773,
+      1.117482696259446
+    ],
+    "position": [
+      2.709162950515747,
+      -0.6679456830024719,
+      0.9992914795875549
+    ],
+    "distance_m": 1.3006415091624572,
+    "speed_m_s": 0.0008582322254343767,
+    "heading_error_deg": 1.8693156016930723,
+    "observation_time_s": 168.633342128,
+    "verified_at_s": 168.833342138,
+    "hold_elapsed_s": 2.0000001040000086
+  },
+  "task_id": "bd120c9cc851",
+  "task": {
+    "instruction": "Find blue pipe and hold 1 m from its surface.",
+    "category": "pipe",
+    "color": "blue",
+    "depth_m": 1.0,
+    "surface_standoff_m": 1.0,
+    "arrival_tolerance_m": 0.18,
+    "hold_seconds": 2.0,
+    "max_speed_at_completion": 0.045,
+    "max_observation_age_s": 2.0,
+    "detector_confidence": 0.45,
+    "confirmation_frames": 3,
+    "grid_resolution_m": 0.05,
+    "clearance_m": 0.4,
+    "timeout_sim_s": 540,
+    "action_timeout_sim_s": 75
+  },
+  "llm_calls": 2,
+  "frames": 369
+}

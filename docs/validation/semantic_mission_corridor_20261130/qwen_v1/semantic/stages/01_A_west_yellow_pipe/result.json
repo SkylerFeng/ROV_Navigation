@@ -1,0 +1,60 @@
+{
+  "index": 1,
+  "step_id": "A_west_yellow_pipe",
+  "target": {
+    "id": "A_west_yellow_pipe",
+    "instruction": "Find yellow pipe and hold 1 m from its surface.",
+    "category": "pipe",
+    "color": "yellow",
+    "surface_standoff_m": 1.0,
+    "timeout_sim_s": 420,
+    "search_region": "西侧巡检区"
+  },
+  "status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "started_s": 0.300000015,
+  "ended_s": 31.066668286,
+  "duration_s": 30.766668271,
+  "evidence": {
+    "object_id": "obj_002",
+    "verified": true,
+    "category": "pipe",
+    "color": "yellow",
+    "surface_world": [
+      -3.5706814456559632,
+      -1.0414536012052176,
+      1.1102370780404645
+    ],
+    "position": [
+      -4.271365642547607,
+      -0.13904479146003723,
+      0.9961121082305908
+    ],
+    "distance_m": 1.1424972663772117,
+    "speed_m_s": 0.0009016498260080708,
+    "heading_error_deg": 0.8855615673319696,
+    "observation_time_s": 31.033334951,
+    "verified_at_s": 31.066668286,
+    "hold_elapsed_s": 2.066666773999998
+  },
+  "task_id": "d15a1d3b8ffc",
+  "task": {
+    "instruction": "Find yellow pipe and hold 1 m from its surface.",
+    "category": "pipe",
+    "color": "yellow",
+    "depth_m": 1.0,
+    "surface_standoff_m": 1.0,
+    "arrival_tolerance_m": 0.18,
+    "hold_seconds": 2.0,
+    "max_speed_at_completion": 0.045,
+    "max_observation_age_s": 2.0,
+    "detector_confidence": 0.45,
+    "confirmation_frames": 3,
+    "grid_resolution_m": 0.05,
+    "clearance_m": 0.4,
+    "timeout_sim_s": 420,
+    "action_timeout_sim_s": 75
+  },
+  "llm_calls": 2,
+  "frames": 154
+}

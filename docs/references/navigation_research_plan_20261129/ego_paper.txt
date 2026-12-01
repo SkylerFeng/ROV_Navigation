@@ -1,0 +1,10 @@
+Title: EGO-Planner: An ESDF-free Gradient-based Local Planner for Quadrotors
+Source: https://arxiv.org/abs/2008.08835
+Accessed: 2026-11-29
+Reading scope: arXiv abstract only
+
+Research note (our paraphrase):
+Existing local planner; do not claim planner novelty or underwater guarantees from quadrotor results.
+
+The complete fetched source remains in local logs/navigation_research_plan_20261129/.
+Original fetched UTF-8 SHA256: 71a83cf8bbaae6a373d8a9fd9750ebfd428af286b3772ba2455a274042d2cace

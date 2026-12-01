@@ -1,0 +1,60 @@
+{
+  "index": 2,
+  "step_id": "step_02",
+  "target": {
+    "id": "step_02",
+    "instruction": "Find yellow box and hold 1 m from its surface.",
+    "category": "box",
+    "color": "yellow",
+    "surface_standoff_m": 1.0,
+    "timeout_sim_s": 420,
+    "search_region": null
+  },
+  "status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "started_s": 94.600004933,
+  "ended_s": 132.933340266,
+  "duration_s": 38.333335332999994,
+  "evidence": {
+    "object_id": "obj_001",
+    "verified": true,
+    "category": "box",
+    "color": "yellow",
+    "surface_world": [
+      0.308419406839795,
+      -0.6437655690767456,
+      1.0535848320651373
+    ],
+    "position": [
+      -0.7831405401229858,
+      -0.13541647791862488,
+      0.9993165731430054
+    ],
+    "distance_m": 1.2041270349488364,
+    "speed_m_s": 0.0005921381414058517,
+    "heading_error_deg": 3.598247981085428,
+    "observation_time_s": 132.833340261,
+    "verified_at_s": 132.933340266,
+    "hold_elapsed_s": 2.0333334399999785
+  },
+  "task_id": "944d825d85d7",
+  "task": {
+    "instruction": "Find yellow box and hold 1 m from its surface.",
+    "category": "box",
+    "color": "yellow",
+    "depth_m": 1.0,
+    "surface_standoff_m": 1.0,
+    "arrival_tolerance_m": 0.18,
+    "hold_seconds": 2.0,
+    "max_speed_at_completion": 0.045,
+    "max_observation_age_s": 2.0,
+    "detector_confidence": 0.45,
+    "confirmation_frames": 3,
+    "grid_resolution_m": 0.05,
+    "clearance_m": 0.4,
+    "timeout_sim_s": 420,
+    "action_timeout_sim_s": 75
+  },
+  "llm_calls": 2,
+  "frames": 189
+}

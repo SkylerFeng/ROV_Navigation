@@ -1,0 +1,39 @@
+{
+  "index": 2,
+  "step_id": "B_missing_blue_box",
+  "target": {
+    "id": "B_missing_blue_box",
+    "instruction": "Find blue box and hold 1 m from its surface.",
+    "category": "box",
+    "color": "blue",
+    "surface_standoff_m": 1.0,
+    "timeout_sim_s": 15,
+    "search_region": null
+  },
+  "status": "FAILED",
+  "reason": "task_timeout",
+  "started_s": 21.200001105,
+  "ended_s": 36.233335223,
+  "duration_s": 15.033334117999999,
+  "evidence": {},
+  "task_id": "f27defa0e98a",
+  "task": {
+    "instruction": "Find blue box and hold 1 m from its surface.",
+    "category": "box",
+    "color": "blue",
+    "depth_m": 1.0,
+    "surface_standoff_m": 1.0,
+    "arrival_tolerance_m": 0.18,
+    "hold_seconds": 2.0,
+    "max_speed_at_completion": 0.045,
+    "max_observation_age_s": 2.0,
+    "detector_confidence": 0.45,
+    "confirmation_frames": 3,
+    "grid_resolution_m": 0.05,
+    "clearance_m": 0.4,
+    "timeout_sim_s": 15,
+    "action_timeout_sim_s": 75
+  },
+  "llm_calls": 0,
+  "frames": 76
+}

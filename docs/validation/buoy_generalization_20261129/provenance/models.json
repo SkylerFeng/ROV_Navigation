@@ -1,0 +1,34 @@
+[
+  {
+    "name": "project_yolo11n",
+    "kind": "onnx",
+    "weights": "artifacts/detectors/hardening_20261116/best.onnx"
+  },
+  {
+    "name": "adapted_yolo11n",
+    "kind": "yolo",
+    "weights": "logs/buoy_iteration_20261129/yolo11/weights/best.pt"
+  },
+  {
+    "name": "world_pretrained",
+    "kind": "world",
+    "weights": "logs/buoy_models/yolov8s-worldv2.pt",
+    "prompts": [
+      "buoy",
+      "pipe",
+      "box",
+      "bottle"
+    ]
+  },
+  {
+    "name": "world_replay",
+    "kind": "world",
+    "weights": "artifacts/detectors/buoy_world_20261129/best.pt",
+    "prompts": [
+      "pipe",
+      "box",
+      "buoy",
+      "bottle"
+    ]
+  }
+]

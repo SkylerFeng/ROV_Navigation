@@ -1,0 +1,7 @@
+two_targets accepted True
+negation accepted True
+undefined_AB clarify True
+unordered ValueError False
+unsupported_depth unsupported True
+missing_color clarify True
+unsafe_distance unsupported True

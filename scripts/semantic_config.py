@@ -56,6 +56,10 @@ def load_task(path=None):
     base = read_object(CONFIG / 'task.json')
     exact_keys(base,TASK_KEYS,'task')
     value = merge_known(base, read_object(path), 'task') if path else base
+    return validate_task(value)
+
+def validate_task(value):
+    exact_keys(value,TASK_KEYS,'task')
     for key in ('instruction', 'category', 'color'):
         if not isinstance(value[key], str) or not value[key].strip():
             raise ValueError(f'task.{key}: expected nonempty text')

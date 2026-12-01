@@ -1,0 +1,217 @@
+{
+  "phase": "FAILED",
+  "coarse_region_xyxy": null,
+  "region_name": null,
+  "effective_region_xyxy": null,
+  "alternative_region_index": -1,
+  "search_elapsed_s": 0.0,
+  "search_expansion": 0,
+  "search_events": [],
+  "visited_viewpoints": [
+    "frontier_80_96",
+    "frontier_160_40",
+    "frontier_200_80",
+    "frontier_216_80",
+    "frontier_232_88",
+    "frontier_256_88"
+  ],
+  "viewpoint_attempts": {
+    "frontier_80_96": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_176_96": {
+      "attempts": 1,
+      "failures": 1,
+      "visited": false,
+      "last_failure_s": 264.700013805
+    },
+    "frontier_160_40": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_200_80": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_216_80": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_232_88": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_256_88": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_264_104": {
+      "attempts": 1,
+      "failures": 1,
+      "visited": false,
+      "last_failure_s": 512.600026734
+    }
+  },
+  "region_evidence": null,
+  "recent_results": [
+    {
+      "tool_id": 6,
+      "action": "explore",
+      "candidate_id": "frontier_176_96",
+      "object_id": null,
+      "started_s": 189.700009893,
+      "observation_id": 24,
+      "status": "TIMEOUT",
+      "reason": "action_timeout",
+      "ended_s": 264.700013805,
+      "duration_s": 75.00000391200004
+    },
+    {
+      "tool_id": 7,
+      "action": "explore",
+      "candidate_id": "frontier_160_40",
+      "object_id": null,
+      "started_s": 266.100013878,
+      "observation_id": 26,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 280.100014608,
+      "duration_s": 14.000000729999954
+    },
+    {
+      "tool_id": 8,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 281.10001466,
+      "observation_id": 28,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 302.00001575,
+      "duration_s": 20.90000108999999
+    },
+    {
+      "tool_id": 9,
+      "action": "explore",
+      "candidate_id": "frontier_200_80",
+      "object_id": null,
+      "started_s": 303.300015818,
+      "observation_id": 30,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 341.900017831,
+      "duration_s": 38.600002012999994
+    },
+    {
+      "tool_id": 10,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 342.900017883,
+      "observation_id": 32,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 363.200018942,
+      "duration_s": 20.30000105900001
+    },
+    {
+      "tool_id": 11,
+      "action": "explore",
+      "candidate_id": "frontier_216_80",
+      "object_id": null,
+      "started_s": 364.300018999,
+      "observation_id": 34,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 390.800020381,
+      "duration_s": 26.50000138200005
+    },
+    {
+      "tool_id": 12,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 391.900020439,
+      "observation_id": 36,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 410.300021398,
+      "duration_s": 18.40000095900001
+    },
+    {
+      "tool_id": 13,
+      "action": "explore",
+      "candidate_id": "frontier_232_88",
+      "object_id": null,
+      "started_s": 411.900021482,
+      "observation_id": 38,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 435.500022713,
+      "duration_s": 23.60000123100002
+    },
+    {
+      "tool_id": 14,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 436.700022775,
+      "observation_id": 40,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 456.200023792,
+      "duration_s": 19.500001017000045
+    },
+    {
+      "tool_id": 15,
+      "action": "explore",
+      "candidate_id": "frontier_256_88",
+      "object_id": null,
+      "started_s": 457.70002387,
+      "observation_id": 42,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 486.300025362,
+      "duration_s": 28.60000149199999
+    },
+    {
+      "tool_id": 16,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 487.900025445,
+      "observation_id": 44,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 508.900026541,
+      "duration_s": 21.000001096000005
+    },
+    {
+      "tool_id": 17,
+      "action": "explore",
+      "candidate_id": "frontier_264_104",
+      "object_id": null,
+      "started_s": 510.300026614,
+      "observation_id": 46,
+      "status": "FAILED",
+      "reason": "task_timeout",
+      "ended_s": 512.600026734,
+      "duration_s": 2.3000001200000497
+    }
+  ],
+  "consecutive_holds": 0,
+  "max_consecutive_holds": 3
+}

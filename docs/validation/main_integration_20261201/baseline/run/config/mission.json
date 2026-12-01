@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "instruction": "从西向东连续巡检：先到黄色管子，再到黄色方块，最后到蓝色管子；各在距表面一米处停稳。",
+  "timeout_sim_s": 1503,
+  "transition_hold_s": 1.0,
+  "failure_policy": "stop",
+  "steps": [
+    {
+      "id": "A_west_yellow_pipe",
+      "instruction": "Find yellow pipe and hold 1 m from its surface.",
+      "category": "pipe",
+      "color": "yellow",
+      "surface_standoff_m": 1.0,
+      "timeout_sim_s": 420,
+      "search_region": "西侧巡检区"
+    },
+    {
+      "id": "B_central_yellow_box",
+      "instruction": "Find yellow box and hold 1 m from its surface.",
+      "category": "box",
+      "color": "yellow",
+      "surface_standoff_m": 1.0,
+      "timeout_sim_s": 540,
+      "search_region": "中央巡检区"
+    },
+    {
+      "id": "C_east_blue_pipe",
+      "instruction": "Find blue pipe and hold 1 m from its surface.",
+      "category": "pipe",
+      "color": "blue",
+      "surface_standoff_m": 1.0,
+      "timeout_sim_s": 540,
+      "search_region": "东侧巡检区"
+    }
+  ]
+}

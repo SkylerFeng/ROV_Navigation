@@ -1,0 +1,98 @@
+{
+  "phase": "VERIFY",
+  "coarse_region_xyxy": null,
+  "region_name": null,
+  "effective_region_xyxy": null,
+  "alternative_region_index": -1,
+  "search_elapsed_s": 0.0,
+  "search_expansion": 0,
+  "search_events": [],
+  "visited_viewpoints": [
+    "frontier_96_96"
+  ],
+  "viewpoint_attempts": {
+    "frontier_96_96": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    }
+  },
+  "region_evidence": null,
+  "recent_results": [
+    {
+      "tool_id": 1,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 1.700000088,
+      "observation_id": 1,
+      "status": "SUCCEEDED",
+      "reason": "target_observed",
+      "ended_s": 10.633333887,
+      "duration_s": 8.933333799
+    },
+    {
+      "tool_id": 2,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "started_s": 11.70000061,
+      "observation_id": 3,
+      "status": "ABORTED",
+      "reason": "category_conflict_reobserve",
+      "ended_s": 20.600001074,
+      "duration_s": 8.900000464000001
+    },
+    {
+      "tool_id": 3,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 21.700001131,
+      "observation_id": 5,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 36.900001924,
+      "duration_s": 15.200000793000001
+    },
+    {
+      "tool_id": 4,
+      "action": "explore",
+      "candidate_id": "frontier_96_96",
+      "object_id": null,
+      "started_s": 38.100001987,
+      "observation_id": 7,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 58.10000303,
+      "duration_s": 20.000001043000005
+    },
+    {
+      "tool_id": 5,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 59.100003082,
+      "observation_id": 9,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 81.50000425,
+      "duration_s": 22.400001168000003
+    },
+    {
+      "tool_id": 6,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "started_s": 83.500004354,
+      "observation_id": 12,
+      "status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "ended_s": 91.400004766,
+      "duration_s": 7.900000411999997
+    }
+  ],
+  "consecutive_holds": 0,
+  "max_consecutive_holds": 3
+}

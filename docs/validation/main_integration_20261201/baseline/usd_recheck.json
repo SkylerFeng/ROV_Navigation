@@ -1,0 +1,54 @@
+{
+  "objects": {
+    "YellowPipe": [
+      -3.4,
+      -1.1,
+      1.12
+    ],
+    "YellowBox": [
+      0.3,
+      0.9,
+      1.05
+    ],
+    "BluePipe": [
+      4.1,
+      -0.3,
+      1.12
+    ],
+    "RedBox": [
+      -2.7,
+      1.4,
+      1.05
+    ]
+  },
+  "obstacles": {
+    "WestLowerBaffle": [
+      -1.5,
+      -0.8,
+      1.16
+    ],
+    "EastUpperBaffle": [
+      1.8,
+      1.0,
+      1.16
+    ],
+    "CentralServiceRack": [
+      -0.1,
+      -1.8,
+      1.16
+    ],
+    "EastEquipmentIsland": [
+      3.25,
+      1.45,
+      1.16
+    ]
+  },
+  "overview": {
+    "demoOverviewCenter": [
+      -0.6,
+      -0.4
+    ],
+    "demoOverviewWidth": 12.2
+  },
+  "passed": true
+}

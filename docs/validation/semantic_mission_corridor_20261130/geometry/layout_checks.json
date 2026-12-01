@@ -1,0 +1,46 @@
+{
+  "start": [
+    -5.0,
+    0.6,
+    1.0
+  ],
+  "start_safe": true,
+  "inflation_m": 0.4,
+  "targets": [
+    {
+      "id": "YellowPipe",
+      "connected_standoff_cells": 908,
+      "connected_visible_standoff_cells": 908,
+      "shortest_start_to_visible_ring_m": 0.8071067811865474
+    },
+    {
+      "id": "YellowBox",
+      "connected_standoff_cells": 689,
+      "connected_visible_standoff_cells": 689,
+      "shortest_start_to_visible_ring_m": 3.841421356237304
+    },
+    {
+      "id": "BluePipe",
+      "connected_standoff_cells": 924,
+      "connected_visible_standoff_cells": 924,
+      "shortest_start_to_visible_ring_m": 8.067766952966352
+    }
+  ],
+  "consecutive_target_separation": [
+    {
+      "from": "YellowPipe",
+      "to": "YellowBox",
+      "center_distance_m": 4.2059481689626175,
+      "conservative_gap_between_1p5m_surface_regions_m": 0.5872118796479868
+    },
+    {
+      "from": "YellowBox",
+      "to": "BluePipe",
+      "center_distance_m": 3.9849717690342548,
+      "conservative_gap_between_1p5m_surface_regions_m": 0.3662354797196241
+    }
+  ],
+  "all_targets_have_connected_visible_parking": true,
+  "all_consecutive_offline_parking_regions_disjoint": true,
+  "assumptions": "Offline known geometry; all unoccupied interior assumed observed, not runtime input; fixed height projection, not PhysX proof."
+}

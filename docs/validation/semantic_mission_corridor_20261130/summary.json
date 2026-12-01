@@ -1,0 +1,28 @@
+[
+  {
+    "run": "rule_v1",
+    "policy": "rule",
+    "runtime_status": "SUCCEEDED",
+    "completed_steps": 3,
+    "planned_steps": 3,
+    "simulation_seconds": 233.066678822,
+    "path_length_m": 10.272156358029584,
+    "llm_calls": 0,
+    "contact_pairs": 0,
+    "contact_evidence": "no_reports",
+    "offline_verified": true
+  },
+  {
+    "run": "qwen_v1",
+    "policy": "qwen",
+    "runtime_status": "SUCCEEDED",
+    "completed_steps": 3,
+    "planned_steps": 3,
+    "simulation_seconds": 168.533342123,
+    "path_length_m": 9.238855496474415,
+    "llm_calls": 6,
+    "contact_pairs": 0,
+    "contact_evidence": "no_reports",
+    "offline_verified": true
+  }
+]

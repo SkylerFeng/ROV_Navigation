@@ -1,0 +1,42 @@
+{
+  "project_yolo11n": {
+    "localized_any_class": 266,
+    "wrong_class": 266,
+    "predicted_classes_for_localized_buoys": {
+      "box": 88,
+      "pipe": 178
+    },
+    "threshold": 0.25,
+    "note": "Greedy one-to-one class-agnostic matches; diagnostic only, not semantic detection recall."
+  },
+  "world_pretrained": {
+    "localized_any_class": 0,
+    "wrong_class": 0,
+    "predicted_classes_for_localized_buoys": {},
+    "threshold": 0.25,
+    "note": "Greedy one-to-one class-agnostic matches; diagnostic only, not semantic detection recall."
+  },
+  "adapted_yolo11n": {
+    "localized_any_class": 72,
+    "wrong_class": 51,
+    "predicted_classes_for_localized_buoys": {
+      "box": 6,
+      "buoy": 21,
+      "pipe": 36,
+      "bottle": 9
+    },
+    "threshold": 0.25,
+    "note": "Greedy one-to-one class-agnostic matches; diagnostic only, not semantic detection recall."
+  },
+  "world_replay": {
+    "localized_any_class": 183,
+    "wrong_class": 155,
+    "predicted_classes_for_localized_buoys": {
+      "box": 43,
+      "buoy": 28,
+      "pipe": 112
+    },
+    "threshold": 0.25,
+    "note": "Greedy one-to-one class-agnostic matches; diagnostic only, not semantic detection recall."
+  }
+}

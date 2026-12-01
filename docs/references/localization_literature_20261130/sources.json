@@ -1,0 +1,234 @@
+[
+  {
+    "id": "openvins_paper",
+    "url": "https://pgeneva.com/downloads/papers/Geneva2020ICRA.pdf",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "194e432eda4462dfb831108c62a486ca72becc03c90dc53db81087a04e683a11",
+    "reading_scope": "Read abstract, state/EKF description, experimental design, ATE/RPE/NEES tables and conclusion; not independently reproduced.",
+    "raw_file": "logs/localization_literature_20261130/openvins_paper.pdf"
+  },
+  {
+    "id": "openvins_readme",
+    "url": "https://github.com/rpng/open_vins/blob/69488123ed9362dd44b6f28e7f4680abbff1442b/ReadMe.md",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "2553e1d5d570a391a1f8376ae4037760d84d45668d781ccf6683ccfc2a54a044",
+    "reading_scope": "Read official features, ROS2 support, evaluation and licensing.",
+    "raw_file": "logs/localization_literature_20261130/openvins_readme_pinned.txt"
+  },
+  {
+    "id": "openvins_tree",
+    "url": "https://api.github.com/repos/rpng/open_vins/git/trees/master?recursive=1",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "db68e68daa50ef081e214e3f038d6c961c87bbdd0bfa5dbfcf7e51b2b8e5909e",
+    "reading_scope": "Complete recursive tree inspected; commit 69488123ed9362dd44b6f28e7f4680abbff1442b.",
+    "raw_file": "logs/localization_literature_20261130/openvins_tree.json"
+  },
+  {
+    "id": "openvins_docker",
+    "url": "https://github.com/rpng/open_vins/blob/69488123ed9362dd44b6f28e7f4680abbff1442b/Dockerfile_ros2_22_04",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "bb851fe646eab2ae4c9e222cb28098deb448cd538d94d539efeb8df483fa45b4",
+    "reading_scope": "Checked Humble base image, no build performed.",
+    "raw_file": "logs/localization_literature_20261130/openvins_docker_humble.txt"
+  },
+  {
+    "id": "openvins_cmake",
+    "url": "https://raw.githubusercontent.com/rpng/open_vins/master/ov_msckf/CMakeLists.txt",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "7c93751315e4e7aa9fe170a6df8f878cd4797a66c15a92a71385ea8cf398b316",
+    "reading_scope": "Read ROS1/ROS2 selection; static only.",
+    "raw_file": "logs/localization_literature_20261130/openvins_cmake.txt"
+  },
+  {
+    "id": "openvins_launch",
+    "url": "https://raw.githubusercontent.com/rpng/open_vins/master/ov_msckf/launch/subscribe.launch.py",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "57662b9ff2d3d5176559383d2c9189c3ac95deb0ddefb5e5da0428f52840d3a2",
+    "reading_scope": "Read ROS2 launch arguments and node creation.",
+    "raw_file": "logs/localization_literature_20261130/openvins_ros2.txt"
+  },
+  {
+    "id": "openvins_update",
+    "url": "https://github.com/rpng/open_vins/blob/69488123ed9362dd44b6f28e7f4680abbff1442b/ov_msckf/src/update/UpdaterMSCKF.cpp",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "b0c2c51bb7e5a0593702cba93c006304fd9408be0c5b1bbfd79499248a6327b5",
+    "reading_scope": "Targeted reading of nullspace projection, chi-square gate and EKFUpdate; not full audit.",
+    "raw_file": "logs/localization_literature_20261130/openvins_update.txt"
+  },
+  {
+    "id": "openvins_output",
+    "url": "https://github.com/rpng/open_vins/blob/69488123ed9362dd44b6f28e7f4680abbff1442b/ov_msckf/src/ros/ROS2Visualizer.cpp",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "4ae487016093b0e2a6c90a3514e852f06ba3d64830194dc350f22f3c89295205",
+    "reading_scope": "Targeted reading of pose/odom output and covariance, no local runtime verification.",
+    "raw_file": "logs/localization_literature_20261130/openvins_ros2_visualizer.txt"
+  },
+  {
+    "id": "uvip_paper",
+    "url": "https://link.springer.com/content/pdf/10.1007/s13369-023-07906-6.pdf",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "9f6ac81dda52e7a2353040440790875e41e2c647f2def6fc9f2970c410c4835f",
+    "reading_scope": "Read publisher full text method/initialization, pressure projection, evaluation sections 6.1/6.2, Tables1/2, conclusion; inspected downloaded PDF text.",
+    "raw_file": "logs/localization_literature_20261130/uvip_pdf.pdf"
+  },
+  {
+    "id": "uvip_publisher",
+    "url": "https://doi.org/10.1007/s13369-023-07906-6",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "9819580fdbf2d922458b6b756c26dc290552c150d01efb74d46def1833f6556a",
+    "reading_scope": "Verified online 2023 versus volume49 2024, authors and source-code attribution.",
+    "raw_file": "logs/localization_literature_20261130/uvip_publisher.txt"
+  },
+  {
+    "id": "uvip_readme",
+    "url": "https://github.com/chintha/U-VIP-SLAM/blob/5fc84b5c2b9da77e6f4574ff0f33a3fc1513a68a/README.md",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "7eade5bd47af6cdd6d97d4a155fba11d63675e67d1e66321b21e51659b7d4716",
+    "reading_scope": "Read installation, examples and failure modes.",
+    "raw_file": "logs/localization_literature_20261130/uvip_main_readme.txt"
+  },
+  {
+    "id": "uvip_tree",
+    "url": "https://api.github.com/repos/chintha/U-VIP-SLAM/git/trees/main?recursive=1",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "f81e924d8cfa44d45fac777148020ad00e20c282d542b80980f8058ab1512cce",
+    "reading_scope": "Complete tree inspected; SHA5fc84b5c2b9da77e6f4574ff0f33a3fc1513a68a.",
+    "raw_file": "logs/localization_literature_20261130/uvip_tree.txt"
+  },
+  {
+    "id": "uvip_optimizer",
+    "url": "https://github.com/chintha/U-VIP-SLAM/blob/5fc84b5c2b9da77e6f4574ff0f33a3fc1513a68a/src/Optimizer.cc",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "b3d2a9e44b0d72a9884b45448f4686c97756a272ace4a75b9a14299a36d46456",
+    "reading_scope": "Targeted pressure/depth scale edge region reading only; no proof that every paper feature is correctly implemented.",
+    "raw_file": "logs/localization_literature_20261130/uvip_optimizer.txt"
+  },
+  {
+    "id": "msckf_dvio_paper",
+    "url": "https://arxiv.org/pdf/2303.17005v2",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "2af51e3a3324cb05410d2a9c07a49cec2a70930e199dd61b00af242216725805",
+    "reading_scope": "Read method III-IV, keyframe marginalization, DVL depth assumptions and experimental sectionV/tableII, reference alignment and timing caveats.",
+    "raw_file": "logs/localization_literature_20261130/ice_paper.pdf"
+  },
+  {
+    "id": "msckf_dvio_readme",
+    "url": "https://github.com/GSO-soslab/msckf_dvio/blob/709bc6f63a84f1eb40964b30a03a15bfb59a6584/README.MD",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "c571abb41a6f722b1c1adabbb1ad1dc8c3109cc8fb1f44b445ce4486a031807f",
+    "reading_scope": "Read sensor interfaces, ROSNoetic build, modes and dataset availability-on-request.",
+    "raw_file": "logs/localization_literature_20261130/ice_README.txt"
+  },
+  {
+    "id": "msckf_dvio_tree",
+    "url": "https://api.github.com/repos/GSO-soslab/msckf_dvio/git/trees/main?recursive=1",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "c9f861fcdc48d59092aade8add66cfe44af2eee514aef364e29f653714023f1a",
+    "reading_scope": "Complete tree inspected; SHA709bc6f63a84f1eb40964b30a03a15bfb59a6584.",
+    "raw_file": "logs/localization_literature_20261130/ice_tree_main.txt"
+  },
+  {
+    "id": "msckf_dvio_update",
+    "url": "https://github.com/GSO-soslab/msckf_dvio/blob/709bc6f63a84f1eb40964b30a03a15bfb59a6584/include/msckf/updater.cpp",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "c156843f1dba508af22f48f9a70f50720562f2d22c79038b0e90042980394275",
+    "reading_scope": "Read DVL update model/noise/gating and pressure update; source scan of feature update names. Not full estimator audit.",
+    "raw_file": "logs/localization_literature_20261130/ice_updater.txt"
+  },
+  {
+    "id": "msckf_dvio_node",
+    "url": "https://github.com/GSO-soslab/msckf_dvio/blob/709bc6f63a84f1eb40964b30a03a15bfb59a6584/ros/node.cpp",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "fa89a59ff33f040f6933de303f18b17122ae6f05eb6a20511a2e967623cd2ec1",
+    "reading_scope": "Read DVL callback invalid-value checks, timestamp logic, pressure conversion and sensor subscriptions.",
+    "raw_file": "logs/localization_literature_20261130/ice_node.txt"
+  },
+  {
+    "id": "aqua_paper",
+    "url": "https://arxiv.org/pdf/2503.11420v1",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "dd61d9113c7b98518cc98621c8451b17adedbb4155b009a4d3d0b9ffa10c65c4",
+    "reading_scope": "Read abstract/contributions and experiment sections, TableIII odometry results, GT coverage and offshore reference limitations; no reproduction.",
+    "raw_file": "logs/localization_literature_20261130/aqua_paper.pdf"
+  },
+  {
+    "id": "aqua_readme",
+    "url": "https://github.com/SenseRoboticsLab/AQUA-SLAM/blob/f190342d5d441fa1b6dfd654eff9b91d3414c116/README.md",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "3eb459c73e1094d6d4e648245097d47f4ee83c094b33167bafa672e1ec363148",
+    "reading_scope": "Read official setup/Tank/custom-data/known-issues sections.",
+    "raw_file": "logs/localization_literature_20261130/aqua_readme_pinned.txt"
+  },
+  {
+    "id": "aqua_tree",
+    "url": "https://api.github.com/repos/SenseRoboticsLab/AQUA-SLAM/git/trees/main?recursive=1",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "130c388d28484287b23b3637f85864d25d88ccf059a1186f08baa8b6010a760c",
+    "reading_scope": "Complete tree inspected; SHAf190342d5d441fa1b6dfd654eff9b91d3414c116.",
+    "raw_file": "logs/localization_literature_20261130/aqua_tree.txt"
+  },
+  {
+    "id": "aqua_interface",
+    "url": "https://github.com/SenseRoboticsLab/AQUA-SLAM/blob/f190342d5d441fa1b6dfd654eff9b91d3414c116/src/ros_stereo_DVL_tighly.cc",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "1c10407d226d74685003d70749a6e9319efa02fb730f024899d725114dc3dd28",
+    "reading_scope": "Targeted ROS1 and custom DVL message input inspection; not complete source review.",
+    "raw_file": "logs/localization_literature_20261130/aqua_ros_interface.txt"
+  },
+  {
+    "id": "svin2_paper",
+    "url": "https://arxiv.org/pdf/1810.03200v3",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "0bd221b86b251c27f3996bf6c32e4c2d814af88cbebee1736c81d593fb595875",
+    "reading_scope": "Read abstract, method overview, loop/relocalization and evaluation/conclusion. IROS2019 paper version, not full later journal extension.",
+    "raw_file": "logs/localization_literature_20261130/svin_paper.pdf"
+  },
+  {
+    "id": "svin_updated_readme",
+    "url": "https://github.com/AutonomousFieldRoboticsLab/SVIn/blob/ad23a533a438c997d5267ccb6c338198b8af95b9/README.md",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "e9927465f80819ed9c5a8bdcd9b5223c6c470f58b64a460cd4b016be9ff4df44",
+    "reading_scope": "Read ROS2/Jazzy note, sonar/depth disabled status, pseudo-GT note.",
+    "raw_file": "logs/localization_literature_20261130/svin_readme_pinned.txt"
+  },
+  {
+    "id": "svin_updated_tree",
+    "url": "https://api.github.com/repos/AutonomousFieldRoboticsLab/SVIn/git/trees/main?recursive=1",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "c1942f52b11855bcdae1edba5bba2de8230a8633f2bd382d5770bc4f71050d27",
+    "reading_scope": "Complete tree inspected; SHAad23a533a438c997d5267ccb6c338198b8af95b9.",
+    "raw_file": "logs/localization_literature_20261130/svin_updated_tree.txt"
+  },
+  {
+    "id": "aqualoc_paper",
+    "url": "https://arxiv.org/pdf/1910.14532v1",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "ef7c9e6d1f836049ad184997c10961e88b68e4d9cda9186b316213c4c244af5b",
+    "reading_scope": "Read abstract, sensor hardware/calibration, comparative baseline section4 and pressure-scaled COLMAP caveat.",
+    "raw_file": "logs/localization_literature_20261130/aqualoc_paper.pdf"
+  },
+  {
+    "id": "aqualoc_site",
+    "url": "https://www.lirmm.fr/aqualoc/",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "d1d0278111baff8b9070cbc0de54613928d6dad8d18408dedf6a371a2fbd9e65",
+    "reading_scope": "Read dataset homepage; no large datasets downloaded.",
+    "raw_file": "logs/localization_literature_20261130/aqualoc_site.txt"
+  },
+  {
+    "id": "tank_site",
+    "url": "https://senseroboticslab.github.io/underwater-tank-dataset/",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "c76744f1acc57fb4b02274477ed1887e6ece59e2f71a67101d843da04df1f971",
+    "reading_scope": "Read homepage sensor list/reference pose and license, no bags downloaded.",
+    "raw_file": "logs/localization_literature_20261130/tank_site.txt"
+  },
+  {
+    "id": "pressure_metadata_only",
+    "url": "https://api.crossref.org/works/10.1109/lra.2022.3177847",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "a4579e57460d492e785e7291f781d7a0824c1d41cccc82ff6072ae8cb76faad2",
+    "reading_scope": "Bibliographic metadata only; full paper not read, not part of main five-paper recommendations.",
+    "raw_file": "logs/localization_literature_20261130/pressure_doi.txt"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "body_boxes": {
+    "photo00": [
+      75,
+      105,
+      738,
+      713
+    ],
+    "photo01": [
+      373,
+      967,
+      560,
+      1050
+    ],
+    "photo05": [
+      424,
+      274,
+      672,
+      479
+    ],
+    "photo06": [
+      477,
+      154,
+      706,
+      460
+    ],
+    "photo07": [
+      174,
+      130,
+      592,
+      950
+    ],
+    "photo08": [
+      194,
+      151,
+      582,
+      619
+    ]
+  },
+  "policy": "Post-hoc annotation scope sensitivity; same predictions/thresholds, no retraining. Main metrics use complete assembly."
+}

@@ -1,0 +1,27 @@
+{
+  "fresh_unique_images": 90,
+  "fresh_frames": 90,
+  "fresh_buoy_instances": 108,
+  "fresh_negative_frames": 36,
+  "fresh_lamp_frame_counts": {
+    "0.0": 23,
+    "250.0": 23,
+    "1500.0": 22,
+    "10000.0": 22
+  },
+  "training_dataset_counts": {
+    "train": 660,
+    "val": 150,
+    "test": 90
+  },
+  "legacy_test_images": 72,
+  "all_train_val_test_hash_sets_disjoint": true,
+  "fresh_disjoint_from_all_prior_dataset_images": true,
+  "legacy_test_disjoint_from_training_and_validation": true,
+  "frozen_weight_hashes_unchanged": true,
+  "scene_hash_unchanged": true,
+  "fresh_capture_script_matches_current": true,
+  "source_hash_policy": "Original source hashes remain in sources/annotations; current snapshots do not replace earlier hashes.",
+  "excluded_evaluation": "world_v2_val was evaluated while training was active; use world_v2_final_val with the frozen final checkpoint.",
+  "holdout_scope": "New random seed and positions, same object designs/background/renderer. Historical test and earlier new test were used for development diagnosis; only fresh was generated after freeze."
+}

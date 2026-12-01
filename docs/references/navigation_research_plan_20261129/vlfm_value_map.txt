@@ -1,0 +1,10 @@
+Title: VLFM value_map.py
+Source: https://raw.githubusercontent.com/bdaiinstitute/vlfm/584ed56008754fde7997d904983607def8328322/vlfm/mapping/value_map.py
+Accessed: 2026-11-29
+Reading scope: complete fetched primary-source file
+
+Research note (our paraphrase):
+Inspect confidence-weighted map fusion and waypoint value sorting; confidence is not calibrated target-existence probability.
+
+The complete fetched source remains in local logs/navigation_research_plan_20261129/.
+Original fetched UTF-8 SHA256: ed4768d38df0659fdced2059c134d8890d36fe2440628498809bd706484a39d2

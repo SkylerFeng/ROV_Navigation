@@ -1,0 +1,1487 @@
+#usda 1.0
+
+def Camera "OmniverseKit_Persp" (
+    customData = {
+        dictionary omni = {
+            dictionary kit = {
+                bool hide_in_stage_window = 1
+                bool no_delete = 1
+            }
+        }
+    }
+    hide_in_stage_window = true
+    kind = "component"
+    no_delete = true
+)
+{
+    float2 clippingRange = (0.01, 10000000)
+    float focalLength = 18.147562
+    float focusDistance = 400
+    custom uniform vector3d omni:kit:centerOfInterest = (0, 0, -8.660254037844386)
+    float3 xformOp:rotateXYZ = (54.73561, -6.3611094e-15, 135)
+    float3 xformOp:scale = (1, 1, 1)
+    double3 xformOp:translate = (5, 5, 5)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+}
+
+def Camera "OmniverseKit_Front" (
+    customData = {
+        dictionary omni = {
+            dictionary kit = {
+                bool hide_in_stage_window = 1
+                bool no_delete = 1
+            }
+        }
+    }
+    hide_in_stage_window = true
+    kind = "component"
+    no_delete = true
+)
+{
+    float2 clippingRange = (1, 10000000)
+    float horizontalAperture = 50
+    custom uniform vector3d omni:kit:centerOfInterest = (0, 0, -500)
+    token projection = "orthographic"
+    float verticalAperture = 50
+    float3 xformOp:rotateXYZ = (90, -1.2722219e-14, 90)
+    float3 xformOp:scale = (1, 1, 1)
+    double3 xformOp:translate = (500, 0, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+}
+
+def Camera "OmniverseKit_Top" (
+    customData = {
+        dictionary omni = {
+            dictionary kit = {
+                bool hide_in_stage_window = 1
+                bool no_delete = 1
+            }
+        }
+    }
+    hide_in_stage_window = true
+    kind = "component"
+    no_delete = true
+)
+{
+    float2 clippingRange = (1, 10000000)
+    float horizontalAperture = 50
+    custom uniform vector3d omni:kit:centerOfInterest = (0, 0, -500)
+    token projection = "orthographic"
+    float verticalAperture = 50
+    float3 xformOp:rotateXYZ = (-1.2722219e-14, -7.016709e-15, -90)
+    float3 xformOp:scale = (1, 1, 1)
+    double3 xformOp:translate = (0, 0, 500)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+}
+
+def Camera "OmniverseKit_Right" (
+    customData = {
+        dictionary omni = {
+            dictionary kit = {
+                bool hide_in_stage_window = 1
+                bool no_delete = 1
+            }
+        }
+    }
+    hide_in_stage_window = true
+    kind = "component"
+    no_delete = true
+)
+{
+    float2 clippingRange = (1, 10000000)
+    float horizontalAperture = 50
+    custom uniform vector3d omni:kit:centerOfInterest = (0, 0, -500)
+    token projection = "orthographic"
+    float verticalAperture = 50
+    float3 xformOp:rotateXYZ = (90, -1.41245e-30, 1.2722219e-14)
+    float3 xformOp:scale = (1, 1, 1)
+    double3 xformOp:translate = (0, -500, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ", "xformOp:scale"]
+}
+
+over "Render"
+{
+    over "OmniverseKit"
+    {
+        over "HydraTextures"
+        {
+            over "omni_kit_widget_viewport_ViewportTexture_0"
+            {
+                bool omni:rtx:material:db:syncLoads = 1
+                bool omni:rtx:rt:ecoMode:enabled = 0
+                bool omni:rtx:scene:hydra:materialSyncLoads = 1
+                custom uint64 viewPickingId = 4803457699092034178
+                custom int viewportHandle = 0
+            }
+
+            over "Replicator"
+            {
+                custom string ogPostProcessPath = "/Render/OmniverseKit/HydraTextures/Replicator/PostRender"
+                token omni:rtx:background:source:texture:textureMode = "repeatMirrored"
+                token omni:rtx:background:source:type = "domeLight"
+                bool omni:rtx:dlss:frameGeneration = 0
+                bool omni:rtx:material:db:nonVisualMaterialCSV:enabled = 0
+                bool omni:rtx:material:db:syncLoads = 1
+                token omni:rtx:post:dlss:execMode = "performance"
+                bool omni:rtx:post:registeredCompositing:invertColorCorrection = 1
+                bool omni:rtx:post:registeredCompositing:invertToneMap = 1
+                int omni:rtx:pt:clampSpp = 64
+                bool omni:rtx:pt:lightcache:cached:dontResolveConflicts = 1
+                int omni:rtx:pt:maxSamplesPerLaunch = 2073600
+                int omni:rtx:pt:maxVolumeBounces = 4
+                int omni:rtx:pt:mgpu:maxPixelsPerRegionExponent = 12
+                int omni:rtx:pt:samplesPerIteration = 64
+                int omni:rtx:pt:samplesPerPixel = 64
+                color3f omni:rtx:rt:ambientLight:color = (0.1, 0.1, 0.1)
+                bool omni:rtx:rt:demoire = 0
+                bool omni:rtx:rt:ecoMode:enabled = 0
+                bool omni:rtx:rt:lightcache:spatialCache:dontResolveConflicts = 1
+                bool omni:rtx:scene:hydra:materialSyncLoads = 1
+                bool omni:rtx:scene:hydra:mdlMaterialWarmup = 1
+                uint omni:rtx:viewTile:limit = 4294967295
+                prepend rel orderedVars = [
+                    </Render/Vars/LdrColorSD>,
+                    </Render/Vars/DistanceToCameraSD>,
+                    </Render/Vars/InstanceSegmentationSD>,
+                    </Render/Vars/InstanceIdTokenMapSD>,
+                ]
+                custom uint64 viewPickingId = 6161251097838917191
+                custom int viewportHandle = 1
+
+                def "PostRender"
+                {
+                    def OmniGraph "SDGPipeline"
+                    {
+                        token evaluationMode = "Automatic"
+                        token evaluator:type = "push"
+                        token fabricCacheBacking = "Shared"
+                        int2 fileFormatVersion = (1, 9)
+                        token pipelineStage = "pipelineStagePostRender"
+
+                        def OmniGraphNode "Replicator_LdrColorSDPostCopyToHost"
+                        {
+                            custom uint inputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            prepend uint inputs:exec.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:exec>
+                            custom uint64 inputs:gpu
+                            prepend uint64 inputs:gpu.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:gpu>
+                            custom token inputs:renderVar = "LdrColorSD"
+                            custom string inputs:renderVarHostSuffix = "host"
+                            custom uint64 inputs:rp
+                            prepend uint64 inputs:rp.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:rp>
+                            token node:type = "omni.syntheticdata.SdPostRenderVarToHost"
+                            int node:typeVersion = 1
+                            custom uint outputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            custom token outputs:renderVar
+                            custom uint64[] state:_sdp_intergraph_downstream_node_handles_
+                        }
+
+                        def OmniGraphNode "Replicator_GpuInteropEntry"
+                        {
+                            token node:type = "omni.graph.nodes.GpuInteropRenderProductEntry"
+                            int node:typeVersion = 2
+                            custom uint outputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            custom uint64 outputs:gpu
+                            custom double outputs:hydraTime
+                            custom uint64 outputs:rp
+                            custom double outputs:simTime
+                        }
+
+                        def OmniGraphNode "Replicator_LdrColorPostCopyToBuff"
+                        {
+                            custom bool inputs:cudaCopyNoStride = 1
+                            custom uint inputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            prepend uint inputs:exec.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:exec>
+                            custom uint64 inputs:gpu
+                            prepend uint64 inputs:gpu.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:gpu>
+                            custom token inputs:renderVar = "LdrColor"
+                            custom string inputs:renderVarBufferSuffix = "buff"
+                            custom uint64 inputs:rp
+                            prepend uint64 inputs:rp.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:rp>
+                            token node:type = "omni.syntheticdata.SdPostRenderVarTextureToBuffer"
+                            int node:typeVersion = 1
+                            custom uint outputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            custom token outputs:renderVar
+                            custom uint64[] state:_sdp_intergraph_downstream_node_handles_
+                        }
+
+                        def OmniGraphNode "Replicator_DistanceToCameraSDPostCopyToBuff"
+                        {
+                            custom bool inputs:cudaCopyNoStride = 1
+                            custom uint inputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            prepend uint inputs:exec.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:exec>
+                            custom uint64 inputs:gpu
+                            prepend uint64 inputs:gpu.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:gpu>
+                            custom token inputs:renderVar = "DistanceToCameraSD"
+                            custom string inputs:renderVarBufferSuffix = "buff"
+                            custom uint64 inputs:rp
+                            prepend uint64 inputs:rp.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:rp>
+                            token node:type = "omni.syntheticdata.SdPostRenderVarTextureToBuffer"
+                            int node:typeVersion = 1
+                            custom uint outputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            custom token outputs:renderVar
+                            custom uint64[] state:_sdp_intergraph_downstream_node_handles_
+                        }
+
+                        def OmniGraphNode "Replicator_InstanceSegmentationReductionSDPostCopyToBuff"
+                        {
+                            custom bool inputs:cudaCopyNoStride = 1
+                            custom uint inputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            prepend uint inputs:exec.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_InstanceSegmentationPostRender.outputs:exec>
+                            custom uint64 inputs:gpu
+                            prepend uint64 inputs:gpu.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:gpu>
+                            custom token inputs:renderVar = "InstanceSegmentationReductionSD"
+                            custom string inputs:renderVarBufferSuffix = "buff"
+                            custom uint64 inputs:rp
+                            prepend uint64 inputs:rp.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:rp>
+                            token node:type = "omni.syntheticdata.SdPostRenderVarTextureToBuffer"
+                            int node:typeVersion = 1
+                            custom uint outputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            custom token outputs:renderVar
+                            custom uint64[] state:_sdp_intergraph_downstream_node_handles_
+                        }
+
+                        def OmniGraphNode "Replicator_InstanceSegmentationPostRender"
+                        {
+                            custom bool inputs:colorize
+                            custom uint inputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            prepend uint inputs:exec.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:exec>
+                            custom uint64 inputs:filteredSemanticLabelTokenCudaPtr
+                            custom uint64 inputs:gpu
+                            prepend uint64 inputs:gpu.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:gpu>
+                            custom uint64 inputs:instanceMappingInfoSDPtr
+                            prepend uint64 inputs:instanceMappingInfoSDPtr.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_InstanceMappingPost.outputs:instanceMappingInfoSDPtr>
+                            custom uint64 inputs:instanceMapSDCudaPtr
+                            prepend uint64 inputs:instanceMapSDCudaPtr.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_InstanceMappingPost.outputs:instanceMapSDCudaPtr>
+                            custom uint64 inputs:instancePrimTokenSDCudaPtr
+                            prepend uint64 inputs:instancePrimTokenSDCudaPtr.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_InstanceMappingPost.outputs:instancePrimTokenSDCudaPtr>
+                            custom uint64 inputs:rp
+                            prepend uint64 inputs:rp.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:rp>
+                            custom uint64 inputs:semanticMapSDCudaPtr
+                            prepend uint64 inputs:semanticMapSDCudaPtr.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_InstanceMappingPost.outputs:semanticMapSDCudaPtr>
+                            token node:type = "omni.replicator.core.InstanceSegmentationReduction"
+                            int node:typeVersion = 1
+                            custom uint outputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            custom uint64 outputs:instanceSegmentationReductionSDCudaPtr
+                            custom uint64 outputs:uniqueInstanceSegmentationIdsSDCudaPtr
+                        }
+
+                        def OmniGraphNode "Replicator_InstanceMappingPost"
+                        {
+                            custom uint inputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            prepend uint inputs:exec.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:exec>
+                            custom uint64 inputs:gpu
+                            prepend uint64 inputs:gpu.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:gpu>
+                            custom uint64 inputs:rp
+                            prepend uint64 inputs:rp.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:rp>
+                            custom token inputs:semanticFilterName
+                            token node:type = "omni.syntheticdata.SdPostInstanceMapping"
+                            int node:typeVersion = 2
+                            custom uint outputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            custom uint64 outputs:instanceMappingInfoSDPtr
+                            custom uint64 outputs:instanceMapSDCudaPtr
+                            custom uint64 outputs:instancePrimTokenSDCudaPtr
+                            custom uint64 outputs:lastUpdateTimeDenominator
+                            custom int64 outputs:lastUpdateTimeNumerator
+                            custom uint64 outputs:semanticLabelTokenSDCudaPtr
+                            custom uint64 outputs:semanticLocalTransformSDCudaPtr
+                            custom uint64 outputs:semanticMapSDCudaPtr
+                            custom uint64 outputs:semanticPrimTokenSDCudaPtr
+                            custom uint64 outputs:semanticWorldTransformSDCudaPtr
+                            custom uint64[] state:_sdp_intergraph_downstream_node_handles_
+                        }
+
+                        def OmniGraphNode "Replicator_UniqueInstanceSegmentationIdsSDPostCopyToHost"
+                        {
+                            custom uint inputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            prepend uint inputs:exec.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_InstanceSegmentationPostRender.outputs:exec>
+                            custom uint64 inputs:gpu
+                            prepend uint64 inputs:gpu.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:gpu>
+                            custom token inputs:renderVar = "UniqueInstanceSegmentationIdsSD"
+                            custom string inputs:renderVarHostSuffix = "host"
+                            custom uint64 inputs:rp
+                            prepend uint64 inputs:rp.connect = </Render/OmniverseKit/HydraTextures/Replicator/PostRender/SDGPipeline/Replicator_GpuInteropEntry.outputs:rp>
+                            token node:type = "omni.syntheticdata.SdPostRenderVarToHost"
+                            int node:typeVersion = 1
+                            custom uint outputs:exec (
+                                customData = {
+                                    bool isExecution = 1
+                                }
+                            )
+                            custom token outputs:renderVar
+                            custom uint64[] state:_sdp_intergraph_downstream_node_handles_
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    def "PostProcess"
+    {
+        def OmniGraph "SDGPipeline"
+        {
+            token evaluationMode = "Automatic"
+            token evaluator:type = "execution"
+            token fabricCacheBacking = "Shared"
+            int2 fileFormatVersion = (1, 9)
+            token pipelineStage = "pipelineStageOnDemand"
+
+            def OmniGraphNode "Replicator_LdrColorSDhostPtr"
+            {
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:exec>
+                custom uint64 inputs:renderResults
+                prepend uint64 inputs:renderResults.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:renderResults>
+                custom token inputs:renderVar = "LdrColorSDhost"
+                token node:type = "omni.syntheticdata.SdRenderVarPtr"
+                int node:typeVersion = 2
+                custom token outputs:__device = "cpu"
+                custom bool outputs:__do_array_copy
+                custom uint64 outputs:bufferSize
+                custom int outputs:cudaDeviceIndex
+                custom uint64 outputs:dataPtr
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint64 outputs:format
+                custom uint outputs:height
+                custom int2 outputs:strides
+                custom uint outputs:width
+            }
+
+            def OmniGraphNode "Replicator_PostProcessDispatch"
+            {
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/DispatchSync.outputs:exec>
+                custom uint64[] inputs:renderProductDataPtrs
+                prepend uint64[] inputs:renderProductDataPtrs.connect = </Render/PostProcess/SDGPipeline/PostProcessDispatcher.outputs:renderProductDataPtrs>
+                custom token inputs:renderProductPath = "/Render/OmniverseKit/HydraTextures/Replicator"
+                custom token[] inputs:renderProductPaths
+                prepend token[] inputs:renderProductPaths.connect = </Render/PostProcess/SDGPipeline/PostProcessDispatcher.outputs:renderProductPaths>
+                token node:type = "omni.syntheticdata.SdOnNewRenderProductFrame"
+                int node:typeVersion = 1
+                custom uint64 outputs:cudaStream
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom token outputs:renderProductPath
+                custom uint64 outputs:renderResults
+            }
+
+            def OmniGraphNode "DispatchSync"
+            {
+                custom bool inputs:enabled = 1
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/PostProcessDispatcher.outputs:exec>
+                custom uint64 inputs:referenceTimeDenominator
+                prepend uint64 inputs:referenceTimeDenominator.connect = </Render/PostProcess/SDGPipeline/PostProcessDispatcher.outputs:referenceTimeDenominator>
+                custom int64 inputs:referenceTimeNumerator
+                prepend int64 inputs:referenceTimeNumerator.connect = </Render/PostProcess/SDGPipeline/PostProcessDispatcher.outputs:referenceTimeNumerator>
+                custom int2[] inputs:simTimesToWrite = [(170, 1), (5101, 30), (2551, 15), (1701, 10), (2552, 15), (1021, 6), (851, 5), (5107, 30), (2554, 15), (1703, 10)]
+                token node:type = "omni.replicator.core.OgnRefTimeGate"
+                int node:typeVersion = 1
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint64 outputs:referenceTimeDenominator
+                custom int64 outputs:referenceTimeNumerator
+            }
+
+            def OmniGraphNode "PostProcessDispatcher"
+            {
+                token node:type = "omni.syntheticdata.SdOnNewFrame"
+                int node:typeVersion = 1
+                custom uint64 outputs:cudaStream
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint64 outputs:referenceTimeDenominator
+                custom int64 outputs:referenceTimeNumerator
+                custom uint64[] outputs:renderProductDataPtrs
+                custom token[] outputs:renderProductPaths
+            }
+
+            def OmniGraphNode "Replicator_ReferenceTime"
+            {
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/PostProcessDispatcher.outputs:exec>
+                custom uint64 inputs:referenceTimeDenominator
+                prepend uint64 inputs:referenceTimeDenominator.connect = </Render/PostProcess/SDGPipeline/PostProcessDispatcher.outputs:referenceTimeDenominator>
+                custom int64 inputs:referenceTimeNumerator
+                prepend int64 inputs:referenceTimeNumerator.connect = </Render/PostProcess/SDGPipeline/PostProcessDispatcher.outputs:referenceTimeNumerator>
+                token node:type = "omni.replicator.core.OgnRefTime"
+                int node:typeVersion = 1
+                custom token outputs:__device = "cpu"
+                custom bool outputs:__do_array_copy
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint64 outputs:referenceTimeDenominator
+                custom int64 outputs:referenceTimeNumerator
+            }
+
+            def OmniGraphNode "Replicator_LdrColorbuffPtr"
+            {
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:exec>
+                custom uint64 inputs:renderResults
+                prepend uint64 inputs:renderResults.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:renderResults>
+                custom token inputs:renderVar = "LdrColorbuff"
+                token node:type = "omni.syntheticdata.SdRenderVarPtr"
+                int node:typeVersion = 2
+                custom token outputs:__device = "cpu"
+                custom bool outputs:__do_array_copy
+                custom uint64 outputs:bufferSize
+                custom int outputs:cudaDeviceIndex
+                custom uint64 outputs:dataPtr
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint64 outputs:format
+                custom uint outputs:height
+                custom int2 outputs:strides
+                custom uint outputs:width
+            }
+
+            def OmniGraphNode "Replicator_DistanceToCameraSDbuffPtr"
+            {
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:exec>
+                custom uint64 inputs:renderResults
+                prepend uint64 inputs:renderResults.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:renderResults>
+                custom token inputs:renderVar = "DistanceToCameraSDbuff"
+                token node:type = "omni.syntheticdata.SdRenderVarPtr"
+                int node:typeVersion = 2
+                custom token outputs:__device = "cpu"
+                custom bool outputs:__do_array_copy
+                custom uint64 outputs:bufferSize
+                custom int outputs:cudaDeviceIndex
+                custom uint64 outputs:dataPtr
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint64 outputs:format
+                custom uint outputs:height
+                custom int2 outputs:strides
+                custom uint outputs:width
+            }
+
+            def OmniGraphNode "Replicator_instance_segmentation"
+            {
+                custom uint inputs:bufferSize
+                prepend uint inputs:bufferSize.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:bufferSize>
+                custom bool inputs:colorize = 0
+                custom int inputs:cudaDeviceIndex
+                prepend int inputs:cudaDeviceIndex.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:cudaDeviceIndex>
+                custom uint64 inputs:dataPtr
+                prepend uint64 inputs:dataPtr.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:dataPtr>
+                custom token inputs:dataType
+                prepend token inputs:dataType.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:dataType>
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:exec>
+                custom uint inputs:height
+                prepend uint inputs:height.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:height>
+                custom uint[] inputs:ids
+                prepend uint[] inputs:ids.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:ids>
+                custom token[] inputs:labels
+                prepend token[] inputs:labels.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:labels>
+                custom token inputs:semanticFilterName
+                custom token[] inputs:semantics
+                prepend token[] inputs:semantics.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:semantics>
+                custom int2 inputs:strides
+                prepend int2 inputs:strides.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:strides>
+                custom uint inputs:width
+                prepend uint inputs:width.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast.outputs:width>
+                token node:type = "omni.replicator.core.InstanceSegmentationLegacy"
+                int node:typeVersion = 1
+                custom token outputs:__device = "cpu"
+                custom bool outputs:__do_array_copy
+                custom uint outputs:bufferSize
+                custom uchar[] outputs:data
+                custom int[] outputs:dataShape
+                custom token outputs:dataType
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint outputs:height
+                custom string outputs:idToLabels
+                custom string outputs:idToSemantics
+                custom uint outputs:width
+            }
+
+            def OmniGraphNode "Replicator_instance_segmentation_fast"
+            {
+                custom uint inputs:bufferSize
+                prepend uint inputs:bufferSize.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceSegmentationReductionSDbuffPtr.outputs:bufferSize>
+                custom bool inputs:colorize
+                custom int inputs:cudaDeviceIndex
+                prepend int inputs:cudaDeviceIndex.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceSegmentationReductionSDbuffPtr.outputs:cudaDeviceIndex>
+                custom uint64 inputs:dataPtr
+                prepend uint64 inputs:dataPtr.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceSegmentationReductionSDbuffPtr.outputs:dataPtr>
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/Replicator_instance_segmentation_fast_Sync.outputs:execOut>
+                custom uint64 inputs:filteredSemanticLabelTokenPtr
+                custom uint inputs:height
+                prepend uint inputs:height.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceSegmentationReductionSDbuffPtr.outputs:height>
+                custom uint64 inputs:instanceMapPtr
+                prepend uint64 inputs:instanceMapPtr.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceMappingPtr.outputs:instanceMapPtr>
+                custom uint inputs:minInstanceIndex
+                prepend uint inputs:minInstanceIndex.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceMappingPtr.outputs:minInstanceIndex>
+                custom uint inputs:minSemanticIndex
+                prepend uint inputs:minSemanticIndex.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceMappingPtr.outputs:minSemanticIndex>
+                custom uint inputs:numInstances
+                prepend uint inputs:numInstances.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceMappingPtr.outputs:numInstances>
+                custom uint inputs:numSemantics
+                prepend uint inputs:numSemantics.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceMappingPtr.outputs:numSemantics>
+                custom token inputs:semanticFilterName
+                custom uint64[] inputs:semanticLabelTokenPtrs
+                prepend uint64[] inputs:semanticLabelTokenPtrs.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceMappingPtr.outputs:semanticLabelTokenPtrs>
+                custom uint64 inputs:semanticMapPtr
+                prepend uint64 inputs:semanticMapPtr.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceMappingPtr.outputs:semanticMapPtr>
+                custom uint64 inputs:semanticPrimPathPtr
+                prepend uint64 inputs:semanticPrimPathPtr.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceMappingPtr.outputs:semanticPrimPathPtr>
+                custom token[] inputs:semanticTypes
+                custom int2 inputs:strides
+                prepend int2 inputs:strides.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceSegmentationReductionSDbuffPtr.outputs:strides>
+                custom uint64 inputs:uniqueInstanceSegmentationIdsSDhostPtr
+                prepend uint64 inputs:uniqueInstanceSegmentationIdsSDhostPtr.connect = </Render/PostProcess/SDGPipeline/Replicator_UniqueInstanceSegmentationIdsSDhostPtr.outputs:dataPtr>
+                custom uint inputs:width
+                prepend uint inputs:width.connect = </Render/PostProcess/SDGPipeline/Replicator_InstanceSegmentationReductionSDbuffPtr.outputs:width>
+                token node:type = "omni.replicator.core.InstanceSegmentation"
+                int node:typeVersion = 1
+                custom uint outputs:bufferSize
+                custom int outputs:cudaDeviceIndex
+                custom uint64 outputs:dataPtr
+                custom token outputs:dataType
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint outputs:height
+                custom uint[] outputs:ids
+                custom token[] outputs:labels
+                custom token[] outputs:semantics
+                custom int2 outputs:strides
+                custom uint outputs:width
+            }
+
+            def OmniGraphNode "Replicator_instance_segmentation_fast_Sync"
+            {
+                custom uint inputs:execIn (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:execIn.connect = [
+                    </Render/PostProcess/SDGPipeline/Replicator_InstanceSegmentationReductionSDbuffPtr.outputs:exec>,
+                    </Render/PostProcess/SDGPipeline/Replicator_UniqueInstanceSegmentationIdsSDhostPtr.outputs:exec>,
+                    </Render/PostProcess/SDGPipeline/Replicator_InstanceMappingPtr.outputs:exec>,
+                ]
+                custom uint64 inputs:rationalTimeDenominator
+                prepend uint64 inputs:rationalTimeDenominator.connect = </Render/PostProcess/SDGPipeline/PostProcessDispatcher.outputs:referenceTimeDenominator>
+                custom int64 inputs:rationalTimeNumerator
+                prepend int64 inputs:rationalTimeNumerator.connect = </Render/PostProcess/SDGPipeline/PostProcessDispatcher.outputs:referenceTimeNumerator>
+                token node:type = "omni.graph.action.RationalTimeSyncGate"
+                int node:typeVersion = 2
+                custom uint outputs:execOut (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint64 outputs:rationalTimeDenominator
+                custom int64 outputs:rationalTimeNumerator
+            }
+
+            def OmniGraphNode "Replicator_InstanceSegmentationReductionSDbuffPtr"
+            {
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:exec>
+                custom uint64 inputs:renderResults
+                prepend uint64 inputs:renderResults.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:renderResults>
+                custom token inputs:renderVar = "InstanceSegmentationReductionSDbuff"
+                token node:type = "omni.syntheticdata.SdRenderVarPtr"
+                int node:typeVersion = 2
+                custom uint64 outputs:bufferSize
+                custom int outputs:cudaDeviceIndex
+                custom uint64 outputs:dataPtr
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint64 outputs:format
+                custom uint outputs:height
+                custom int2 outputs:strides
+                custom uint outputs:width
+            }
+
+            def OmniGraphNode "Replicator_UniqueInstanceSegmentationIdsSDhostPtr"
+            {
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:exec>
+                custom uint64 inputs:renderResults
+                prepend uint64 inputs:renderResults.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:renderResults>
+                custom token inputs:renderVar = "UniqueInstanceSegmentationIdsSDhost"
+                token node:type = "omni.syntheticdata.SdRenderVarPtr"
+                int node:typeVersion = 2
+                custom uint64 outputs:bufferSize
+                custom int outputs:cudaDeviceIndex
+                custom uint64 outputs:dataPtr
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint64 outputs:format
+                custom uint outputs:height
+                custom int2 outputs:strides
+                custom uint outputs:width
+            }
+
+            def OmniGraphNode "Replicator_InstanceMappingPtr"
+            {
+                custom bool inputs:cudaPtr
+                custom uint inputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                prepend uint inputs:exec.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:exec>
+                custom uint64 inputs:renderResults
+                prepend uint64 inputs:renderResults.connect = </Render/PostProcess/SDGPipeline/Replicator_PostProcessDispatch.outputs:renderResults>
+                custom token[] inputs:semanticFilerTokens
+                token node:type = "omni.syntheticdata.SdInstanceMappingPtr"
+                int node:typeVersion = 2
+                custom int outputs:cudaDeviceIndex
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom uint64 outputs:instanceMapPtr
+                custom uint64 outputs:instancePrimPathPtr
+                custom uint64 outputs:lastUpdateTimeDenominator
+                custom int64 outputs:lastUpdateTimeNumerator
+                custom uint outputs:minInstanceIndex
+                custom uint outputs:minSemanticIndex
+                custom uint outputs:numInstances
+                custom uint outputs:numSemantics
+                custom uint64[] outputs:semanticLabelTokenPtrs
+                custom uint64 outputs:semanticLocalTransformPtr
+                custom uint64 outputs:semanticMapPtr
+                custom uint64 outputs:semanticPrimPathPtr
+                custom uint64 outputs:semanticWorldTransformPtr
+            }
+        }
+    }
+
+    over "Vars"
+    {
+        def "LdrColorSD" (
+            hide_in_stage_window = true
+            no_delete = true
+        )
+        {
+            custom string sourceName = "LdrColorSD"
+        }
+
+        def "DistanceToCameraSD" (
+            hide_in_stage_window = true
+            no_delete = true
+        )
+        {
+            custom string sourceName = "DistanceToCameraSD"
+        }
+
+        def "InstanceSegmentationSD" (
+            hide_in_stage_window = true
+            no_delete = true
+        )
+        {
+            custom string sourceName = "InstanceSegmentationSD"
+        }
+
+        def "InstanceIdTokenMapSD" (
+            hide_in_stage_window = true
+            no_delete = true
+        )
+        {
+            custom string sourceName = "InstanceIdTokenMapSD"
+        }
+    }
+
+    def "Simulation"
+    {
+        def OmniGraph "SDGPipeline"
+        {
+            token evaluationMode = "Automatic"
+            token evaluator:type = "push"
+            token fabricCacheBacking = "Shared"
+            int2 fileFormatVersion = (1, 9)
+            token pipelineStage = "pipelineStageSimulation"
+
+            def OmniGraphNode "InstanceMappingPre"
+            {
+                custom bool inputs:needTransform = 0
+                custom token inputs:semanticFilterPredicate = "*:*"
+                token node:type = "omni.syntheticdata.SdSimInstanceMapping"
+                int node:typeVersion = 1
+                custom uint outputs:exec (
+                    customData = {
+                        bool isExecution = 1
+                    }
+                )
+                custom token outputs:semanticFilterPredicate
+                custom uint64[] state:_sdp_intergraph_downstream_node_handles_
+            }
+        }
+    }
+}
+
+over "World"
+{
+    over "ROV" (
+        active = false
+    )
+    {
+    }
+
+    def Xform "BuoyDetection"
+    {
+        def Xform "MooringBuoy" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "buoy"
+            string semantic:Semantics:params:semanticType = "class"
+            token visibility = "inherited"
+            float3 xformOp:scale:variation = (1.1110339, 1.1110339, 1.1110339)
+            double3 xformOp:translate = (0.015429529254252533, -0.1617076924295879, 1.1537243013570329)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale:variation"]
+
+            def Sphere "Shell" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/BuoyDetection/Material_red>
+                double radius = 1
+                float3 xformOp:scale = (0.18, 0.18, 0.19)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Stem" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_red>
+                double radius = 1
+                float3 xformOp:scale = (0.048, 0.048, 0.045)
+                double3 xformOp:translate = (0, 0, 0.2)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+
+        def Material "Material_red"
+        {
+            token outputs:surface.connect = </World/BuoyDetection/Material_red/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.8, 0.045, 0.025)
+                float inputs:roughness = 0.55
+                token outputs:surface
+            }
+        }
+
+        def Xform "MarkerBuoy" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "buoy"
+            string semantic:Semantics:params:semanticType = "class"
+            token visibility = "inherited"
+            float3 xformOp:scale:variation = (1.0813507, 1.0813507, 1.0813507)
+            double3 xformOp:translate = (-0.06573227550609498, 0.45770789925416366, 1.3768527885776414)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale:variation"]
+
+            def Sphere "Shell" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/BuoyDetection/Material_orange>
+                double radius = 1
+                float3 xformOp:scale = (0.12, 0.12, 0.19)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "WhiteBand" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_white>
+                double radius = 1
+                float3 xformOp:scale = (0.118, 0.118, 0.027)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Stem" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_orange>
+                double radius = 1
+                float3 xformOp:scale = (0.031, 0.031, 0.05)
+                double3 xformOp:translate = (0, 0, 0.2)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+
+        def Material "Material_orange"
+        {
+            token outputs:surface.connect = </World/BuoyDetection/Material_orange/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.95, 0.24, 0.025)
+                float inputs:roughness = 0.55
+                token outputs:surface
+            }
+        }
+
+        def Material "Material_white"
+        {
+            token outputs:surface.connect = </World/BuoyDetection/Material_white/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.86, 0.86, 0.86)
+                float inputs:roughness = 0.55
+                token outputs:surface
+            }
+        }
+
+        def Xform "Bottle" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "bottle"
+            string semantic:Semantics:params:semanticType = "class"
+            float3 xformOp:scale:variation = (0.92281383, 0.92281383, 0.92281383)
+            double3 xformOp:translate = (0.08770344385429354, 0.6207274382101624, 0.8854902433682031)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale:variation"]
+
+            def Cylinder "Body" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_white>
+                double radius = 1
+                float3 xformOp:scale = (0.061, 0.061, 0.12)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cone "Shoulder" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_white>
+                double radius = 1
+                float3 xformOp:scale = (0.061, 0.061, 0.025)
+                double3 xformOp:translate = (0, 0, 0.145)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Neck" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_white>
+                double radius = 1
+                float3 xformOp:scale = (0.026, 0.026, 0.03)
+                double3 xformOp:translate = (0, 0, 0.165)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Cap" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_blue>
+                double radius = 1
+                float3 xformOp:scale = (0.03, 0.03, 0.018)
+                double3 xformOp:translate = (0, 0, 0.199)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+
+        def Material "Material_blue"
+        {
+            token outputs:surface.connect = </World/BuoyDetection/Material_blue/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.03, 0.17, 0.75)
+                float inputs:roughness = 0.55
+                token outputs:surface
+            }
+        }
+
+        def Xform "RedBall" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "distractor"
+            string semantic:Semantics:params:semanticType = "class"
+            token visibility = "invisible"
+            float3 xformOp:scale:variation = (0.88166314, 0.88166314, 0.88166314)
+            double3 xformOp:translate = (0.13346419046518512, -0.439614905262393, 1.097929965398802)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale:variation"]
+
+            def Sphere "Shell" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/BuoyDetection/Material_red>
+                double radius = 1
+                float3 xformOp:scale = (0.15, 0.15, 0.15)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+
+        def Xform "ConicalBuoy" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "buoy"
+            string semantic:Semantics:params:semanticType = "class"
+            token visibility = "inherited"
+            float3 xformOp:scale:variation = (1.0093807, 1.0093807, 1.0093807)
+            double3 xformOp:translate = (0.07010116867212562, -0.4128484846426521, 1.108980458820924)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale:variation"]
+
+            def Cylinder "Base" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_white>
+                double radius = 1
+                float3 xformOp:scale = (0.17, 0.17, 0.045)
+                double3 xformOp:translate = (0, 0, -0.15)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cone "Cone" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_green>
+                double radius = 1
+                float3 xformOp:scale = (0.17, 0.17, 0.19)
+                double3 xformOp:translate = (0, 0, 0.045)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+
+        def Material "Material_green"
+        {
+            token outputs:surface.connect = </World/BuoyDetection/Material_green/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.04, 0.65, 0.15)
+                float inputs:roughness = 0.55
+                token outputs:surface
+            }
+        }
+
+        def Xform "CanBuoy" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "buoy"
+            string semantic:Semantics:params:semanticType = "class"
+            token visibility = "inherited"
+            float3 xformOp:scale:variation = (0.9311061, 0.9311061, 0.9311061)
+            double3 xformOp:translate = (0.006540846380205273, 0.36725879924298566, 1.142059663377434)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale:variation"]
+
+            def Cylinder "Body" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_red>
+                double radius = 1
+                float3 xformOp:scale = (0.15, 0.15, 0.19)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Band" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_white>
+                double radius = 1
+                float3 xformOp:scale = (0.151, 0.151, 0.036)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Eye" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_black>
+                double radius = 1
+                float3 xformOp:scale = (0.02, 0.02, 0.025)
+                double3 xformOp:translate = (0, 0, 0.21)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+
+        def Material "Material_black"
+        {
+            token outputs:surface.connect = </World/BuoyDetection/Material_black/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.025, 0.025, 0.025)
+                float inputs:roughness = 0.55
+                token outputs:surface
+            }
+        }
+
+        def Xform "SparBuoy" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "buoy"
+            string semantic:Semantics:params:semanticType = "class"
+            token visibility = "inherited"
+            float3 xformOp:scale:variation = (0.8568314, 0.8568314, 0.8568314)
+            double3 xformOp:translate = (-0.13152839421380183, -0.33890398169873454, 1.106708297061839)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale:variation"]
+
+            def Cylinder "Spar" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_yellow>
+                double radius = 1
+                float3 xformOp:scale = (0.042, 0.042, 0.28)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Band0" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_black>
+                double radius = 1
+                float3 xformOp:scale = (0.043, 0.043, 0.023)
+                double3 xformOp:translate = (0, 0, -0.17)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Band1" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_black>
+                double radius = 1
+                float3 xformOp:scale = (0.043, 0.043, 0.023)
+                double3 xformOp:translate = (0, 0, 0.02)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Band2" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_black>
+                double radius = 1
+                float3 xformOp:scale = (0.043, 0.043, 0.023)
+                double3 xformOp:translate = (0, 0, 0.2)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cone "Cap" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_yellow>
+                double radius = 1
+                float3 xformOp:scale = (0.062, 0.062, 0.045)
+                double3 xformOp:translate = (0, 0, 0.325)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+
+        def Material "Material_yellow"
+        {
+            token outputs:surface.connect = </World/BuoyDetection/Material_yellow/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.95, 0.8, 0.025)
+                float inputs:roughness = 0.55
+                token outputs:surface
+            }
+        }
+
+        def Xform "TorpedoFloat" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "buoy"
+            string semantic:Semantics:params:semanticType = "class"
+            token visibility = "inherited"
+            float3 xformOp:scale:variation = (1.0983781, 1.0983781, 1.0983781)
+            double3 xformOp:translate = (-0.11084876159451182, 0.4841668374063758, 1.113197936589136)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale:variation"]
+
+            def Sphere "Shell" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/BuoyDetection/Material_orange>
+                double radius = 1
+                float3 xformOp:scale = (0.09, 0.24, 0.09)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cone "Tail" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_white>
+                double radius = 1
+                float xformOp:rotateX = 90
+                float3 xformOp:scale = (0.095, 0.095, 0.07)
+                double3 xformOp:translate = (0, 0.25, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale", "xformOp:rotateX"]
+            }
+
+            def Cube "Fin" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/BuoyDetection/Material_orange>
+                double size = 2
+                float3 xformOp:scale = (0.025, 0.06, 0.12)
+                double3 xformOp:translate = (0, -0.21, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+
+        def Xform "NetRingFloat" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "buoy"
+            string semantic:Semantics:params:semanticType = "class"
+            token visibility = "inherited"
+            float3 xformOp:scale:variation = (1.0231017, 1.0231017, 1.0231017)
+            double3 xformOp:translate = (-0.10009642456326003, -0.27074899877347036, 1.1535709134671888)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale:variation"]
+
+            def Mesh "Ring" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [0, 20, 21, 1, 1, 21, 22, 2, 2, 22, 23, 3, 3, 23, 24, 4, 4, 24, 25, 5, 5, 25, 26, 6, 6, 26, 27, 7, 7, 27, 28, 8, 8, 28, 29, 9, 9, 29, 30, 10, 10, 30, 31, 11, 11, 31, 32, 12, 12, 32, 33, 13, 13, 33, 34, 14, 14, 34, 35, 15, 15, 35, 36, 16, 16, 36, 37, 17, 17, 37, 38, 18, 18, 38, 39, 19, 19, 39, 20, 0, 20, 40, 41, 21, 21, 41, 42, 22, 22, 42, 43, 23, 23, 43, 44, 24, 24, 44, 45, 25, 25, 45, 46, 26, 26, 46, 47, 27, 27, 47, 48, 28, 28, 48, 49, 29, 29, 49, 50, 30, 30, 50, 51, 31, 31, 51, 52, 32, 32, 52, 53, 33, 33, 53, 54, 34, 34, 54, 55, 35, 35, 55, 56, 36, 36, 56, 57, 37, 37, 57, 58, 38, 38, 58, 59, 39, 39, 59, 40, 20, 40, 60, 61, 41, 41, 61, 62, 42, 42, 62, 63, 43, 43, 63, 64, 44, 44, 64, 65, 45, 45, 65, 66, 46, 46, 66, 67, 47, 47, 67, 68, 48, 48, 68, 69, 49, 49, 69, 70, 50, 50, 70, 71, 51, 51, 71, 72, 52, 52, 72, 73, 53, 53, 73, 74, 54, 54, 74, 75, 55, 55, 75, 76, 56, 56, 76, 77, 57, 57, 77, 78, 58, 58, 78, 79, 59, 59, 79, 60, 40, 60, 80, 81, 61, 61, 81, 82, 62, 62, 82, 83, 63, 63, 83, 84, 64, 64, 84, 85, 65, 65, 85, 86, 66, 66, 86, 87, 67, 67, 87, 88, 68, 68, 88, 89, 69, 69, 89, 90, 70, 70, 90, 91, 71, 71, 91, 92, 72, 72, 92, 93, 73, 73, 93, 94, 74, 74, 94, 95, 75, 75, 95, 96, 76, 76, 96, 97, 77, 77, 97, 98, 78, 78, 98, 99, 79, 79, 99, 80, 60, 80, 100, 101, 81, 81, 101, 102, 82, 82, 102, 103, 83, 83, 103, 104, 84, 84, 104, 105, 85, 85, 105, 106, 86, 86, 106, 107, 87, 87, 107, 108, 88, 88, 108, 109, 89, 89, 109, 110, 90, 90, 110, 111, 91, 91, 111, 112, 92, 92, 112, 113, 93, 93, 113, 114, 94, 94, 114, 115, 95, 95, 115, 116, 96, 96, 116, 117, 97, 97, 117, 118, 98, 98, 118, 119, 99, 99, 119, 100, 80, 100, 120, 121, 101, 101, 121, 122, 102, 102, 122, 123, 103, 103, 123, 124, 104, 104, 124, 125, 105, 105, 125, 126, 106, 106, 126, 127, 107, 107, 127, 128, 108, 108, 128, 129, 109, 109, 129, 130, 110, 110, 130, 131, 111, 111, 131, 132, 112, 112, 132, 133, 113, 113, 133, 134, 114, 114, 134, 135, 115, 115, 135, 136, 116, 116, 136, 137, 117, 117, 137, 138, 118, 118, 138, 139, 119, 119, 139, 120, 100, 120, 140, 141, 121, 121, 141, 142, 122, 122, 142, 143, 123, 123, 143, 144, 124, 124, 144, 145, 125, 125, 145, 146, 126, 126, 146, 147, 127, 127, 147, 148, 128, 128, 148, 149, 129, 129, 149, 150, 130, 130, 150, 151, 131, 131, 151, 152, 132, 132, 152, 153, 133, 133, 153, 154, 134, 134, 154, 155, 135, 135, 155, 156, 136, 136, 156, 157, 137, 137, 157, 158, 138, 138, 158, 159, 139, 139, 159, 140, 120, 140, 160, 161, 141, 141, 161, 162, 142, 142, 162, 163, 143, 143, 163, 164, 144, 144, 164, 165, 145, 145, 165, 166, 146, 146, 166, 167, 147, 147, 167, 168, 148, 148, 168, 169, 149, 149, 169, 170, 150, 150, 170, 171, 151, 151, 171, 172, 152, 152, 172, 173, 153, 153, 173, 174, 154, 154, 174, 175, 155, 155, 175, 176, 156, 156, 176, 177, 157, 157, 177, 178, 158, 158, 178, 179, 159, 159, 179, 160, 140, 160, 180, 181, 161, 161, 181, 182, 162, 162, 182, 183, 163, 163, 183, 184, 164, 164, 184, 185, 165, 165, 185, 186, 166, 166, 186, 187, 167, 167, 187, 188, 168, 168, 188, 189, 169, 169, 189, 190, 170, 170, 190, 191, 171, 171, 191, 192, 172, 172, 192, 193, 173, 173, 193, 194, 174, 174, 194, 195, 175, 175, 195, 196, 176, 176, 196, 197, 177, 177, 197, 198, 178, 178, 198, 199, 179, 179, 199, 180, 160, 180, 200, 201, 181, 181, 201, 202, 182, 182, 202, 203, 183, 183, 203, 204, 184, 184, 204, 205, 185, 185, 205, 206, 186, 186, 206, 207, 187, 187, 207, 208, 188, 188, 208, 209, 189, 189, 209, 210, 190, 190, 210, 211, 191, 191, 211, 212, 192, 192, 212, 213, 193, 193, 213, 214, 194, 194, 214, 215, 195, 195, 215, 216, 196, 196, 216, 217, 197, 197, 217, 218, 198, 198, 218, 219, 199, 199, 219, 200, 180, 200, 220, 221, 201, 201, 221, 222, 202, 202, 222, 223, 203, 203, 223, 224, 204, 204, 224, 225, 205, 205, 225, 226, 206, 206, 226, 227, 207, 207, 227, 228, 208, 208, 228, 229, 209, 209, 229, 230, 210, 210, 230, 231, 211, 211, 231, 232, 212, 212, 232, 233, 213, 213, 233, 234, 214, 214, 234, 235, 215, 215, 235, 236, 216, 216, 236, 237, 217, 217, 237, 238, 218, 218, 238, 239, 219, 219, 239, 220, 200, 220, 240, 241, 221, 221, 241, 242, 222, 222, 242, 243, 223, 223, 243, 244, 224, 224, 244, 245, 225, 225, 245, 246, 226, 226, 246, 247, 227, 227, 247, 248, 228, 228, 248, 249, 229, 229, 249, 250, 230, 230, 250, 251, 231, 231, 251, 252, 232, 232, 252, 253, 233, 233, 253, 254, 234, 234, 254, 255, 235, 235, 255, 256, 236, 236, 256, 257, 237, 237, 257, 258, 238, 238, 258, 259, 239, 239, 259, 240, 220, 240, 260, 261, 241, 241, 261, 262, 242, 242, 262, 263, 243, 243, 263, 264, 244, 244, 264, 265, 245, 245, 265, 266, 246, 246, 266, 267, 247, 247, 267, 268, 248, 248, 268, 269, 249, 249, 269, 270, 250, 250, 270, 271, 251, 251, 271, 272, 252, 252, 272, 273, 253, 253, 273, 274, 254, 254, 274, 275, 255, 255, 275, 276, 256, 256, 276, 277, 257, 257, 277, 278, 258, 258, 278, 279, 259, 259, 279, 260, 240, 260, 280, 281, 261, 261, 281, 282, 262, 262, 282, 283, 263, 263, 283, 284, 264, 264, 284, 285, 265, 265, 285, 286, 266, 266, 286, 287, 267, 267, 287, 288, 268, 268, 288, 289, 269, 269, 289, 290, 270, 270, 290, 291, 271, 271, 291, 292, 272, 272, 292, 293, 273, 273, 293, 294, 274, 274, 294, 295, 275, 275, 295, 296, 276, 276, 296, 297, 277, 277, 297, 298, 278, 278, 298, 299, 279, 279, 299, 280, 260, 280, 300, 301, 281, 281, 301, 302, 282, 282, 302, 303, 283, 283, 303, 304, 284, 284, 304, 305, 285, 285, 305, 306, 286, 286, 306, 307, 287, 287, 307, 308, 288, 288, 308, 309, 289, 289, 309, 310, 290, 290, 310, 311, 291, 291, 311, 312, 292, 292, 312, 313, 293, 293, 313, 314, 294, 294, 314, 315, 295, 295, 315, 316, 296, 296, 316, 317, 297, 297, 317, 318, 298, 298, 318, 319, 299, 299, 319, 300, 280, 300, 320, 321, 301, 301, 321, 322, 302, 302, 322, 323, 303, 303, 323, 324, 304, 304, 324, 325, 305, 305, 325, 326, 306, 306, 326, 327, 307, 307, 327, 328, 308, 308, 328, 329, 309, 309, 329, 330, 310, 310, 330, 331, 311, 311, 331, 332, 312, 312, 332, 333, 313, 313, 333, 334, 314, 314, 334, 335, 315, 315, 335, 336, 316, 316, 336, 337, 317, 317, 337, 338, 318, 318, 338, 339, 319, 319, 339, 320, 300, 320, 340, 341, 321, 321, 341, 342, 322, 322, 342, 343, 323, 323, 343, 344, 324, 324, 344, 345, 325, 325, 345, 346, 326, 326, 346, 347, 327, 327, 347, 348, 328, 328, 348, 349, 329, 329, 349, 350, 330, 330, 350, 351, 331, 331, 351, 352, 332, 332, 352, 353, 333, 333, 353, 354, 334, 334, 354, 355, 335, 335, 355, 356, 336, 336, 356, 357, 337, 337, 357, 358, 338, 338, 358, 359, 339, 339, 359, 340, 320, 340, 360, 361, 341, 341, 361, 362, 342, 342, 362, 363, 343, 343, 363, 364, 344, 344, 364, 365, 345, 345, 365, 366, 346, 346, 366, 367, 347, 347, 367, 368, 348, 348, 368, 369, 349, 349, 369, 370, 350, 350, 370, 371, 351, 351, 371, 372, 352, 352, 372, 373, 353, 353, 373, 374, 354, 354, 374, 375, 355, 355, 375, 376, 356, 356, 376, 377, 357, 357, 377, 378, 358, 358, 378, 379, 359, 359, 379, 360, 340, 360, 380, 381, 361, 361, 381, 382, 362, 362, 382, 383, 363, 363, 383, 384, 364, 364, 384, 385, 365, 365, 385, 386, 366, 366, 386, 387, 367, 367, 387, 388, 368, 368, 388, 389, 369, 369, 389, 390, 370, 370, 390, 391, 371, 371, 391, 392, 372, 372, 392, 393, 373, 373, 393, 394, 374, 374, 394, 395, 375, 375, 395, 396, 376, 376, 396, 397, 377, 377, 397, 398, 378, 378, 398, 399, 379, 379, 399, 380, 360, 380, 400, 401, 381, 381, 401, 402, 382, 382, 402, 403, 383, 383, 403, 404, 384, 384, 404, 405, 385, 385, 405, 406, 386, 386, 406, 407, 387, 387, 407, 408, 388, 388, 408, 409, 389, 389, 409, 410, 390, 390, 410, 411, 391, 391, 411, 412, 392, 392, 412, 413, 393, 393, 413, 414, 394, 394, 414, 415, 395, 395, 415, 416, 396, 396, 416, 417, 397, 397, 417, 418, 398, 398, 418, 419, 399, 399, 419, 400, 380, 400, 420, 421, 401, 401, 421, 422, 402, 402, 422, 423, 403, 403, 423, 424, 404, 404, 424, 425, 405, 405, 425, 426, 406, 406, 426, 427, 407, 407, 427, 428, 408, 408, 428, 429, 409, 409, 429, 430, 410, 410, 430, 431, 411, 411, 431, 432, 412, 412, 432, 433, 413, 413, 433, 434, 414, 414, 434, 435, 415, 415, 435, 436, 416, 416, 436, 437, 417, 417, 437, 438, 418, 418, 438, 439, 419, 419, 439, 420, 400, 420, 440, 441, 421, 421, 441, 442, 422, 422, 442, 443, 423, 423, 443, 444, 424, 424, 444, 445, 425, 425, 445, 446, 426, 426, 446, 447, 427, 427, 447, 448, 428, 428, 448, 449, 429, 429, 449, 450, 430, 430, 450, 451, 431, 431, 451, 452, 432, 432, 452, 453, 433, 433, 453, 454, 434, 434, 454, 455, 435, 435, 455, 456, 436, 436, 456, 457, 437, 437, 457, 458, 438, 438, 458, 459, 439, 439, 459, 440, 420, 440, 460, 461, 441, 441, 461, 462, 442, 442, 462, 463, 443, 443, 463, 464, 444, 444, 464, 465, 445, 445, 465, 466, 446, 446, 466, 467, 447, 447, 467, 468, 448, 448, 468, 469, 449, 449, 469, 470, 450, 450, 470, 471, 451, 451, 471, 472, 452, 452, 472, 473, 453, 453, 473, 474, 454, 454, 474, 475, 455, 455, 475, 476, 456, 456, 476, 477, 457, 457, 477, 478, 458, 458, 478, 479, 459, 459, 479, 460, 440, 460, 480, 481, 461, 461, 481, 482, 462, 462, 482, 483, 463, 463, 483, 484, 464, 464, 484, 485, 465, 465, 485, 486, 466, 466, 486, 487, 467, 467, 487, 488, 468, 468, 488, 489, 469, 469, 489, 490, 470, 470, 490, 491, 471, 471, 491, 492, 472, 472, 492, 493, 473, 473, 493, 494, 474, 474, 494, 495, 475, 475, 495, 496, 476, 476, 496, 497, 477, 477, 497, 498, 478, 478, 498, 499, 479, 479, 499, 480, 460, 480, 500, 501, 481, 481, 501, 502, 482, 482, 502, 503, 483, 483, 503, 504, 484, 484, 504, 505, 485, 485, 505, 506, 486, 486, 506, 507, 487, 487, 507, 508, 488, 488, 508, 509, 489, 489, 509, 510, 490, 490, 510, 511, 491, 491, 511, 512, 492, 492, 512, 513, 493, 493, 513, 514, 494, 494, 514, 515, 495, 495, 515, 516, 496, 496, 516, 517, 497, 497, 517, 518, 498, 498, 518, 519, 499, 499, 519, 500, 480, 500, 520, 521, 501, 501, 521, 522, 502, 502, 522, 523, 503, 503, 523, 524, 504, 504, 524, 525, 505, 505, 525, 526, 506, 506, 526, 527, 507, 507, 527, 528, 508, 508, 528, 529, 509, 509, 529, 530, 510, 510, 530, 531, 511, 511, 531, 532, 512, 512, 532, 533, 513, 513, 533, 534, 514, 514, 534, 535, 515, 515, 535, 536, 516, 516, 536, 537, 517, 517, 537, 538, 518, 518, 538, 539, 519, 519, 539, 520, 500, 520, 540, 541, 521, 521, 541, 542, 522, 522, 542, 543, 523, 523, 543, 544, 524, 524, 544, 545, 525, 525, 545, 546, 526, 526, 546, 547, 527, 527, 547, 548, 528, 528, 548, 549, 529, 529, 549, 550, 530, 530, 550, 551, 531, 531, 551, 552, 532, 532, 552, 553, 533, 533, 553, 554, 534, 534, 554, 555, 535, 535, 555, 556, 536, 536, 556, 557, 537, 537, 557, 558, 538, 538, 558, 559, 539, 539, 559, 540, 520, 540, 560, 561, 541, 541, 561, 562, 542, 542, 562, 563, 543, 543, 563, 564, 544, 544, 564, 565, 545, 545, 565, 566, 546, 546, 566, 567, 547, 547, 567, 568, 548, 548, 568, 569, 549, 549, 569, 570, 550, 550, 570, 571, 551, 551, 571, 572, 552, 552, 572, 573, 553, 553, 573, 574, 554, 554, 574, 575, 555, 555, 575, 576, 556, 556, 576, 577, 557, 557, 577, 578, 558, 558, 578, 579, 559, 559, 579, 560, 540, 560, 580, 581, 561, 561, 581, 582, 562, 562, 582, 583, 563, 563, 583, 584, 564, 564, 584, 585, 565, 565, 585, 586, 566, 566, 586, 587, 567, 567, 587, 588, 568, 568, 588, 589, 569, 569, 589, 590, 570, 570, 590, 591, 571, 571, 591, 592, 572, 572, 592, 593, 573, 573, 593, 594, 574, 574, 594, 595, 575, 575, 595, 596, 576, 576, 596, 597, 577, 577, 597, 598, 578, 578, 598, 599, 579, 579, 599, 580, 560, 580, 600, 601, 581, 581, 601, 602, 582, 582, 602, 603, 583, 583, 603, 604, 584, 584, 604, 605, 585, 585, 605, 606, 586, 586, 606, 607, 587, 587, 607, 608, 588, 588, 608, 609, 589, 589, 609, 610, 590, 590, 610, 611, 591, 591, 611, 612, 592, 592, 612, 613, 593, 593, 613, 614, 594, 594, 614, 615, 595, 595, 615, 616, 596, 596, 616, 617, 597, 597, 617, 618, 598, 598, 618, 619, 599, 599, 619, 600, 580, 600, 620, 621, 601, 601, 621, 622, 602, 602, 622, 623, 603, 603, 623, 624, 604, 604, 624, 625, 605, 605, 625, 626, 606, 606, 626, 627, 607, 607, 627, 628, 608, 608, 628, 629, 609, 609, 629, 630, 610, 610, 630, 631, 611, 611, 631, 632, 612, 612, 632, 633, 613, 613, 633, 634, 614, 614, 634, 635, 615, 615, 635, 636, 616, 616, 636, 637, 617, 617, 637, 638, 618, 618, 638, 639, 619, 619, 639, 620, 600, 620, 640, 641, 621, 621, 641, 642, 622, 622, 642, 643, 623, 623, 643, 644, 624, 624, 644, 645, 625, 625, 645, 646, 626, 626, 646, 647, 627, 627, 647, 648, 628, 628, 648, 649, 629, 629, 649, 650, 630, 630, 650, 651, 631, 631, 651, 652, 632, 632, 652, 653, 633, 633, 653, 654, 634, 634, 654, 655, 635, 635, 655, 656, 636, 636, 656, 657, 637, 637, 657, 658, 638, 638, 658, 659, 639, 639, 659, 640, 620, 640, 660, 661, 641, 641, 661, 662, 642, 642, 662, 663, 643, 643, 663, 664, 644, 644, 664, 665, 645, 645, 665, 666, 646, 646, 666, 667, 647, 647, 667, 668, 648, 648, 668, 669, 649, 649, 669, 670, 650, 650, 670, 671, 651, 651, 671, 672, 652, 652, 672, 673, 653, 653, 673, 674, 654, 654, 674, 675, 655, 655, 675, 676, 656, 656, 676, 677, 657, 657, 677, 678, 658, 658, 678, 679, 659, 659, 679, 660, 640, 660, 680, 681, 661, 661, 681, 682, 662, 662, 682, 683, 663, 663, 683, 684, 664, 664, 684, 685, 665, 665, 685, 686, 666, 666, 686, 687, 667, 667, 687, 688, 668, 668, 688, 689, 669, 669, 689, 690, 670, 670, 690, 691, 671, 671, 691, 692, 672, 672, 692, 693, 673, 673, 693, 694, 674, 674, 694, 695, 675, 675, 695, 696, 676, 676, 696, 697, 677, 677, 697, 698, 678, 678, 698, 699, 679, 679, 699, 680, 660, 680, 700, 701, 681, 681, 701, 702, 682, 682, 702, 703, 683, 683, 703, 704, 684, 684, 704, 705, 685, 685, 705, 706, 686, 686, 706, 707, 687, 687, 707, 708, 688, 688, 708, 709, 689, 689, 709, 710, 690, 690, 710, 711, 691, 691, 711, 712, 692, 692, 712, 713, 693, 693, 713, 714, 694, 694, 714, 715, 695, 695, 715, 716, 696, 696, 716, 717, 697, 697, 717, 718, 698, 698, 718, 719, 699, 699, 719, 700, 680, 700, 720, 721, 701, 701, 721, 722, 702, 702, 722, 723, 703, 703, 723, 724, 704, 704, 724, 725, 705, 705, 725, 726, 706, 706, 726, 727, 707, 707, 727, 728, 708, 708, 728, 729, 709, 709, 729, 730, 710, 710, 730, 731, 711, 711, 731, 732, 712, 712, 732, 733, 713, 713, 733, 734, 714, 714, 734, 735, 715, 715, 735, 736, 716, 716, 736, 737, 717, 717, 737, 738, 718, 718, 738, 739, 719, 719, 739, 720, 700, 720, 740, 741, 721, 721, 741, 742, 722, 722, 742, 743, 723, 723, 743, 744, 724, 724, 744, 745, 725, 725, 745, 746, 726, 726, 746, 747, 727, 727, 747, 748, 728, 728, 748, 749, 729, 729, 749, 750, 730, 730, 750, 751, 731, 731, 751, 752, 732, 732, 752, 753, 733, 733, 753, 754, 734, 734, 754, 755, 735, 735, 755, 756, 736, 736, 756, 757, 737, 737, 757, 758, 738, 738, 758, 759, 739, 739, 759, 740, 720, 740, 760, 761, 741, 741, 761, 762, 742, 742, 762, 763, 743, 743, 763, 764, 744, 744, 764, 765, 745, 745, 765, 766, 746, 746, 766, 767, 747, 747, 767, 768, 748, 748, 768, 769, 749, 749, 769, 770, 750, 750, 770, 771, 751, 751, 771, 772, 752, 752, 772, 773, 753, 753, 773, 774, 754, 754, 774, 775, 755, 755, 775, 776, 756, 756, 776, 777, 757, 757, 777, 778, 758, 758, 778, 779, 759, 759, 779, 760, 740, 760, 780, 781, 761, 761, 781, 782, 762, 762, 782, 783, 763, 763, 783, 784, 764, 764, 784, 785, 765, 765, 785, 786, 766, 766, 786, 787, 767, 767, 787, 788, 768, 768, 788, 789, 769, 769, 789, 790, 770, 770, 790, 791, 771, 771, 791, 792, 772, 772, 792, 793, 773, 773, 793, 794, 774, 774, 794, 795, 775, 775, 795, 796, 776, 776, 796, 797, 777, 777, 797, 798, 778, 778, 798, 799, 779, 779, 799, 780, 760, 780, 800, 801, 781, 781, 801, 802, 782, 782, 802, 803, 783, 783, 803, 804, 784, 784, 804, 805, 785, 785, 805, 806, 786, 786, 806, 807, 787, 787, 807, 808, 788, 788, 808, 809, 789, 789, 809, 810, 790, 790, 810, 811, 791, 791, 811, 812, 792, 792, 812, 813, 793, 793, 813, 814, 794, 794, 814, 815, 795, 795, 815, 816, 796, 796, 816, 817, 797, 797, 817, 818, 798, 798, 818, 819, 799, 799, 819, 800, 780, 800, 820, 821, 801, 801, 821, 822, 802, 802, 822, 823, 803, 803, 823, 824, 804, 804, 824, 825, 805, 805, 825, 826, 806, 806, 826, 827, 807, 807, 827, 828, 808, 808, 828, 829, 809, 809, 829, 830, 810, 810, 830, 831, 811, 811, 831, 832, 812, 812, 832, 833, 813, 813, 833, 834, 814, 814, 834, 835, 815, 815, 835, 836, 816, 816, 836, 837, 817, 817, 837, 838, 818, 818, 838, 839, 819, 819, 839, 820, 800, 820, 840, 841, 821, 821, 841, 842, 822, 822, 842, 843, 823, 823, 843, 844, 824, 824, 844, 845, 825, 825, 845, 846, 826, 826, 846, 847, 827, 827, 847, 848, 828, 828, 848, 849, 829, 829, 849, 850, 830, 830, 850, 851, 831, 831, 851, 852, 832, 832, 852, 853, 833, 833, 853, 854, 834, 834, 854, 855, 835, 835, 855, 856, 836, 836, 856, 857, 837, 837, 857, 858, 838, 838, 858, 859, 839, 839, 859, 840, 820, 840, 860, 861, 841, 841, 861, 862, 842, 842, 862, 863, 843, 843, 863, 864, 844, 844, 864, 865, 845, 845, 865, 866, 846, 846, 866, 867, 847, 847, 867, 868, 848, 848, 868, 869, 849, 849, 869, 870, 850, 850, 870, 871, 851, 851, 871, 872, 852, 852, 872, 873, 853, 853, 873, 874, 854, 854, 874, 875, 855, 855, 875, 876, 856, 856, 876, 877, 857, 857, 877, 878, 858, 858, 878, 879, 859, 859, 879, 860, 840, 860, 880, 881, 861, 861, 881, 882, 862, 862, 882, 883, 863, 863, 883, 884, 864, 864, 884, 885, 865, 865, 885, 886, 866, 866, 886, 887, 867, 867, 887, 888, 868, 868, 888, 889, 869, 869, 889, 890, 870, 870, 890, 891, 871, 871, 891, 892, 872, 872, 892, 893, 873, 873, 893, 894, 874, 874, 894, 895, 875, 875, 895, 896, 876, 876, 896, 897, 877, 877, 897, 898, 878, 878, 898, 899, 879, 879, 899, 880, 860, 880, 900, 901, 881, 881, 901, 902, 882, 882, 902, 903, 883, 883, 903, 904, 884, 884, 904, 905, 885, 885, 905, 906, 886, 886, 906, 907, 887, 887, 907, 908, 888, 888, 908, 909, 889, 889, 909, 910, 890, 890, 910, 911, 891, 891, 911, 912, 892, 892, 912, 913, 893, 893, 913, 914, 894, 894, 914, 915, 895, 895, 915, 916, 896, 896, 916, 917, 897, 897, 917, 918, 898, 898, 918, 919, 899, 899, 919, 900, 880, 900, 920, 921, 901, 901, 921, 922, 902, 902, 922, 923, 903, 903, 923, 924, 904, 904, 924, 925, 905, 905, 925, 926, 906, 906, 926, 927, 907, 907, 927, 928, 908, 908, 928, 929, 909, 909, 929, 930, 910, 910, 930, 931, 911, 911, 931, 932, 912, 912, 932, 933, 913, 913, 933, 934, 914, 914, 934, 935, 915, 915, 935, 936, 916, 916, 936, 937, 917, 917, 937, 938, 918, 918, 938, 939, 919, 919, 939, 920, 900, 920, 940, 941, 921, 921, 941, 942, 922, 922, 942, 943, 923, 923, 943, 944, 924, 924, 944, 945, 925, 925, 945, 946, 926, 926, 946, 947, 927, 927, 947, 948, 928, 928, 948, 949, 929, 929, 949, 950, 930, 930, 950, 951, 931, 931, 951, 952, 932, 932, 952, 953, 933, 933, 953, 954, 934, 934, 954, 955, 935, 935, 955, 956, 936, 936, 956, 957, 937, 937, 957, 958, 938, 938, 958, 959, 939, 939, 959, 940, 920, 940, 0, 1, 941, 941, 1, 2, 942, 942, 2, 3, 943, 943, 3, 4, 944, 944, 4, 5, 945, 945, 5, 6, 946, 946, 6, 7, 947, 947, 7, 8, 948, 948, 8, 9, 949, 949, 9, 10, 950, 950, 10, 11, 951, 951, 11, 12, 952, 952, 12, 13, 953, 953, 13, 14, 954, 954, 14, 15, 955, 955, 15, 16, 956, 956, 16, 17, 957, 957, 17, 18, 958, 958, 18, 19, 959, 959, 19, 0, 940]
+                rel material:binding = </World/BuoyDetection/Material_orange>
+                point3f[] points = [(0, 0.18, 0), (0.016995935, 0.17730811, 0), (0.03232819, 0.16949594, 0), (0.044495936, 0.15732819, 0), (0.05230811, 0.14199594, 0), (0.055, 0.125, 0), (0.05230811, 0.10800406, 0), (0.044495936, 0.09267181, 0), (0.03232819, 0.08050407, 0), (0.016995935, 0.072691895, 0), (6.735557e-18, 0.07, 0), (-0.016995935, 0.072691895, 0), (-0.03232819, 0.08050407, 0), (-0.044495936, 0.09267181, 0), (-0.05230811, 0.10800406, 0), (-0.055, 0.125, 0), (-0.05230811, 0.14199594, 0), (-0.044495936, 0.15732819, 0), (-0.03232819, 0.16949594, 0), (-0.016995935, 0.17730811, 0), (0, 0.17846008, 0.023494715), (0.016995935, 0.17579122, 0.023143353), (0.03232819, 0.16804588, 0.022123659), (0.044495936, 0.15598223, 0.020535449), (0.05230811, 0.14078113, 0.01853419), (0.055, 0.12393061, 0.016315773), (0.05230811, 0.10708007, 0.014097359), (0.044495936, 0.09187899, 0.012096099), (0.03232819, 0.07981534, 0.010507889), (0.016995935, 0.07207, 0.009488196), (6.735557e-18, 0.06940114, 0.009136833), (-0.016995935, 0.07207, 0.009488196), (-0.03232819, 0.07981534, 0.010507889), (-0.044495936, 0.09187899, 0.012096099), (-0.05230811, 0.10708007, 0.014097359), (-0.055, 0.12393061, 0.016315773), (-0.05230811, 0.14078113, 0.01853419), (-0.044495936, 0.15598223, 0.020535449), (-0.03232819, 0.16804588, 0.022123659), (-0.016995935, 0.17579122, 0.023143353), (0, 0.17386664, 0.04658743), (0.016995935, 0.17126648, 0.045890715), (0.03232819, 0.1637205, 0.043868776), (0.044495936, 0.15196736, 0.04071953), (0.05230811, 0.13715754, 0.03675125), (0.055, 0.12074073, 0.03235238), (0.05230811, 0.104323916, 0.02795351), (0.044495936, 0.0895141, 0.02398523), (0.03232819, 0.07776096, 0.020835984), (0.016995935, 0.07021497, 0.018814046), (6.735557e-18, 0.06761481, 0.018117333), (-0.016995935, 0.07021497, 0.018814046), (-0.03232819, 0.07776096, 0.020835984), (-0.044495936, 0.0895141, 0.02398523), (-0.05230811, 0.104323916, 0.02795351), (-0.055, 0.12074073, 0.03235238), (-0.05230811, 0.13715754, 0.03675125), (-0.044495936, 0.15196736, 0.04071953), (-0.03232819, 0.1637205, 0.043868776), (-0.016995935, 0.17126648, 0.045890715), (0, 0.16629831, 0.06888302), (0.016995935, 0.16381133, 0.06785288), (0.03232819, 0.15659383, 0.06486329), (0.044495936, 0.14535229, 0.06020689), (0.05230811, 0.13118714, 0.05433949), (0.055, 0.11548494, 0.04783543), (0.05230811, 0.09978274, 0.041331366), (0.044495936, 0.08561759, 0.035463966), (0.03232819, 0.07437606, 0.030807571), (0.016995935, 0.06715855, 0.027817983), (6.735557e-18, 0.06467157, 0.02678784), (-0.016995935, 0.06715855, 0.027817983), (-0.03232819, 0.07437606, 0.030807571), (-0.044495936, 0.08561759, 0.035463966), (-0.05230811, 0.09978274, 0.041331366), (-0.055, 0.11548494, 0.04783543), (-0.05230811, 0.13118714, 0.05433949), (-0.044495936, 0.14535229, 0.06020689), (-0.03232819, 0.15659383, 0.06486329), (-0.016995935, 0.16381133, 0.06785288), (0, 0.15588458, 0.09), (0.016995935, 0.15355332, 0.088654056), (0.03232819, 0.14678779, 0.08474797), (0.044495936, 0.13625021, 0.078664094), (0.05230811, 0.122972086, 0.07099797), (0.055, 0.10825317, 0.0625), (0.05230811, 0.09353426, 0.05400203), (0.044495936, 0.08025614, 0.046335906), (0.03232819, 0.06971856, 0.040252034), (0.016995935, 0.062953025, 0.036345948), (6.735557e-18, 0.06062178, 0.035), (-0.016995935, 0.062953025, 0.036345948), (-0.03232819, 0.06971856, 0.040252034), (-0.044495936, 0.08025614, 0.046335906), (-0.05230811, 0.09353426, 0.05400203), (-0.055, 0.10825317, 0.0625), (-0.05230811, 0.122972086, 0.07099797), (-0.044495936, 0.13625021, 0.078664094), (-0.03232819, 0.14678779, 0.08474797), (-0.016995935, 0.15355332, 0.088654056), (0, 0.1428036, 0.10957706), (0.016995935, 0.14066797, 0.107938334), (0.03232819, 0.13447016, 0.103182584), (0.044495936, 0.12481684, 0.095775336), (0.05230811, 0.11265295, 0.08644165), (0.055, 0.099169165, 0.07609518), (0.05230811, 0.08568539, 0.06574871), (0.044495936, 0.07352149, 0.056415025), (0.03232819, 0.06386817, 0.04900777), (0.016995935, 0.057670355, 0.04425202), (6.735557e-18, 0.055534735, 0.0426133), (-0.016995935, 0.057670355, 0.04425202), (-0.03232819, 0.06386817, 0.04900777), (-0.044495936, 0.07352149, 0.056415025), (-0.05230811, 0.08568539, 0.06574871), (-0.055, 0.099169165, 0.07609518), (-0.05230811, 0.11265295, 0.08644165), (-0.044495936, 0.12481684, 0.095775336), (-0.03232819, 0.13447016, 0.103182584), (-0.016995935, 0.14066797, 0.107938334), (0, 0.12727922, 0.12727922), (0.016995935, 0.12537576, 0.12537576), (0.03232819, 0.11985172, 0.11985172), (0.044495936, 0.11124783, 0.11124783), (0.05230811, 0.10040629, 0.10040629), (0.055, 0.088388346, 0.088388346), (0.05230811, 0.07637041, 0.07637041), (0.044495936, 0.06552887, 0.06552887), (0.03232819, 0.05692497, 0.05692497), (0.016995935, 0.05140093, 0.05140093), (6.735557e-18, 0.049497474, 0.049497474), (-0.016995935, 0.05140093, 0.05140093), (-0.03232819, 0.05692497, 0.05692497), (-0.044495936, 0.06552887, 0.06552887), (-0.05230811, 0.07637041, 0.07637041), (-0.055, 0.088388346, 0.088388346), (-0.05230811, 0.10040629, 0.10040629), (-0.044495936, 0.11124783, 0.11124783), (-0.03232819, 0.11985172, 0.11985172), (-0.016995935, 0.12537576, 0.12537576), (0, 0.10957706, 0.1428036), (0.016995935, 0.107938334, 0.14066797), (0.03232819, 0.103182584, 0.13447016), (0.044495936, 0.095775336, 0.12481684), (0.05230811, 0.08644165, 0.11265295), (0.055, 0.07609518, 0.099169165), (0.05230811, 0.06574871, 0.08568539), (0.044495936, 0.056415025, 0.07352149), (0.03232819, 0.04900777, 0.06386817), (0.016995935, 0.04425202, 0.057670355), (6.735557e-18, 0.0426133, 0.055534735), (-0.016995935, 0.04425202, 0.057670355), (-0.03232819, 0.04900777, 0.06386817), (-0.044495936, 0.056415025, 0.07352149), (-0.05230811, 0.06574871, 0.08568539), (-0.055, 0.07609518, 0.099169165), (-0.05230811, 0.08644165, 0.11265295), (-0.044495936, 0.095775336, 0.12481684), (-0.03232819, 0.103182584, 0.13447016), (-0.016995935, 0.107938334, 0.14066797), (0, 0.09, 0.15588458), (0.016995935, 0.088654056, 0.15355332), (0.03232819, 0.08474797, 0.14678779), (0.044495936, 0.078664094, 0.13625021), (0.05230811, 0.07099797, 0.122972086), (0.055, 0.0625, 0.10825317), (0.05230811, 0.05400203, 0.09353426), (0.044495936, 0.046335906, 0.08025614), (0.03232819, 0.040252034, 0.06971856), (0.016995935, 0.036345948, 0.062953025), (6.735557e-18, 0.035, 0.06062178), (-0.016995935, 0.036345948, 0.062953025), (-0.03232819, 0.040252034, 0.06971856), (-0.044495936, 0.046335906, 0.08025614), (-0.05230811, 0.05400203, 0.09353426), (-0.055, 0.0625, 0.10825317), (-0.05230811, 0.07099797, 0.122972086), (-0.044495936, 0.078664094, 0.13625021), (-0.03232819, 0.08474797, 0.14678779), (-0.016995935, 0.088654056, 0.15355332), (0, 0.06888302, 0.16629831), (0.016995935, 0.06785288, 0.16381133), (0.03232819, 0.06486329, 0.15659383), (0.044495936, 0.06020689, 0.14535229), (0.05230811, 0.05433949, 0.13118714), (0.055, 0.04783543, 0.11548494), (0.05230811, 0.041331366, 0.09978274), (0.044495936, 0.035463966, 0.08561759), (0.03232819, 0.030807571, 0.07437606), (0.016995935, 0.027817983, 0.06715855), (6.735557e-18, 0.02678784, 0.06467157), (-0.016995935, 0.027817983, 0.06715855), (-0.03232819, 0.030807571, 0.07437606), (-0.044495936, 0.035463966, 0.08561759), (-0.05230811, 0.041331366, 0.09978274), (-0.055, 0.04783543, 0.11548494), (-0.05230811, 0.05433949, 0.13118714), (-0.044495936, 0.06020689, 0.14535229), (-0.03232819, 0.06486329, 0.15659383), (-0.016995935, 0.06785288, 0.16381133), (0, 0.04658743, 0.17386664), (0.016995935, 0.045890715, 0.17126648), (0.03232819, 0.043868776, 0.1637205), (0.044495936, 0.04071953, 0.15196736), (0.05230811, 0.03675125, 0.13715754), (0.055, 0.03235238, 0.12074073), (0.05230811, 0.02795351, 0.104323916), (0.044495936, 0.02398523, 0.0895141), (0.03232819, 0.020835984, 0.07776096), (0.016995935, 0.018814046, 0.07021497), (6.735557e-18, 0.018117333, 0.06761481), (-0.016995935, 0.018814046, 0.07021497), (-0.03232819, 0.020835984, 0.07776096), (-0.044495936, 0.02398523, 0.0895141), (-0.05230811, 0.02795351, 0.104323916), (-0.055, 0.03235238, 0.12074073), (-0.05230811, 0.03675125, 0.13715754), (-0.044495936, 0.04071953, 0.15196736), (-0.03232819, 0.043868776, 0.1637205), (-0.016995935, 0.045890715, 0.17126648), (0, 0.023494715, 0.17846008), (0.016995935, 0.023143353, 0.17579122), (0.03232819, 0.022123659, 0.16804588), (0.044495936, 0.020535449, 0.15598223), (0.05230811, 0.01853419, 0.14078113), (0.055, 0.016315773, 0.12393061), (0.05230811, 0.014097359, 0.10708007), (0.044495936, 0.012096099, 0.09187899), (0.03232819, 0.010507889, 0.07981534), (0.016995935, 0.009488196, 0.07207), (6.735557e-18, 0.009136833, 0.06940114), (-0.016995935, 0.009488196, 0.07207), (-0.03232819, 0.010507889, 0.07981534), (-0.044495936, 0.012096099, 0.09187899), (-0.05230811, 0.014097359, 0.10708007), (-0.055, 0.016315773, 0.12393061), (-0.05230811, 0.01853419, 0.14078113), (-0.044495936, 0.020535449, 0.15598223), (-0.03232819, 0.022123659, 0.16804588), (-0.016995935, 0.023143353, 0.17579122), (0, 1.1021821e-17, 0.18), (0.016995935, 1.085699e-17, 0.17730811), (0.03232819, 1.0378633e-17, 0.16949594), (0.044495936, 9.633573e-18, 0.15732819), (0.05230811, 8.6947436e-18, 0.14199594), (0.055, 7.654043e-18, 0.125), (0.05230811, 6.6133417e-18, 0.10800406), (0.044495936, 5.674512e-18, 0.09267181), (0.03232819, 4.929452e-18, 0.08050407), (0.016995935, 4.4510944e-18, 0.072691895), (6.735557e-18, 4.286264e-18, 0.07), (-0.016995935, 4.4510944e-18, 0.072691895), (-0.03232819, 4.929452e-18, 0.08050407), (-0.044495936, 5.674512e-18, 0.09267181), (-0.05230811, 6.6133417e-18, 0.10800406), (-0.055, 7.654043e-18, 0.125), (-0.05230811, 8.6947436e-18, 0.14199594), (-0.044495936, 9.633573e-18, 0.15732819), (-0.03232819, 1.0378633e-17, 0.16949594), (-0.016995935, 1.085699e-17, 0.17730811), (0, -0.023494715, 0.17846008), (0.016995935, -0.023143353, 0.17579122), (0.03232819, -0.022123659, 0.16804588), (0.044495936, -0.020535449, 0.15598223), (0.05230811, -0.01853419, 0.14078113), (0.055, -0.016315773, 0.12393061), (0.05230811, -0.014097359, 0.10708007), (0.044495936, -0.012096099, 0.09187899), (0.03232819, -0.010507889, 0.07981534), (0.016995935, -0.009488196, 0.07207), (6.735557e-18, -0.009136833, 0.06940114), (-0.016995935, -0.009488196, 0.07207), (-0.03232819, -0.010507889, 0.07981534), (-0.044495936, -0.012096099, 0.09187899), (-0.05230811, -0.014097359, 0.10708007), (-0.055, -0.016315773, 0.12393061), (-0.05230811, -0.01853419, 0.14078113), (-0.044495936, -0.020535449, 0.15598223), (-0.03232819, -0.022123659, 0.16804588), (-0.016995935, -0.023143353, 0.17579122), (0, -0.04658743, 0.17386664), (0.016995935, -0.045890715, 0.17126648), (0.03232819, -0.043868776, 0.1637205), (0.044495936, -0.04071953, 0.15196736), (0.05230811, -0.03675125, 0.13715754), (0.055, -0.03235238, 0.12074073), (0.05230811, -0.02795351, 0.104323916), (0.044495936, -0.02398523, 0.0895141), (0.03232819, -0.020835984, 0.07776096), (0.016995935, -0.018814046, 0.07021497), (6.735557e-18, -0.018117333, 0.06761481), (-0.016995935, -0.018814046, 0.07021497), (-0.03232819, -0.020835984, 0.07776096), (-0.044495936, -0.02398523, 0.0895141), (-0.05230811, -0.02795351, 0.104323916), (-0.055, -0.03235238, 0.12074073), (-0.05230811, -0.03675125, 0.13715754), (-0.044495936, -0.04071953, 0.15196736), (-0.03232819, -0.043868776, 0.1637205), (-0.016995935, -0.045890715, 0.17126648), (0, -0.06888302, 0.16629831), (0.016995935, -0.06785288, 0.16381133), (0.03232819, -0.06486329, 0.15659383), (0.044495936, -0.06020689, 0.14535229), (0.05230811, -0.05433949, 0.13118714), (0.055, -0.04783543, 0.11548494), (0.05230811, -0.041331366, 0.09978274), (0.044495936, -0.035463966, 0.08561759), (0.03232819, -0.030807571, 0.07437606), (0.016995935, -0.027817983, 0.06715855), (6.735557e-18, -0.02678784, 0.06467157), (-0.016995935, -0.027817983, 0.06715855), (-0.03232819, -0.030807571, 0.07437606), (-0.044495936, -0.035463966, 0.08561759), (-0.05230811, -0.041331366, 0.09978274), (-0.055, -0.04783543, 0.11548494), (-0.05230811, -0.05433949, 0.13118714), (-0.044495936, -0.06020689, 0.14535229), (-0.03232819, -0.06486329, 0.15659383), (-0.016995935, -0.06785288, 0.16381133), (0, -0.09, 0.15588458), (0.016995935, -0.088654056, 0.15355332), (0.03232819, -0.08474797, 0.14678779), (0.044495936, -0.078664094, 0.13625021), (0.05230811, -0.07099797, 0.122972086), (0.055, -0.0625, 0.10825317), (0.05230811, -0.05400203, 0.09353426), (0.044495936, -0.046335906, 0.08025614), (0.03232819, -0.040252034, 0.06971856), (0.016995935, -0.036345948, 0.062953025), (6.735557e-18, -0.035, 0.06062178), (-0.016995935, -0.036345948, 0.062953025), (-0.03232819, -0.040252034, 0.06971856), (-0.044495936, -0.046335906, 0.08025614), (-0.05230811, -0.05400203, 0.09353426), (-0.055, -0.0625, 0.10825317), (-0.05230811, -0.07099797, 0.122972086), (-0.044495936, -0.078664094, 0.13625021), (-0.03232819, -0.08474797, 0.14678779), (-0.016995935, -0.088654056, 0.15355332), (0, -0.10957706, 0.1428036), (0.016995935, -0.107938334, 0.14066797), (0.03232819, -0.103182584, 0.13447016), (0.044495936, -0.095775336, 0.12481684), (0.05230811, -0.08644165, 0.11265295), (0.055, -0.07609518, 0.099169165), (0.05230811, -0.06574871, 0.08568539), (0.044495936, -0.056415025, 0.07352149), (0.03232819, -0.04900777, 0.06386817), (0.016995935, -0.04425202, 0.057670355), (6.735557e-18, -0.0426133, 0.055534735), (-0.016995935, -0.04425202, 0.057670355), (-0.03232819, -0.04900777, 0.06386817), (-0.044495936, -0.056415025, 0.07352149), (-0.05230811, -0.06574871, 0.08568539), (-0.055, -0.07609518, 0.099169165), (-0.05230811, -0.08644165, 0.11265295), (-0.044495936, -0.095775336, 0.12481684), (-0.03232819, -0.103182584, 0.13447016), (-0.016995935, -0.107938334, 0.14066797), (0, -0.12727922, 0.12727922), (0.016995935, -0.12537576, 0.12537576), (0.03232819, -0.11985172, 0.11985172), (0.044495936, -0.11124783, 0.11124783), (0.05230811, -0.10040629, 0.10040629), (0.055, -0.088388346, 0.088388346), (0.05230811, -0.07637041, 0.07637041), (0.044495936, -0.06552887, 0.06552887), (0.03232819, -0.05692497, 0.05692497), (0.016995935, -0.05140093, 0.05140093), (6.735557e-18, -0.049497474, 0.049497474), (-0.016995935, -0.05140093, 0.05140093), (-0.03232819, -0.05692497, 0.05692497), (-0.044495936, -0.06552887, 0.06552887), (-0.05230811, -0.07637041, 0.07637041), (-0.055, -0.088388346, 0.088388346), (-0.05230811, -0.10040629, 0.10040629), (-0.044495936, -0.11124783, 0.11124783), (-0.03232819, -0.11985172, 0.11985172), (-0.016995935, -0.12537576, 0.12537576), (0, -0.1428036, 0.10957706), (0.016995935, -0.14066797, 0.107938334), (0.03232819, -0.13447016, 0.103182584), (0.044495936, -0.12481684, 0.095775336), (0.05230811, -0.11265295, 0.08644165), (0.055, -0.099169165, 0.07609518), (0.05230811, -0.08568539, 0.06574871), (0.044495936, -0.07352149, 0.056415025), (0.03232819, -0.06386817, 0.04900777), (0.016995935, -0.057670355, 0.04425202), (6.735557e-18, -0.055534735, 0.0426133), (-0.016995935, -0.057670355, 0.04425202), (-0.03232819, -0.06386817, 0.04900777), (-0.044495936, -0.07352149, 0.056415025), (-0.05230811, -0.08568539, 0.06574871), (-0.055, -0.099169165, 0.07609518), (-0.05230811, -0.11265295, 0.08644165), (-0.044495936, -0.12481684, 0.095775336), (-0.03232819, -0.13447016, 0.103182584), (-0.016995935, -0.14066797, 0.107938334), (0, -0.15588458, 0.09), (0.016995935, -0.15355332, 0.088654056), (0.03232819, -0.14678779, 0.08474797), (0.044495936, -0.13625021, 0.078664094), (0.05230811, -0.122972086, 0.07099797), (0.055, -0.10825317, 0.0625), (0.05230811, -0.09353426, 0.05400203), (0.044495936, -0.08025614, 0.046335906), (0.03232819, -0.06971856, 0.040252034), (0.016995935, -0.062953025, 0.036345948), (6.735557e-18, -0.06062178, 0.035), (-0.016995935, -0.062953025, 0.036345948), (-0.03232819, -0.06971856, 0.040252034), (-0.044495936, -0.08025614, 0.046335906), (-0.05230811, -0.09353426, 0.05400203), (-0.055, -0.10825317, 0.0625), (-0.05230811, -0.122972086, 0.07099797), (-0.044495936, -0.13625021, 0.078664094), (-0.03232819, -0.14678779, 0.08474797), (-0.016995935, -0.15355332, 0.088654056), (0, -0.16629831, 0.06888302), (0.016995935, -0.16381133, 0.06785288), (0.03232819, -0.15659383, 0.06486329), (0.044495936, -0.14535229, 0.06020689), (0.05230811, -0.13118714, 0.05433949), (0.055, -0.11548494, 0.04783543), (0.05230811, -0.09978274, 0.041331366), (0.044495936, -0.08561759, 0.035463966), (0.03232819, -0.07437606, 0.030807571), (0.016995935, -0.06715855, 0.027817983), (6.735557e-18, -0.06467157, 0.02678784), (-0.016995935, -0.06715855, 0.027817983), (-0.03232819, -0.07437606, 0.030807571), (-0.044495936, -0.08561759, 0.035463966), (-0.05230811, -0.09978274, 0.041331366), (-0.055, -0.11548494, 0.04783543), (-0.05230811, -0.13118714, 0.05433949), (-0.044495936, -0.14535229, 0.06020689), (-0.03232819, -0.15659383, 0.06486329), (-0.016995935, -0.16381133, 0.06785288), (0, -0.17386664, 0.04658743), (0.016995935, -0.17126648, 0.045890715), (0.03232819, -0.1637205, 0.043868776), (0.044495936, -0.15196736, 0.04071953), (0.05230811, -0.13715754, 0.03675125), (0.055, -0.12074073, 0.03235238), (0.05230811, -0.104323916, 0.02795351), (0.044495936, -0.0895141, 0.02398523), (0.03232819, -0.07776096, 0.020835984), (0.016995935, -0.07021497, 0.018814046), (6.735557e-18, -0.06761481, 0.018117333), (-0.016995935, -0.07021497, 0.018814046), (-0.03232819, -0.07776096, 0.020835984), (-0.044495936, -0.0895141, 0.02398523), (-0.05230811, -0.104323916, 0.02795351), (-0.055, -0.12074073, 0.03235238), (-0.05230811, -0.13715754, 0.03675125), (-0.044495936, -0.15196736, 0.04071953), (-0.03232819, -0.1637205, 0.043868776), (-0.016995935, -0.17126648, 0.045890715), (0, -0.17846008, 0.023494715), (0.016995935, -0.17579122, 0.023143353), (0.03232819, -0.16804588, 0.022123659), (0.044495936, -0.15598223, 0.020535449), (0.05230811, -0.14078113, 0.01853419), (0.055, -0.12393061, 0.016315773), (0.05230811, -0.10708007, 0.014097359), (0.044495936, -0.09187899, 0.012096099), (0.03232819, -0.07981534, 0.010507889), (0.016995935, -0.07207, 0.009488196), (6.735557e-18, -0.06940114, 0.009136833), (-0.016995935, -0.07207, 0.009488196), (-0.03232819, -0.07981534, 0.010507889), (-0.044495936, -0.09187899, 0.012096099), (-0.05230811, -0.10708007, 0.014097359), (-0.055, -0.12393061, 0.016315773), (-0.05230811, -0.14078113, 0.01853419), (-0.044495936, -0.15598223, 0.020535449), (-0.03232819, -0.16804588, 0.022123659), (-0.016995935, -0.17579122, 0.023143353), (0, -0.18, 2.2043642e-17), (0.016995935, -0.17730811, 2.171398e-17), (0.03232819, -0.16949594, 2.0757265e-17), (0.044495936, -0.15732819, 1.9267146e-17), (0.05230811, -0.14199594, 1.7389487e-17), (0.055, -0.125, 1.5308086e-17), (0.05230811, -0.10800406, 1.3226683e-17), (0.044495936, -0.09267181, 1.1349024e-17), (0.03232819, -0.08050407, 9.858904e-18), (0.016995935, -0.072691895, 8.902189e-18), (6.735557e-18, -0.07, 8.572528e-18), (-0.016995935, -0.072691895, 8.902189e-18), (-0.03232819, -0.08050407, 9.858904e-18), (-0.044495936, -0.09267181, 1.1349024e-17), (-0.05230811, -0.10800406, 1.3226683e-17), (-0.055, -0.125, 1.5308086e-17), (-0.05230811, -0.14199594, 1.7389487e-17), (-0.044495936, -0.15732819, 1.9267146e-17), (-0.03232819, -0.16949594, 2.0757265e-17), (-0.016995935, -0.17730811, 2.171398e-17), (0, -0.17846008, -0.023494715), (0.016995935, -0.17579122, -0.023143353), (0.03232819, -0.16804588, -0.022123659), (0.044495936, -0.15598223, -0.020535449), (0.05230811, -0.14078113, -0.01853419), (0.055, -0.12393061, -0.016315773), (0.05230811, -0.10708007, -0.014097359), (0.044495936, -0.09187899, -0.012096099), (0.03232819, -0.07981534, -0.010507889), (0.016995935, -0.07207, -0.009488196), (6.735557e-18, -0.06940114, -0.009136833), (-0.016995935, -0.07207, -0.009488196), (-0.03232819, -0.07981534, -0.010507889), (-0.044495936, -0.09187899, -0.012096099), (-0.05230811, -0.10708007, -0.014097359), (-0.055, -0.12393061, -0.016315773), (-0.05230811, -0.14078113, -0.01853419), (-0.044495936, -0.15598223, -0.020535449), (-0.03232819, -0.16804588, -0.022123659), (-0.016995935, -0.17579122, -0.023143353), (0, -0.17386664, -0.04658743), (0.016995935, -0.17126648, -0.045890715), (0.03232819, -0.1637205, -0.043868776), (0.044495936, -0.15196736, -0.04071953), (0.05230811, -0.13715754, -0.03675125), (0.055, -0.12074073, -0.03235238), (0.05230811, -0.104323916, -0.02795351), (0.044495936, -0.0895141, -0.02398523), (0.03232819, -0.07776096, -0.020835984), (0.016995935, -0.07021497, -0.018814046), (6.735557e-18, -0.06761481, -0.018117333), (-0.016995935, -0.07021497, -0.018814046), (-0.03232819, -0.07776096, -0.020835984), (-0.044495936, -0.0895141, -0.02398523), (-0.05230811, -0.104323916, -0.02795351), (-0.055, -0.12074073, -0.03235238), (-0.05230811, -0.13715754, -0.03675125), (-0.044495936, -0.15196736, -0.04071953), (-0.03232819, -0.1637205, -0.043868776), (-0.016995935, -0.17126648, -0.045890715), (0, -0.16629831, -0.06888302), (0.016995935, -0.16381133, -0.06785288), (0.03232819, -0.15659383, -0.06486329), (0.044495936, -0.14535229, -0.06020689), (0.05230811, -0.13118714, -0.05433949), (0.055, -0.11548494, -0.04783543), (0.05230811, -0.09978274, -0.041331366), (0.044495936, -0.08561759, -0.035463966), (0.03232819, -0.07437606, -0.030807571), (0.016995935, -0.06715855, -0.027817983), (6.735557e-18, -0.06467157, -0.02678784), (-0.016995935, -0.06715855, -0.027817983), (-0.03232819, -0.07437606, -0.030807571), (-0.044495936, -0.08561759, -0.035463966), (-0.05230811, -0.09978274, -0.041331366), (-0.055, -0.11548494, -0.04783543), (-0.05230811, -0.13118714, -0.05433949), (-0.044495936, -0.14535229, -0.06020689), (-0.03232819, -0.15659383, -0.06486329), (-0.016995935, -0.16381133, -0.06785288), (0, -0.15588458, -0.09), (0.016995935, -0.15355332, -0.088654056), (0.03232819, -0.14678779, -0.08474797), (0.044495936, -0.13625021, -0.078664094), (0.05230811, -0.122972086, -0.07099797), (0.055, -0.10825317, -0.0625), (0.05230811, -0.09353426, -0.05400203), (0.044495936, -0.08025614, -0.046335906), (0.03232819, -0.06971856, -0.040252034), (0.016995935, -0.062953025, -0.036345948), (6.735557e-18, -0.06062178, -0.035), (-0.016995935, -0.062953025, -0.036345948), (-0.03232819, -0.06971856, -0.040252034), (-0.044495936, -0.08025614, -0.046335906), (-0.05230811, -0.09353426, -0.05400203), (-0.055, -0.10825317, -0.0625), (-0.05230811, -0.122972086, -0.07099797), (-0.044495936, -0.13625021, -0.078664094), (-0.03232819, -0.14678779, -0.08474797), (-0.016995935, -0.15355332, -0.088654056), (0, -0.1428036, -0.10957706), (0.016995935, -0.14066797, -0.107938334), (0.03232819, -0.13447016, -0.103182584), (0.044495936, -0.12481684, -0.095775336), (0.05230811, -0.11265295, -0.08644165), (0.055, -0.099169165, -0.07609518), (0.05230811, -0.08568539, -0.06574871), (0.044495936, -0.07352149, -0.056415025), (0.03232819, -0.06386817, -0.04900777), (0.016995935, -0.057670355, -0.04425202), (6.735557e-18, -0.055534735, -0.0426133), (-0.016995935, -0.057670355, -0.04425202), (-0.03232819, -0.06386817, -0.04900777), (-0.044495936, -0.07352149, -0.056415025), (-0.05230811, -0.08568539, -0.06574871), (-0.055, -0.099169165, -0.07609518), (-0.05230811, -0.11265295, -0.08644165), (-0.044495936, -0.12481684, -0.095775336), (-0.03232819, -0.13447016, -0.103182584), (-0.016995935, -0.14066797, -0.107938334), (0, -0.12727922, -0.12727922), (0.016995935, -0.12537576, -0.12537576), (0.03232819, -0.11985172, -0.11985172), (0.044495936, -0.11124783, -0.11124783), (0.05230811, -0.10040629, -0.10040629), (0.055, -0.088388346, -0.088388346), (0.05230811, -0.07637041, -0.07637041), (0.044495936, -0.06552887, -0.06552887), (0.03232819, -0.05692497, -0.05692497), (0.016995935, -0.05140093, -0.05140093), (6.735557e-18, -0.049497474, -0.049497474), (-0.016995935, -0.05140093, -0.05140093), (-0.03232819, -0.05692497, -0.05692497), (-0.044495936, -0.06552887, -0.06552887), (-0.05230811, -0.07637041, -0.07637041), (-0.055, -0.088388346, -0.088388346), (-0.05230811, -0.10040629, -0.10040629), (-0.044495936, -0.11124783, -0.11124783), (-0.03232819, -0.11985172, -0.11985172), (-0.016995935, -0.12537576, -0.12537576), (0, -0.10957706, -0.1428036), (0.016995935, -0.107938334, -0.14066797), (0.03232819, -0.103182584, -0.13447016), (0.044495936, -0.095775336, -0.12481684), (0.05230811, -0.08644165, -0.11265295), (0.055, -0.07609518, -0.099169165), (0.05230811, -0.06574871, -0.08568539), (0.044495936, -0.056415025, -0.07352149), (0.03232819, -0.04900777, -0.06386817), (0.016995935, -0.04425202, -0.057670355), (6.735557e-18, -0.0426133, -0.055534735), (-0.016995935, -0.04425202, -0.057670355), (-0.03232819, -0.04900777, -0.06386817), (-0.044495936, -0.056415025, -0.07352149), (-0.05230811, -0.06574871, -0.08568539), (-0.055, -0.07609518, -0.099169165), (-0.05230811, -0.08644165, -0.11265295), (-0.044495936, -0.095775336, -0.12481684), (-0.03232819, -0.103182584, -0.13447016), (-0.016995935, -0.107938334, -0.14066797), (0, -0.09, -0.15588458), (0.016995935, -0.088654056, -0.15355332), (0.03232819, -0.08474797, -0.14678779), (0.044495936, -0.078664094, -0.13625021), (0.05230811, -0.07099797, -0.122972086), (0.055, -0.0625, -0.10825317), (0.05230811, -0.05400203, -0.09353426), (0.044495936, -0.046335906, -0.08025614), (0.03232819, -0.040252034, -0.06971856), (0.016995935, -0.036345948, -0.062953025), (6.735557e-18, -0.035, -0.06062178), (-0.016995935, -0.036345948, -0.062953025), (-0.03232819, -0.040252034, -0.06971856), (-0.044495936, -0.046335906, -0.08025614), (-0.05230811, -0.05400203, -0.09353426), (-0.055, -0.0625, -0.10825317), (-0.05230811, -0.07099797, -0.122972086), (-0.044495936, -0.078664094, -0.13625021), (-0.03232819, -0.08474797, -0.14678779), (-0.016995935, -0.088654056, -0.15355332), (0, -0.06888302, -0.16629831), (0.016995935, -0.06785288, -0.16381133), (0.03232819, -0.06486329, -0.15659383), (0.044495936, -0.06020689, -0.14535229), (0.05230811, -0.05433949, -0.13118714), (0.055, -0.04783543, -0.11548494), (0.05230811, -0.041331366, -0.09978274), (0.044495936, -0.035463966, -0.08561759), (0.03232819, -0.030807571, -0.07437606), (0.016995935, -0.027817983, -0.06715855), (6.735557e-18, -0.02678784, -0.06467157), (-0.016995935, -0.027817983, -0.06715855), (-0.03232819, -0.030807571, -0.07437606), (-0.044495936, -0.035463966, -0.08561759), (-0.05230811, -0.041331366, -0.09978274), (-0.055, -0.04783543, -0.11548494), (-0.05230811, -0.05433949, -0.13118714), (-0.044495936, -0.06020689, -0.14535229), (-0.03232819, -0.06486329, -0.15659383), (-0.016995935, -0.06785288, -0.16381133), (0, -0.04658743, -0.17386664), (0.016995935, -0.045890715, -0.17126648), (0.03232819, -0.043868776, -0.1637205), (0.044495936, -0.04071953, -0.15196736), (0.05230811, -0.03675125, -0.13715754), (0.055, -0.03235238, -0.12074073), (0.05230811, -0.02795351, -0.104323916), (0.044495936, -0.02398523, -0.0895141), (0.03232819, -0.020835984, -0.07776096), (0.016995935, -0.018814046, -0.07021497), (6.735557e-18, -0.018117333, -0.06761481), (-0.016995935, -0.018814046, -0.07021497), (-0.03232819, -0.020835984, -0.07776096), (-0.044495936, -0.02398523, -0.0895141), (-0.05230811, -0.02795351, -0.104323916), (-0.055, -0.03235238, -0.12074073), (-0.05230811, -0.03675125, -0.13715754), (-0.044495936, -0.04071953, -0.15196736), (-0.03232819, -0.043868776, -0.1637205), (-0.016995935, -0.045890715, -0.17126648), (0, -0.023494715, -0.17846008), (0.016995935, -0.023143353, -0.17579122), (0.03232819, -0.022123659, -0.16804588), (0.044495936, -0.020535449, -0.15598223), (0.05230811, -0.01853419, -0.14078113), (0.055, -0.016315773, -0.12393061), (0.05230811, -0.014097359, -0.10708007), (0.044495936, -0.012096099, -0.09187899), (0.03232819, -0.010507889, -0.07981534), (0.016995935, -0.009488196, -0.07207), (6.735557e-18, -0.009136833, -0.06940114), (-0.016995935, -0.009488196, -0.07207), (-0.03232819, -0.010507889, -0.07981534), (-0.044495936, -0.012096099, -0.09187899), (-0.05230811, -0.014097359, -0.10708007), (-0.055, -0.016315773, -0.12393061), (-0.05230811, -0.01853419, -0.14078113), (-0.044495936, -0.020535449, -0.15598223), (-0.03232819, -0.022123659, -0.16804588), (-0.016995935, -0.023143353, -0.17579122), (0, -3.3065463e-17, -0.18), (0.016995935, -3.257097e-17, -0.17730811), (0.03232819, -3.11359e-17, -0.16949594), (0.044495936, -2.8900718e-17, -0.15732819), (0.05230811, -2.608423e-17, -0.14199594), (0.055, -2.2962127e-17, -0.125), (0.05230811, -1.9840025e-17, -0.10800406), (0.044495936, -1.7023536e-17, -0.09267181), (0.03232819, -1.4788356e-17, -0.08050407), (0.016995935, -1.3353284e-17, -0.072691895), (6.735557e-18, -1.28587915e-17, -0.07), (-0.016995935, -1.3353284e-17, -0.072691895), (-0.03232819, -1.4788356e-17, -0.08050407), (-0.044495936, -1.7023536e-17, -0.09267181), (-0.05230811, -1.9840025e-17, -0.10800406), (-0.055, -2.2962127e-17, -0.125), (-0.05230811, -2.608423e-17, -0.14199594), (-0.044495936, -2.8900718e-17, -0.15732819), (-0.03232819, -3.11359e-17, -0.16949594), (-0.016995935, -3.257097e-17, -0.17730811), (0, 0.023494715, -0.17846008), (0.016995935, 0.023143353, -0.17579122), (0.03232819, 0.022123659, -0.16804588), (0.044495936, 0.020535449, -0.15598223), (0.05230811, 0.01853419, -0.14078113), (0.055, 0.016315773, -0.12393061), (0.05230811, 0.014097359, -0.10708007), (0.044495936, 0.012096099, -0.09187899), (0.03232819, 0.010507889, -0.07981534), (0.016995935, 0.009488196, -0.07207), (6.735557e-18, 0.009136833, -0.06940114), (-0.016995935, 0.009488196, -0.07207), (-0.03232819, 0.010507889, -0.07981534), (-0.044495936, 0.012096099, -0.09187899), (-0.05230811, 0.014097359, -0.10708007), (-0.055, 0.016315773, -0.12393061), (-0.05230811, 0.01853419, -0.14078113), (-0.044495936, 0.020535449, -0.15598223), (-0.03232819, 0.022123659, -0.16804588), (-0.016995935, 0.023143353, -0.17579122), (0, 0.04658743, -0.17386664), (0.016995935, 0.045890715, -0.17126648), (0.03232819, 0.043868776, -0.1637205), (0.044495936, 0.04071953, -0.15196736), (0.05230811, 0.03675125, -0.13715754), (0.055, 0.03235238, -0.12074073), (0.05230811, 0.02795351, -0.104323916), (0.044495936, 0.02398523, -0.0895141), (0.03232819, 0.020835984, -0.07776096), (0.016995935, 0.018814046, -0.07021497), (6.735557e-18, 0.018117333, -0.06761481), (-0.016995935, 0.018814046, -0.07021497), (-0.03232819, 0.020835984, -0.07776096), (-0.044495936, 0.02398523, -0.0895141), (-0.05230811, 0.02795351, -0.104323916), (-0.055, 0.03235238, -0.12074073), (-0.05230811, 0.03675125, -0.13715754), (-0.044495936, 0.04071953, -0.15196736), (-0.03232819, 0.043868776, -0.1637205), (-0.016995935, 0.045890715, -0.17126648), (0, 0.06888302, -0.16629831), (0.016995935, 0.06785288, -0.16381133), (0.03232819, 0.06486329, -0.15659383), (0.044495936, 0.06020689, -0.14535229), (0.05230811, 0.05433949, -0.13118714), (0.055, 0.04783543, -0.11548494), (0.05230811, 0.041331366, -0.09978274), (0.044495936, 0.035463966, -0.08561759), (0.03232819, 0.030807571, -0.07437606), (0.016995935, 0.027817983, -0.06715855), (6.735557e-18, 0.02678784, -0.06467157), (-0.016995935, 0.027817983, -0.06715855), (-0.03232819, 0.030807571, -0.07437606), (-0.044495936, 0.035463966, -0.08561759), (-0.05230811, 0.041331366, -0.09978274), (-0.055, 0.04783543, -0.11548494), (-0.05230811, 0.05433949, -0.13118714), (-0.044495936, 0.06020689, -0.14535229), (-0.03232819, 0.06486329, -0.15659383), (-0.016995935, 0.06785288, -0.16381133), (0, 0.09, -0.15588458), (0.016995935, 0.088654056, -0.15355332), (0.03232819, 0.08474797, -0.14678779), (0.044495936, 0.078664094, -0.13625021), (0.05230811, 0.07099797, -0.122972086), (0.055, 0.0625, -0.10825317), (0.05230811, 0.05400203, -0.09353426), (0.044495936, 0.046335906, -0.08025614), (0.03232819, 0.040252034, -0.06971856), (0.016995935, 0.036345948, -0.062953025), (6.735557e-18, 0.035, -0.06062178), (-0.016995935, 0.036345948, -0.062953025), (-0.03232819, 0.040252034, -0.06971856), (-0.044495936, 0.046335906, -0.08025614), (-0.05230811, 0.05400203, -0.09353426), (-0.055, 0.0625, -0.10825317), (-0.05230811, 0.07099797, -0.122972086), (-0.044495936, 0.078664094, -0.13625021), (-0.03232819, 0.08474797, -0.14678779), (-0.016995935, 0.088654056, -0.15355332), (0, 0.10957706, -0.1428036), (0.016995935, 0.107938334, -0.14066797), (0.03232819, 0.103182584, -0.13447016), (0.044495936, 0.095775336, -0.12481684), (0.05230811, 0.08644165, -0.11265295), (0.055, 0.07609518, -0.099169165), (0.05230811, 0.06574871, -0.08568539), (0.044495936, 0.056415025, -0.07352149), (0.03232819, 0.04900777, -0.06386817), (0.016995935, 0.04425202, -0.057670355), (6.735557e-18, 0.0426133, -0.055534735), (-0.016995935, 0.04425202, -0.057670355), (-0.03232819, 0.04900777, -0.06386817), (-0.044495936, 0.056415025, -0.07352149), (-0.05230811, 0.06574871, -0.08568539), (-0.055, 0.07609518, -0.099169165), (-0.05230811, 0.08644165, -0.11265295), (-0.044495936, 0.095775336, -0.12481684), (-0.03232819, 0.103182584, -0.13447016), (-0.016995935, 0.107938334, -0.14066797), (0, 0.12727922, -0.12727922), (0.016995935, 0.12537576, -0.12537576), (0.03232819, 0.11985172, -0.11985172), (0.044495936, 0.11124783, -0.11124783), (0.05230811, 0.10040629, -0.10040629), (0.055, 0.088388346, -0.088388346), (0.05230811, 0.07637041, -0.07637041), (0.044495936, 0.06552887, -0.06552887), (0.03232819, 0.05692497, -0.05692497), (0.016995935, 0.05140093, -0.05140093), (6.735557e-18, 0.049497474, -0.049497474), (-0.016995935, 0.05140093, -0.05140093), (-0.03232819, 0.05692497, -0.05692497), (-0.044495936, 0.06552887, -0.06552887), (-0.05230811, 0.07637041, -0.07637041), (-0.055, 0.088388346, -0.088388346), (-0.05230811, 0.10040629, -0.10040629), (-0.044495936, 0.11124783, -0.11124783), (-0.03232819, 0.11985172, -0.11985172), (-0.016995935, 0.12537576, -0.12537576), (0, 0.1428036, -0.10957706), (0.016995935, 0.14066797, -0.107938334), (0.03232819, 0.13447016, -0.103182584), (0.044495936, 0.12481684, -0.095775336), (0.05230811, 0.11265295, -0.08644165), (0.055, 0.099169165, -0.07609518), (0.05230811, 0.08568539, -0.06574871), (0.044495936, 0.07352149, -0.056415025), (0.03232819, 0.06386817, -0.04900777), (0.016995935, 0.057670355, -0.04425202), (6.735557e-18, 0.055534735, -0.0426133), (-0.016995935, 0.057670355, -0.04425202), (-0.03232819, 0.06386817, -0.04900777), (-0.044495936, 0.07352149, -0.056415025), (-0.05230811, 0.08568539, -0.06574871), (-0.055, 0.099169165, -0.07609518), (-0.05230811, 0.11265295, -0.08644165), (-0.044495936, 0.12481684, -0.095775336), (-0.03232819, 0.13447016, -0.103182584), (-0.016995935, 0.14066797, -0.107938334), (0, 0.15588458, -0.09), (0.016995935, 0.15355332, -0.088654056), (0.03232819, 0.14678779, -0.08474797), (0.044495936, 0.13625021, -0.078664094), (0.05230811, 0.122972086, -0.07099797), (0.055, 0.10825317, -0.0625), (0.05230811, 0.09353426, -0.05400203), (0.044495936, 0.08025614, -0.046335906), (0.03232819, 0.06971856, -0.040252034), (0.016995935, 0.062953025, -0.036345948), (6.735557e-18, 0.06062178, -0.035), (-0.016995935, 0.062953025, -0.036345948), (-0.03232819, 0.06971856, -0.040252034), (-0.044495936, 0.08025614, -0.046335906), (-0.05230811, 0.09353426, -0.05400203), (-0.055, 0.10825317, -0.0625), (-0.05230811, 0.122972086, -0.07099797), (-0.044495936, 0.13625021, -0.078664094), (-0.03232819, 0.14678779, -0.08474797), (-0.016995935, 0.15355332, -0.088654056), (0, 0.16629831, -0.06888302), (0.016995935, 0.16381133, -0.06785288), (0.03232819, 0.15659383, -0.06486329), (0.044495936, 0.14535229, -0.06020689), (0.05230811, 0.13118714, -0.05433949), (0.055, 0.11548494, -0.04783543), (0.05230811, 0.09978274, -0.041331366), (0.044495936, 0.08561759, -0.035463966), (0.03232819, 0.07437606, -0.030807571), (0.016995935, 0.06715855, -0.027817983), (6.735557e-18, 0.06467157, -0.02678784), (-0.016995935, 0.06715855, -0.027817983), (-0.03232819, 0.07437606, -0.030807571), (-0.044495936, 0.08561759, -0.035463966), (-0.05230811, 0.09978274, -0.041331366), (-0.055, 0.11548494, -0.04783543), (-0.05230811, 0.13118714, -0.05433949), (-0.044495936, 0.14535229, -0.06020689), (-0.03232819, 0.15659383, -0.06486329), (-0.016995935, 0.16381133, -0.06785288), (0, 0.17386664, -0.04658743), (0.016995935, 0.17126648, -0.045890715), (0.03232819, 0.1637205, -0.043868776), (0.044495936, 0.15196736, -0.04071953), (0.05230811, 0.13715754, -0.03675125), (0.055, 0.12074073, -0.03235238), (0.05230811, 0.104323916, -0.02795351), (0.044495936, 0.0895141, -0.02398523), (0.03232819, 0.07776096, -0.020835984), (0.016995935, 0.07021497, -0.018814046), (6.735557e-18, 0.06761481, -0.018117333), (-0.016995935, 0.07021497, -0.018814046), (-0.03232819, 0.07776096, -0.020835984), (-0.044495936, 0.0895141, -0.02398523), (-0.05230811, 0.104323916, -0.02795351), (-0.055, 0.12074073, -0.03235238), (-0.05230811, 0.13715754, -0.03675125), (-0.044495936, 0.15196736, -0.04071953), (-0.03232819, 0.1637205, -0.043868776), (-0.016995935, 0.17126648, -0.045890715), (0, 0.17846008, -0.023494715), (0.016995935, 0.17579122, -0.023143353), (0.03232819, 0.16804588, -0.022123659), (0.044495936, 0.15598223, -0.020535449), (0.05230811, 0.14078113, -0.01853419), (0.055, 0.12393061, -0.016315773), (0.05230811, 0.10708007, -0.014097359), (0.044495936, 0.09187899, -0.012096099), (0.03232819, 0.07981534, -0.010507889), (0.016995935, 0.07207, -0.009488196), (6.735557e-18, 0.06940114, -0.009136833), (-0.016995935, 0.07207, -0.009488196), (-0.03232819, 0.07981534, -0.010507889), (-0.044495936, 0.09187899, -0.012096099), (-0.05230811, 0.10708007, -0.014097359), (-0.055, 0.12393061, -0.016315773), (-0.05230811, 0.14078113, -0.01853419), (-0.044495936, 0.15598223, -0.020535449), (-0.03232819, 0.16804588, -0.022123659), (-0.016995935, 0.17579122, -0.023143353)]
+                uniform token subdivisionScheme = "none"
+            }
+        }
+
+        def Xform "CrossbarMarker" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "buoy"
+            string semantic:Semantics:params:semanticType = "class"
+            token visibility = "inherited"
+            float3 xformOp:scale:variation = (0.98639995, 0.98639995, 0.98639995)
+            double3 xformOp:translate = (0.004752312783056684, 0.30761374212454184, 1.097312728467753)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale:variation"]
+
+            def Cube "Float" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/BuoyDetection/Material_white>
+                double size = 2
+                float3 xformOp:scale = (0.08, 0.2, 0.075)
+                double3 xformOp:translate = (0, 0, -0.08)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cylinder "Pole" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform token axis = "Z"
+                double height = 2
+                rel material:binding = </World/BuoyDetection/Material_blue>
+                double radius = 1
+                float3 xformOp:scale = (0.018, 0.018, 0.2)
+                double3 xformOp:translate = (0, 0, 0.08)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+
+            def Cube "Flag" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/BuoyDetection/Material_orange>
+                double size = 2
+                float3 xformOp:scale = (0.012, 0.095, 0.055)
+                double3 xformOp:translate = (0, 0.085, 0.25)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+        }
+    }
+
+    over "SemanticObjects"
+    {
+        over "YellowPipe" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "pipe"
+            string semantic:Semantics:params:semanticType = "class"
+            float3 xformOp:scale:variation = (1.0723618, 1.0723618, 1.0723618)
+            double3 xformOp:translate = (0.018999923054100393, -1.0132432999343581, 0.9531215262890531)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale:variation"]
+        }
+
+        over "RedBox" (
+            prepend apiSchemas = ["SemanticsAPI:Semantics"]
+        )
+        {
+            string semantic:Semantics:params:semanticData = "box"
+            string semantic:Semantics:params:semanticType = "class"
+            float3 xformOp:scale:variation = (1.0685797, 1.0685797, 1.0685797)
+            double3 xformOp:translate = (0.3243206879843787, 0.1700649361295999, 0.8508405000773962)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale", "xformOp:scale:variation"]
+        }
+
+        over "BluePipe"
+        {
+            token visibility = "invisible"
+        }
+
+        over "YellowBox"
+        {
+            token visibility = "invisible"
+        }
+    }
+
+    def Camera "BuoyExperimentCamera"
+    {
+        float2 clippingRange = (0.08, 15)
+        float focalLength = 10.4775
+        float verticalAperture = 11.787188
+        quatd xformOp:orient = (-0.38180240988731384, -0.4703291356563568, 0.6177133321762085, 0.5014455318450928)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (-1.3245726823806763, 0.36555585265159607, 0.8813804388046265)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def SphereLight "BuoyExperimentLamp"
+    {
+        color3f inputs:color = (1, 0.97, 0.92)
+        float inputs:intensity = 10000
+        bool inputs:normalize = 1
+        float inputs:radius = 0.04
+        double3 xformOp:translate = (-1.277403773488665, 0.3525381726322914, 0.8916583954305612)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+
+def OmniGraph "Orchestrator" (
+    hide_in_stage_window = true
+)
+{
+    token evaluationMode = "Automatic"
+    token evaluator:type = "push"
+    token fabricCacheBacking = "StageWithoutHistory"
+    int2 fileFormatVersion = (1, 9)
+    token pipelineStage = "pipelineStageSimulation"
+
+    def OmniGraphNode "OgnReadFabricTime"
+    {
+        token node:type = "omni.replicator.core.ReadFabricTime"
+        int node:typeVersion = 1
+        custom uint64 outputs:fabricFrameTimeDenominator
+        custom int64 outputs:fabricFrameTimeNumerator
+    }
+}
+

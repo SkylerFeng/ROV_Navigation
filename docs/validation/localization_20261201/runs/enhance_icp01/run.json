@@ -1,9 +1,0 @@
-{
-  "capture": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/probe02",
-  "imu": true,
-  "degrade": "none",
-  "rate": 2.0,
-  "enhance": true,
-  "database_input": null,
-  "config_sha256": "a06e198cf4541d0ea2b9481be97b2d15017bf0936ab062bf8fbffbd20cfcda34"
-}

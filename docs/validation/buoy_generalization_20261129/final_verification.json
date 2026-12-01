@@ -1,0 +1,15 @@
+{
+  "checked_at_utc": "2026-11-29T09:16:35.876725+00:00",
+  "script_ast": true,
+  "json_and_document_links": true,
+  "snapshot_matches_current_scripts": true,
+  "frozen_model_hashes": true,
+  "all_4_simulation_metrics_recomputed": true,
+  "corrected_and_posthoc_real_metrics_recomputed": true,
+  "photo_licenses_authors_and_hashes": true,
+  "plot_files_readable": true,
+  "reproduction_shell_syntax": true,
+  "git_diff_check": true,
+  "no_new_training": true,
+  "no_new_git_commit_or_push": true
+}

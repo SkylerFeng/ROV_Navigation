@@ -1,0 +1,18 @@
+test_first_completion_does_not_publish_final_result (test_semantic_mission.LifecycleTests) ... ok
+test_launcher_mission_check_starts_no_children (test_semantic_mission.LifecycleTests) ... ok
+test_stale_stage_evidence_is_failure_not_skip (test_semantic_mission.LifecycleTests) ... ok
+test_transition_keeps_map_resets_target_confirmation_and_coverage (test_semantic_mission.LifecycleTests) ... ok
+test_transition_waits_while_speed_is_high (test_semantic_mission.LifecycleTests) ... ok
+test_coordinates_skip_policy_and_unsafe_ids_rejected (test_semantic_mission.MissionTests) ... ok
+test_failure_stops_at_first_incomplete_step (test_semantic_mission.MissionTests) ... ok
+test_invalidation_retains_geometry_and_ids (test_semantic_mission.MissionTests) ... ok
+test_rejected_resolution_has_no_steps (test_semantic_mission.MissionTests) ... ok
+test_sequence_requires_explicit_supported_targets (test_semantic_mission.MissionTests) ... ok
+test_stage_task_cannot_mutate_base (test_semantic_mission.MissionTests) ... ok
+test_success_order_and_revisit (test_semantic_mission.MissionTests) ... ok
+test_wrong_target_and_report_cannot_advance (test_semantic_mission.MissionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.287s
+
+OK

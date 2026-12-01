@@ -1,0 +1,116 @@
+{
+  "phase": "VERIFY",
+  "coarse_region_xyxy": null,
+  "region_name": null,
+  "effective_region_xyxy": null,
+  "alternative_region_index": -1,
+  "search_elapsed_s": 0.0,
+  "search_expansion": 0,
+  "search_events": [],
+  "visited_viewpoints": [
+    "frontier_96_96"
+  ],
+  "viewpoint_attempts": {
+    "frontier_96_96": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": true,
+      "last_failure_s": null
+    },
+    "frontier_176_96": {
+      "attempts": 1,
+      "failures": 0,
+      "visited": false,
+      "last_failure_s": null
+    }
+  },
+  "region_evidence": null,
+  "recent_results": [
+    {
+      "tool_id": 1,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 0.300000015,
+      "observation_id": 1,
+      "status": "SUCCEEDED",
+      "reason": "target_observed",
+      "ended_s": 9.900000516,
+      "duration_s": 9.600000501
+    },
+    {
+      "tool_id": 2,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "started_s": 10.000000521,
+      "observation_id": 2,
+      "status": "ABORTED",
+      "reason": "category_conflict_reobserve",
+      "ended_s": 27.400001429,
+      "duration_s": 17.400000908
+    },
+    {
+      "tool_id": 3,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 27.500001434,
+      "observation_id": 3,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 41.900002185,
+      "duration_s": 14.400000750999997
+    },
+    {
+      "tool_id": 4,
+      "action": "explore",
+      "candidate_id": "frontier_96_96",
+      "object_id": null,
+      "started_s": 42.00000219,
+      "observation_id": 4,
+      "status": "SUCCEEDED",
+      "reason": "exploration_waypoint_reached",
+      "ended_s": 70.300003666,
+      "duration_s": 28.300001476
+    },
+    {
+      "tool_id": 5,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 70.466670341,
+      "observation_id": 5,
+      "status": "SUCCEEDED",
+      "reason": "scan_completed",
+      "ended_s": 92.700004834,
+      "duration_s": 22.233334493
+    },
+    {
+      "tool_id": 6,
+      "action": "explore",
+      "candidate_id": "frontier_176_96",
+      "object_id": null,
+      "started_s": 92.800004839,
+      "observation_id": 6,
+      "status": "ABORTED",
+      "reason": "target_observed_while_exploring",
+      "ended_s": 103.700005408,
+      "duration_s": 10.900000569
+    },
+    {
+      "tool_id": 7,
+      "action": "approach",
+      "candidate_id": "approach_obj_003",
+      "object_id": "obj_003",
+      "started_s": 103.900005418,
+      "observation_id": 8,
+      "status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "ended_s": 117.100006107,
+      "duration_s": 13.200000688999992
+    }
+  ],
+  "consecutive_holds": 0,
+  "max_consecutive_holds": 3
+}

@@ -1,0 +1,63 @@
+{
+  "sha256": {
+    "/home/ache/Coding/rov_navigation/logs/buoy_models/yolov8s-worldv2.pt": "9b2c17ab6124a913e9b3a5c170617920d91b0f01111a8479da69f00e2cf27792",
+    "/home/ache/Coding/rov_navigation/artifacts/detectors/hardening_20261116/best.onnx": "9538df1b1f64d4ea8e760878aef6adbaaf4bf0f0c7a2c06bdb0db74a22b597b0",
+    "/home/ache/Coding/rov_navigation/scripts/evaluate_buoy_detection.py": "8a95e76a25ca8632838930a1e4c9ce45b1511191d5be727bd61a33f95ad558cb",
+    "logs/buoy_iteration_20261129/no_water/annotations.json": "fb78d1012f2e73008b0b89372ead2ef7f9d1226a86cf60316587f7c2e3947be7",
+    "logs/buoy_iteration_20261129/no_water/underwater/targets_level_1m.png": "0143b1f9f9217248f8469430a2cc39da02478f2797b5133ee6f0e988c8853275",
+    "logs/buoy_iteration_20261129/no_water/underwater/targets_oblique_1m.png": "8845aba4e4b00448b9cac981956b1852df30497fdd7d91a67012ff0eef925371",
+    "logs/buoy_iteration_20261129/no_water/underwater/targets_upward_1m.png": "c7095c175551104b04da9da0e2ddcb3688938274dedef42446b4542d778c9955",
+    "logs/buoy_iteration_20261129/no_water/underwater/targets_level_2m.png": "89283d08c1a6bf8f980147359fe489a87dc6c71e12ae6ca23409249580d73d55",
+    "logs/buoy_iteration_20261129/no_water/underwater/targets_oblique_2m.png": "b30c21655eb18bafcacd7b4f016c6bf78c9534a07c4b14a534ea926732b75833",
+    "logs/buoy_iteration_20261129/no_water/underwater/targets_upward_2m.png": "64d89b2a2f57c4be35a04a327596c2c35be35a7a9e3201e5243e6f5c93f14de6",
+    "logs/buoy_iteration_20261129/no_water/underwater/targets_level_3m.png": "f28edbe7fa75661c3aebfcc2bbb302e1062964475094fbfb6bd61a092cc2f2c1",
+    "logs/buoy_iteration_20261129/no_water/underwater/targets_oblique_3m.png": "7297a9783812f219d1cddb53abd76ed8168bf698ccbcfdcae68243f167b96d6d",
+    "logs/buoy_iteration_20261129/no_water/underwater/targets_upward_3m.png": "659715c728287d52418c5fcb912dcbd14e89920eab5433540ab2641917ea0790",
+    "logs/buoy_iteration_20261129/no_water/underwater/negative_level_1m.png": "a7014e5987a02571b0a690dc3c51b0526b4ece0bb5c1ff714aeb67e0743e299d",
+    "logs/buoy_iteration_20261129/no_water/underwater/negative_upward_1m.png": "fb547a99c04ed4e39763bd04d6583efa73ea3585925f69cafad7c8c617b50e05",
+    "logs/buoy_iteration_20261129/no_water/underwater/negative_level_2m.png": "5d6cc29d2bff6d689b096fb80a2bae883364d369174079ddcd4d53179da2905b",
+    "logs/buoy_iteration_20261129/no_water/underwater/negative_upward_2m.png": "7f447e4bd114aef2592ad17b39fab6c44879720a132864c58ae5cfd590c02e39",
+    "logs/buoy_iteration_20261129/no_water/underwater/negative_level_3m.png": "0b7a2ff2ee2707913ae0dd8f2c24973113f71754f63521810fc06ba9505cf348",
+    "logs/buoy_iteration_20261129/no_water/underwater/negative_upward_3m.png": "990497ae594d120368739aee413c0d76b4499990aaf31d2e323de5cbc9477678",
+    "logs/buoy_iteration_20261129/no_water/reference/targets_level_1m.png": "f1dc2ff9ce33e8c0e63fa6d516daee35f463f3c11309c3ad65fb8502178535e3",
+    "logs/buoy_iteration_20261129/no_water/reference/targets_oblique_1m.png": "28131a035faebe0acf17c9492f20c59813a7a5a90fba95d008157c7f3e9d8e90",
+    "logs/buoy_iteration_20261129/no_water/reference/targets_upward_1m.png": "10740ecf5b080600dd8674c4236fb7f14765220684ed86f388d4615af347b71f",
+    "logs/buoy_iteration_20261129/no_water/reference/targets_level_2m.png": "2a5e0e235464144312b10f491f262c781c75b2c562c5c4c1a47687f5d3bddcc4",
+    "logs/buoy_iteration_20261129/no_water/reference/targets_oblique_2m.png": "7d01f1e76a6d1db98a2b7685fc0f73dd5c396c5d34406b51761351b212962cf3",
+    "logs/buoy_iteration_20261129/no_water/reference/targets_upward_2m.png": "d3716b6164dc8d0c60f5fdb5fcc83d271a8a8bc60aa61a3bdc178b41790dee88",
+    "logs/buoy_iteration_20261129/no_water/reference/targets_level_3m.png": "f44321bc4f9ba1067990c5278a1cbaf08688c62e2eb9c52be38b12191e2bf214",
+    "logs/buoy_iteration_20261129/no_water/reference/targets_oblique_3m.png": "82b934946fa8bc2d82c786f32c8920654ad10f4bb5b224253cd1a2b561d03462",
+    "logs/buoy_iteration_20261129/no_water/reference/targets_upward_3m.png": "07dfcb81b3034329bb5edef6ea3128f7c0c3f98441871865fdad2ab7a023949c",
+    "logs/buoy_iteration_20261129/no_water/reference/negative_level_1m.png": "ee10a5529997d49ed386c0343a598dda5d45f4bf1427828bf8f26fa0eb91999c",
+    "logs/buoy_iteration_20261129/no_water/reference/negative_upward_1m.png": "ee601c3398f495a81d866e5e0ac11914b1f7388c4e022b39eea14a043cfd5afb",
+    "logs/buoy_iteration_20261129/no_water/reference/negative_level_2m.png": "1d6bac5dbd550cf6523fcbd8496eb68f78d0d36620c0f99e55f3e16338ad6805",
+    "logs/buoy_iteration_20261129/no_water/reference/negative_upward_2m.png": "26e57971a020ef8a73a522b4274cf96ea574e043f093fa319ca7051ad1c32cee",
+    "logs/buoy_iteration_20261129/no_water/reference/negative_level_3m.png": "a74f9963d6628d7f2a4b4093ba9e48decfcbb4f0930c4ac62fc127f5514996ba",
+    "logs/buoy_iteration_20261129/no_water/reference/negative_upward_3m.png": "767501e92bb8b560ac8e5d81f82c8167ea10890586a5155f29e4753aaf9dea20"
+  },
+  "torch": "2.7.0+cu128",
+  "ultralytics": "8.4.202",
+  "prompts": {
+    "world_nouns": {
+      "buoy": "buoy",
+      "pipe": "pipe",
+      "box": "box",
+      "bottle": "bottle"
+    },
+    "world_descriptive": {
+      "a floating buoy": "buoy",
+      "a mooring buoy": "buoy",
+      "a fishing float": "buoy",
+      "a pipe": "pipe",
+      "a box": "box",
+      "a bottle": "bottle"
+    }
+  },
+  "device": "cpu",
+  "threads": 2,
+  "imgsz": 640,
+  "minimum_inference_confidence": 0.05,
+  "nms_iou": 0.45,
+  "matching_iou": 0.5,
+  "world_weight_source": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s-worldv2.pt"
+}

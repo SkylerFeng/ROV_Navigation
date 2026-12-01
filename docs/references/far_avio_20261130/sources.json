@@ -1,0 +1,83 @@
+[
+  {
+    "id": "user_pdf",
+    "url": null,
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "693ad23f599d65ebc3ed9a47686aa27b504125eb084849dde56b67176e4093a6",
+    "reading_scope": "User-provided PDF, all six pages via pdftotext. Secondary article, not primary evidence.",
+    "local_raw_file": "/home/ache/浙大&上交联袂推出FAR-AVIO：水下机器人的“精准导航大脑”！ - 知乎.pdf"
+  },
+  {
+    "id": "far_avio_paper_v2",
+    "url": "https://arxiv.org/pdf/2512.20355v2",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "17a5dcd8b62746398c97eb7c7f2a2cbef122ba7d604efe78267a0bd57fec0b8f",
+    "reading_scope": "Read paper sections I–IV and conclusion; inspected state/Schur/DVL/AWARE/frontend equations and Tables I–IV. No implementation or independent reproduction.",
+    "local_raw_file": "logs/far_avio_research_20261130/paper.pdf",
+    "version": "arXiv:2512.20355v2 (2025-12-25)"
+  },
+  {
+    "id": "far_avio_project",
+    "url": "https://far-vido.gitbook.io/far-vido-docs/far-avio-fast-and-robust-acoustic-visual-inertial-odometry",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "cba45a27a7e2d0dadb66808550f27234f5654be78e731dc1680ec8b68be734fe",
+    "reading_scope": "Read official project text and code-release notice; did not watch videos or reproduce media.",
+    "local_raw_file": "logs/far_avio_research_20261130/far_docs_page.txt"
+  },
+  {
+    "id": "far_repository",
+    "url": "https://api.github.com/repos/FusionOdometry/FAR-VIDO",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "91079bb61e65faaca0a46e239eb6a218dba97070936aad4042fb6cf06a5fbfa3",
+    "reading_scope": "Repository metadata reports size zero; recursive tree request returned 409, Git Repository is empty.",
+    "local_raw_file": "logs/far_avio_research_20261130/repo.txt"
+  },
+  {
+    "id": "far_repository_tree",
+    "url": "https://api.github.com/repos/FusionOdometry/FAR-VIDO/git/trees/main?recursive=1",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "a483f6d8461b1571cfd3f56c3b61141dac80b93dc67372500bde06c65eadd2a1",
+    "reading_scope": "409 empty repository response; no algorithm source available here.",
+    "local_raw_file": "logs/far_avio_research_20261130/tree.txt"
+  },
+  {
+    "id": "far_project_tree",
+    "url": "https://api.github.com/repos/FusionOdometry/FAR-VIDO-project/git/trees/master?recursive=1",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "3e71e18867cd570d28bcd25b70e94067c77fb269036707f25a41b2e64d618e54",
+    "reading_scope": "Full tree checked; static project website, not algorithm code. Tree SHA df96fca371c0e1ed12fdfb88503750e53c903542.",
+    "local_raw_file": "logs/far_avio_research_20261130/project_tree.txt"
+  },
+  {
+    "id": "far_project_website",
+    "url": "https://github.com/FusionOdometry/FAR-VIDO-project/blob/df96fca371c0e1ed12fdfb88503750e53c903542/index.html",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "9a393e2e4f239b97d720b9c117f1d1d37cd0d85663fbd8963dde52240a2415e6",
+    "reading_scope": "Read project HTML text and outbound links; code link remains YOUR REPO HERE.",
+    "local_raw_file": "logs/far_avio_research_20261130/project_index.txt"
+  },
+  {
+    "id": "schurvins",
+    "url": "https://github.com/bytedance/SchurVINS",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "6b3c822ce97d964bd2cbe5b2a317c947881e0ee2d02d9186a9c27d5235ddec2b",
+    "reading_scope": "Read official README only: filter/Schur method summary, ROS Melodic prerequisites, GPLv3 and EuRoC workflow. No source internals inspected, no installation. Commit d8ab6dff20860694d8d879d716d7fd6cb2c2530e.",
+    "local_raw_file": "logs/far_avio_research_20261130/schur_readme.txt"
+  },
+  {
+    "id": "aqua_slam",
+    "url": "https://github.com/SenseRoboticsLab/AQUA-SLAM",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "3eb459c73e1094d6d4e648245097d47f4ee83c094b33167bafa672e1ec363148",
+    "reading_scope": "Read official README only: stereo/IMU/DVL, Tank data, ROS1 Docker workflow, calibration and long-sequence multithreading issue. No installation. Commit f190342d5d441fa1b6dfd654eff9b91d3414c116.",
+    "local_raw_file": "logs/far_avio_research_20261130/aqua_readme.txt"
+  },
+  {
+    "id": "tank",
+    "url": "https://senseroboticslab.github.io/underwater-tank-dataset/",
+    "accessed_date_local": "2026-11-30",
+    "sha256_fetched_bytes": "c76744f1acc57fb4b02274477ed1887e6ece59e2f71a67101d843da04df1f971",
+    "reading_scope": "Read dataset homepage: stereo, IMU, DVL, depth/pressure, tag-based GT and CC BY-NC-SA 4.0. No bags downloaded.",
+    "local_raw_file": "logs/far_avio_research_20261130/tank_site.txt"
+  }
+]
