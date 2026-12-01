@@ -1,0 +1,10 @@
+{
+  "samples": 48,
+  "alignment": "none; configured deployment pose only",
+  "position_rmse_m": 0.0814340698496924,
+  "position_max_m": 0.16240684101032188,
+  "yaw_rmse_deg": 2.438242537662023,
+  "max_tracking_gap_s": 1.1000000569999955,
+  "limitation": "Tracker status only when a reference exists; not whole-run availability. Timing is status time, bounded estimator latency remains.",
+  "passed": true
+}

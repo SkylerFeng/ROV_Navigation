@@ -1,0 +1,22 @@
+{
+  "valid": 271,
+  "samples": 272,
+  "capture_samples": 274,
+  "valid_fraction": 0.9890510948905109,
+  "lost_frames": 0,
+  "ate_rmse_m": 0.007109169215317199,
+  "ate_max_m": 0.011888410997113436,
+  "rotation_rmse_deg": 0.10404345720111284,
+  "max_gap_s": 0.40000002099999676,
+  "tracking_time_p95_s": 0.15080660581588742,
+  "truth_path_m": 1.7247771771066944,
+  "alignment": "first valid pose SE(3) only; no scale fitting",
+  "limits": {
+    "ate_rmse_m": 0.15,
+    "ate_max_m": 0.3,
+    "rotation_rmse_deg": 5.0,
+    "valid_fraction": 0.95,
+    "max_gap_s": 0.6
+  },
+  "passed": true
+}

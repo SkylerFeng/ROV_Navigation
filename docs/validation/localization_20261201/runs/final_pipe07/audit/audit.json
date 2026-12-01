@@ -1,0 +1,65 @@
+{
+  "target": {
+    "id": "YellowPipe",
+    "category": "pipe",
+    "color": "yellow",
+    "position": [
+      -2.0,
+      -1.35,
+      1.12
+    ],
+    "yaw": 0
+  },
+  "instruction": "找到黄色管子并靠近",
+  "policy": "rule",
+  "scene": "pool_platform_semantic",
+  "runtime_status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "simulation_seconds": 18.40000096,
+  "frames": 92,
+  "path_length_m": 0.4331463483838129,
+  "trajectory_source": "simulator_truth_offline",
+  "estimated_localization": true,
+  "actual_ego_updates": 1,
+  "contact_pairs": 0,
+  "contact_min_separation_m": null,
+  "max_contact_impulse_norm": 0,
+  "physics_mode": "hydrodynamics",
+  "component_model_file": "config/hydrodynamic_components/bluerov_mesh.json",
+  "target_initially_detected": false,
+  "actions": [
+    {
+      "sim_time": 1.600000083,
+      "task_id": "6f6c2a026dec",
+      "observation_id": 1,
+      "action": "scan",
+      "reason_code": "observe_unknown"
+    },
+    {
+      "sim_time": 9.300000485,
+      "task_id": "6f6c2a026dec",
+      "observation_id": 2,
+      "action": "approach",
+      "object_id": "obj_003",
+      "candidate_id": "approach_obj_003",
+      "reason_code": "confirmed_target"
+    }
+  ],
+  "target_surface_error_median_m": 0.017246461719477815,
+  "target_surface_error_p95_m": 0.019026304693914604,
+  "llm_calls": 0,
+  "evidence_directory": "logs/localization_eval_20261201/final_pipe07",
+  "recorded_clock_valid": true,
+  "limitations": [
+    "single trial per scene; not a success-rate estimate",
+    "ideal simulated range; estimated camera/robot pose; truth trajectory offline only",
+    "visible-surface centroid, not complete object reconstruction",
+    "fixture ground truth used offline only",
+    "horizontal surface distance is distance to rotated projected footprint; not optical range"
+  ],
+  "final_target_center_distance_xy_m": 1.100318309184004,
+  "final_target_surface_distance_xy_m": 0.9700168979167939,
+  "offline_verified": true,
+  "exploration_verified": true,
+  "contact_evidence": "no_reports"
+}

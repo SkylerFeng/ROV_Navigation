@@ -1,0 +1,9 @@
+{
+  "capture": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/probe03",
+  "imu": true,
+  "degrade": "blackout",
+  "rate": 1.0,
+  "enhance": true,
+  "database_input": null,
+  "config_sha256": "8bcc141bb1bec9826e2cb5c0d2b89a5b9578cdb22d252e60195e5a9222f3ce6d"
+}
