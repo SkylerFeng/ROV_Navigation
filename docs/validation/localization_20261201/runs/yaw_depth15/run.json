@@ -1,0 +1,10 @@
+{
+  "capture": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/closedloop03/sim",
+  "imu": true,
+  "degrade": "none",
+  "rate": 2.0,
+  "enhance": true,
+  "database_input": null,
+  "config_sha256": "76a527db1b7404861c7b4c6c8fd44b0d5e0719f1a89b675eb76a9acd3734e063",
+  "known_map_start": false
+}

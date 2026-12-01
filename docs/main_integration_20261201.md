@@ -16,3 +16,24 @@
 新规则闭环 **3/3**，任务 239.733 s、物理航程 10.283 m、接触 0 对，逐段严格审核 通过。采集 1200 帧，俯视/机载图像无缺帧，三个阶段和结果卡渲染通过。
 
 [本次审核](validation/main_integration_20261201/baseline/audit.json) · [轨迹](validation/main_integration_20261201/baseline/mission_trajectory.png)
+
+## 已发布的第一版
+
+主线提交 `43cb990`，标签 `baseline/navigation-before-localization-20261201`；其树内容来自原目录保存提交 `d2889b0`，以合并提交保留原定位和实验分支的历史关系。此标签不含定位模块实现，已经推送。
+
+## 第二版适配范围
+
+- 统一在原目录运行，保留多段 mission、原始导航配置和 demo；定位显式由 `--estimated-localization` 启用。
+- 合并两套启动参数和源码快照，仿真上限以整条 mission 为准；段间保留同一定位进程。
+- 多段审核以独立仿真物理采样计算距离/轨迹，另保留每段估计位置偏差检查，不能用自身估计证明停靠。
+- demo 根据有效配置显示估计定位/真值位姿，保持录制图像与检测同帧。
+- 原目录已有依赖另作本机副本；无需依赖第二个目录启动。原定位试验的大体积原始记录仍保留原存放位置，归档来源不改写。
+- 对照沿用原目录浮漂研究和三个跨池区域提示；声呐仍仅诊断，没有融合或 EKF 升级。
+
+第二版真实 Isaac 跨池闭环完成 **3/3**，任务时间 169.100 s、实际物理航程 9.391 m、零接触报告、逐段严格审核通过。全程导航位姿不做轨迹拟合：位置 RMSE 5.29 cm、最大 8.34 cm、姿态 RMSE 0.71°；初始化 1.20 s，之后最大输出间隔 0.40 s。每段停靠估计位置与独立物理样本偏差均小于 0.1 m。
+
+本次 154 项语义回归、5 项定位单元检查和 1 项 ROS 桥接集成测试通过。两个新实验均为 rule，高层 API 为零；不与历史 Flash、Plus 或不同版本混作效率/成功率比较。估计定位版本沿用池体静态碰撞先验及人工区域提示，位姿与点云由传感器估计；不能称完全无先验。声呐仍只诊断，未参与导航位姿。
+
+[定位集成审核](validation/main_integration_20261201/integration/audit.json) · [全程定位误差](validation/main_integration_20261201/integration/navigation_localization_audit.json) · [新轨迹](validation/main_integration_20261201/integration/mission_trajectory.png)
+
+原始 RGB/深度/IMU/声呐、SQLite 地图和完整录制保留在原工作目录 `logs/main_integration_20261201/`，Git 中保存压缩事件、配置、结果与来源哈希。旧定位原始数据仍位于早先 worktree，此次不删除它。

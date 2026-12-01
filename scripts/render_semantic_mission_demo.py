@@ -48,6 +48,8 @@ class Presentation:
         self.result = read_json(run / 'semantic/result.json')
         self.config = read_json(run / 'config/mission.json')
         self.effective = read_json(run / 'effective_config.json')
+        self.estimated_localization=bool(self.effective.get('estimated_localization',False))
+        self.pose_label='估计定位' if self.estimated_localization else '真值位姿'
         self.capture = run / 'sim/demo'
         self.metadata = read_json(self.capture / 'capture.json')
         self.frames = [json.loads(x) for x in (self.capture / 'frames.jsonl').read_text().splitlines()]
@@ -185,7 +187,7 @@ class Presentation:
         self.text(d,(1200,850),f'规划器：{debug.get("planner_state","等待数据")}',19,MUTED)
         self.text(d,(28,909),'俯视提亮及目标 / 障碍轮廓为离线展示，不输入导航；彩色轨迹来自本次仿真位置记录。',20,MUTED)
         self.text(d,(28,945),'停靠条件：目标身份 + 新鲜视觉 + 表面距离 + 朝向 + 低速保持；通过后才切换下一段。',23,TEXT)
-        self.text(d,(28,997),'原始相机 640×360  ·  俯视 1280×720  ·  录制采样约 5 Hz  ·  固定高度 / 理想测距与真值位姿',20,MUTED)
+        self.text(d,(28,997),f'原始相机 640×360  ·  俯视 1280×720  ·  录制采样约 5 Hz  ·  固定高度 / 理想测距与{self.pose_label}',20,MUTED)
         note=('返回同一目标允许停靠区，非返回首次精确位姿；本例不是长距离往返验证。' if self.has_revisit else
               '依次访问不同语义目标；障碍绕行和停靠结果以本次实测轨迹、物理记录与逐段审核为准。')
         self.text(d,(28,1031),note,19,MUTED)
@@ -207,7 +209,7 @@ class Presentation:
             self.text(d,(1090,y+17),f'终点表面水平距 {dist:.3f} 米' if dist is not None else '目标真值不存在',26)
             self.text(d,(1630,y+17),'通过' if s['offline_verified'] else '未通过',26,'#65edba' if s['offline_verified'] else '#ffbd71')
         self.text(d,(100,751),'一次连续闭环：保留物理状态、地图与记忆；切段清除确认，再用新视觉完成停靠。',28)
-        self.text(d,(100,825),'能力边界：单次演示，不能代表成功率；使用固定高度、理想测距和真值位姿。',25,MUTED)
+        self.text(d,(100,825),f'能力边界：单次演示，不能代表成功率；使用固定高度、理想测距和{self.pose_label}。',25,MUTED)
         self.text(d,(100,875),'俯视提亮与标签仅用于展示；检测器输入、场景物体、灯光和物理参数未改。',25,MUTED)
         self.text(d,(100,960),'原始图像、全局事件、阶段结果、配置快照和审核随本次运行保存。',25,MUTED)
         return im
@@ -264,6 +266,7 @@ def main():
           'source_sim_time_range_s':[first,last], 'source_recorded_frames':len(presentation.frames),
           'missing_source_frames':presentation.capture_missing,
           'overview_timestamps':'Asynchronous viewport capture request times; sensor timestamps separately displayed.',
+          'estimated_localization':presentation.estimated_localization,
           'presentation_changes':'Overview gamma 0.62 and offline target labels/obstacle outlines only; detector images unmodified apart from box/text overlay.',
           'videos':[{'file':f.name,'speed_relative_to_sim_time':s,'bytes':f.stat().st_size} for f,s in zip(files,speeds)]}
     (a.output/'video_manifest.json').write_text(json.dumps(info,ensure_ascii=False,indent=2)+'\n')

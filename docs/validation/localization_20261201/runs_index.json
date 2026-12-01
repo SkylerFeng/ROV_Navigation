@@ -1,0 +1,843 @@
+{
+  "rgbdi01": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/rgbdi01",
+    "evaluation": {
+      "valid": 57,
+      "samples": 152,
+      "capture_samples": 134,
+      "valid_fraction": 0.4253731343283582,
+      "lost_frames": 94,
+      "ate_rmse_m": 0.11060814834603783,
+      "ate_max_m": 0.20357720563304577,
+      "rotation_rmse_deg": 1.3535303245349297,
+      "max_gap_s": 14.800000772,
+      "tracking_time_p95_s": 0.0481487512588501,
+      "truth_path_m": 1.428954004600656,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "enhance_icp01": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/enhance_icp01",
+    "evaluation": {
+      "valid": 119,
+      "samples": 138,
+      "capture_samples": 134,
+      "valid_fraction": 0.8880597014925373,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.3220388036484544,
+      "ate_max_m": 0.5171689883875407,
+      "rotation_rmse_deg": 2.568527374150041,
+      "max_gap_s": 0.8000000409999988,
+      "tracking_time_p95_s": 0.0619489073753357,
+      "truth_path_m": 1.428954004600656,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "enhance_visual02": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/enhance_visual02",
+    "evaluation": {
+      "valid": 158,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.9937106918238994,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.3869873421187122,
+      "ate_max_m": 0.6358858467673238,
+      "rotation_rmse_deg": 3.217520483720394,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.052248597145080566,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "roi_flow03": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/roi_flow03",
+    "evaluation": {
+      "valid": 158,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.9937106918238994,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.03347704900696973,
+      "ate_max_m": 0.07104426416286619,
+      "rotation_rmse_deg": 0.6069174601792884,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.02338728904724121,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "noimu04": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/noimu04",
+    "evaluation": {
+      "valid": 158,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.9937106918238994,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.036002231681249296,
+      "ate_max_m": 0.09793868623929493,
+      "rotation_rmse_deg": 0.7380042750708268,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.025016641616821288,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "map_localization05": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/map_localization05",
+    "evaluation": {
+      "passed": false,
+      "reason": "invalid experiment: overlapping ROS domain 162 with another replay; discard accuracy/availability"
+    }
+  },
+  "sweep_rgbdi06": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/sweep_rgbdi06",
+    "evaluation": {
+      "passed": false,
+      "reason": "invalid experiment: overlapping ROS domain 162 with another replay; discard accuracy/availability"
+    }
+  },
+  "sweep_clean07": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/sweep_clean07",
+    "evaluation": {
+      "valid": 198,
+      "samples": 199,
+      "capture_samples": 199,
+      "valid_fraction": 0.9949748743718593,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.04551553121768757,
+      "ate_max_m": 0.05649636592379264,
+      "rotation_rmse_deg": 1.6292698402908203,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.01882481575012207,
+      "truth_path_m": 1.1825124345610276,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "map_clean08": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/map_clean08",
+    "evaluation": {
+      "valid": 158,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.9937106918238994,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.03347704900696973,
+      "ate_max_m": 0.07104426416286619,
+      "rotation_rmse_deg": 0.6069174601792884,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.023725271224975582,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "reverse09": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/reverse09",
+    "evaluation": {
+      "valid": 273,
+      "samples": 274,
+      "capture_samples": 274,
+      "valid_fraction": 0.9963503649635036,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.044951532101058476,
+      "ate_max_m": 0.08263458262975541,
+      "rotation_rmse_deg": 0.9795391447422144,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.01385421752929687,
+      "truth_path_m": 1.7247771771066944,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "gauge10": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/gauge10",
+    "evaluation": {
+      "valid": 158,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.9937106918238994,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.03741043040181948,
+      "ate_max_m": 0.09222858944913306,
+      "rotation_rmse_deg": 0.7309601041877352,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.023023152351379392,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "blackout11": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/blackout11",
+    "evaluation": {
+      "valid": 133,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.8364779874213837,
+      "lost_frames": 25,
+      "ate_rmse_m": 0.0806843487690944,
+      "ate_max_m": 0.17311541158067711,
+      "rotation_rmse_deg": 1.1370062264832161,
+      "max_gap_s": 5.200000271999999,
+      "tracking_time_p95_s": 0.018770909309387202,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "noisy12": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/noisy12",
+    "evaluation": {
+      "valid": 158,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.9937106918238994,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.05002781817854712,
+      "ate_max_m": 0.14181918606021768,
+      "rotation_rmse_deg": 0.9770682842902518,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.02719786167144775,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "yaw_f2m13": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/yaw_f2m13",
+    "evaluation": {
+      "valid": 285,
+      "samples": 286,
+      "capture_samples": 286,
+      "valid_fraction": 0.9965034965034965,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.48551839468303265,
+      "ate_max_m": 0.7536604156398772,
+      "rotation_rmse_deg": 8.198921454714649,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.09705513715744019,
+      "truth_path_m": 0.5496425726899995,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "yaw_icp14": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/yaw_icp14",
+    "evaluation": {
+      "valid": 285,
+      "samples": 286,
+      "capture_samples": 286,
+      "valid_fraction": 0.9965034965034965,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.4301684940025063,
+      "ate_max_m": 0.7231506937265133,
+      "rotation_rmse_deg": 9.474028176783607,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.09864270687103271,
+      "truth_path_m": 0.5496425726899995,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "yaw_depth15": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/yaw_depth15",
+    "evaluation": null
+  },
+  "map_known16": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/map_known16",
+    "evaluation": null
+  },
+  "yaw_icp_backend17": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/yaw_icp_backend17",
+    "evaluation": {
+      "valid": 285,
+      "samples": 286,
+      "capture_samples": 286,
+      "valid_fraction": 0.9965034965034965,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.007798990864146288,
+      "ate_max_m": 0.017472324506631182,
+      "rotation_rmse_deg": 0.8847693415671039,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.14512377977371216,
+      "truth_path_m": 0.5496425726899995,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "depth_forward18": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/depth_forward18",
+    "evaluation": null
+  },
+  "depth_forward19": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/depth_forward19",
+    "evaluation": {
+      "valid": 157,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.9874213836477987,
+      "lost_frames": 1,
+      "ate_rmse_m": 0.4122254960379491,
+      "ate_max_m": 1.2176320200069237,
+      "rotation_rmse_deg": 0.6685275140417096,
+      "max_gap_s": 0.4000000210000003,
+      "tracking_time_p95_s": 0.10954928398132324,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "depth_sweep20": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/depth_sweep20",
+    "evaluation": {
+      "valid": 198,
+      "samples": 199,
+      "capture_samples": 199,
+      "valid_fraction": 0.9949748743718593,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.007882266708880372,
+      "ate_max_m": 0.01483307439917396,
+      "rotation_rmse_deg": 0.19085005569264776,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.12648413181304932,
+      "truth_path_m": 1.1825124345610276,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "depth_reverse21": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/depth_reverse21",
+    "evaluation": {
+      "valid": 273,
+      "samples": 274,
+      "capture_samples": 274,
+      "valid_fraction": 0.9963503649635036,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.007128194212759765,
+      "ate_max_m": 0.011885303698428253,
+      "rotation_rmse_deg": 0.10365603076003028,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.13316802978515624,
+      "truth_path_m": 1.7247771771066944,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "point_forward22": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/point_forward22",
+    "evaluation": {
+      "valid": 157,
+      "samples": 158,
+      "capture_samples": 159,
+      "valid_fraction": 0.9874213836477987,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.8977367290065495,
+      "ate_max_m": 1.4405448328814843,
+      "rotation_rmse_deg": 2.6088007653866248,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.12010400295257569,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "point_yaw23": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/point_yaw23",
+    "evaluation": {
+      "valid": 60,
+      "samples": 227,
+      "capture_samples": 286,
+      "valid_fraction": 0.2097902097902098,
+      "lost_frames": 166,
+      "ate_rmse_m": 14.515416179375423,
+      "ate_max_m": 31.978470939176205,
+      "rotation_rmse_deg": 34.05110671575895,
+      "max_gap_s": 45.000002347,
+      "tracking_time_p95_s": 0.11453418731689452,
+      "truth_path_m": 0.5496425726899995,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "noguess_forward24": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/noguess_forward24",
+    "evaluation": {
+      "valid": 157,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.9874213836477987,
+      "lost_frames": 1,
+      "ate_rmse_m": 0.1539427876769368,
+      "ate_max_m": 0.42841955089878986,
+      "rotation_rmse_deg": 0.3668462109448632,
+      "max_gap_s": 0.4000000210000003,
+      "tracking_time_p95_s": 0.1066547155380249,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "complexity25": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/complexity25",
+    "evaluation": {
+      "valid": 158,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.9937106918238994,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.05269302378373601,
+      "ate_max_m": 0.16067157994514972,
+      "rotation_rmse_deg": 0.1471307000213999,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.11178131103515625,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "hybrid_forward26": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/hybrid_forward26",
+    "evaluation": {
+      "valid": 125,
+      "samples": 126,
+      "capture_samples": 159,
+      "valid_fraction": 0.7861635220125787,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.055024516402915134,
+      "ate_max_m": 0.16199627284904616,
+      "rotation_rmse_deg": 0.2251465452220321,
+      "max_gap_s": 0.4000000210000003,
+      "tracking_time_p95_s": 0.10709023475646973,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "hybrid_yaw27": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/hybrid_yaw27",
+    "evaluation": {
+      "valid": 128,
+      "samples": 178,
+      "capture_samples": 286,
+      "valid_fraction": 0.44755244755244755,
+      "lost_frames": 49,
+      "ate_rmse_m": 0.005544070503979505,
+      "ate_max_m": 0.01674969920303191,
+      "rotation_rmse_deg": 1.0765158764511404,
+      "max_gap_s": 22.400001167999996,
+      "tracking_time_p95_s": 0.13280001878738404,
+      "truth_path_m": 0.5496425726899995,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "complexity_yaw28": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/complexity_yaw28",
+    "evaluation": {
+      "valid": 285,
+      "samples": 286,
+      "capture_samples": 286,
+      "valid_fraction": 0.9965034965034965,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.005666405706658499,
+      "ate_max_m": 0.011612302908912762,
+      "rotation_rmse_deg": 0.8685580596139849,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.1773829460144043,
+      "truth_path_m": 0.5496425726899995,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "complexity_sweep29": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/complexity_sweep29",
+    "evaluation": {
+      "valid": 198,
+      "samples": 199,
+      "capture_samples": 199,
+      "valid_fraction": 0.9949748743718593,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.007882893720080194,
+      "ate_max_m": 0.014831234833522815,
+      "rotation_rmse_deg": 0.19084152309996863,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.16091670989990234,
+      "truth_path_m": 1.1825124345610276,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "complexity_reverse30": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/complexity_reverse30",
+    "evaluation": {
+      "valid": 271,
+      "samples": 272,
+      "capture_samples": 274,
+      "valid_fraction": 0.9890510948905109,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.007109169215317199,
+      "ate_max_m": 0.011888410997113436,
+      "rotation_rmse_deg": 0.10404345720111284,
+      "max_gap_s": 0.40000002099999676,
+      "tracking_time_p95_s": 0.15080660581588742,
+      "truth_path_m": 1.7247771771066944,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "depth_noise31": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/depth_noise31",
+    "evaluation": {
+      "valid": 158,
+      "samples": 159,
+      "capture_samples": 159,
+      "valid_fraction": 0.9937106918238994,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.08765208590989228,
+      "ate_max_m": 0.21703572783066283,
+      "rotation_rmse_deg": 0.2909325832688993,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.15123844146728513,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "depth_map32": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/depth_map32",
+    "evaluation": null
+  },
+  "box_replay33": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/box_replay33",
+    "evaluation": {
+      "valid": 289,
+      "samples": 290,
+      "capture_samples": 312,
+      "valid_fraction": 0.9262820512820513,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.00985242323210154,
+      "ate_max_m": 0.02174260551639413,
+      "rotation_rmse_deg": 0.909475123038798,
+      "max_gap_s": 0.40000002100000387,
+      "tracking_time_p95_s": 0.18027267456054685,
+      "truth_path_m": 2.3714907293094094,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "final_noise34": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/final_noise34",
+    "evaluation": {
+      "valid": 153,
+      "samples": 154,
+      "capture_samples": 159,
+      "valid_fraction": 0.9622641509433962,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.0878716921490305,
+      "ate_max_m": 0.21316140769326006,
+      "rotation_rmse_deg": 0.2876611187775115,
+      "max_gap_s": 0.4000000210000003,
+      "tracking_time_p95_s": 0.16266176700592042,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "depth_blackout35": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/depth_blackout35",
+    "evaluation": {
+      "valid": 133,
+      "samples": 134,
+      "capture_samples": 159,
+      "valid_fraction": 0.8364779874213837,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.2847270157347521,
+      "ate_max_m": 0.4776452754844171,
+      "rotation_rmse_deg": 0.19430047082810084,
+      "max_gap_s": 5.200000271999999,
+      "tracking_time_p95_s": 0.15250093936920164,
+      "truth_path_m": 1.620416905295909,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": false
+    }
+  },
+  "final_box36": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/final_box36",
+    "evaluation": {
+      "valid": 311,
+      "samples": 312,
+      "capture_samples": 312,
+      "valid_fraction": 0.9967948717948718,
+      "lost_frames": 0,
+      "ate_rmse_m": 0.010111742916034006,
+      "ate_max_m": 0.02231557086960471,
+      "rotation_rmse_deg": 0.9047443641809407,
+      "max_gap_s": 0.2000000110000011,
+      "tracking_time_p95_s": 0.1509108066558838,
+      "truth_path_m": 2.3714907293094094,
+      "alignment": "first valid pose SE(3) only; no scale fitting",
+      "limits": {
+        "ate_rmse_m": 0.15,
+        "ate_max_m": 0.3,
+        "rotation_rmse_deg": 5.0,
+        "valid_fraction": 0.95,
+        "max_gap_s": 0.6
+      },
+      "passed": true
+    }
+  },
+  "closedloop01": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/closedloop01",
+    "evaluation": null
+  },
+  "closedloop02": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/closedloop02",
+    "evaluation": null
+  },
+  "closedloop03": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/closedloop03",
+    "evaluation": null
+  },
+  "closedloop_depth04": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/closedloop_depth04",
+    "evaluation": null
+  },
+  "closedloop_box05": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/closedloop_box05",
+    "evaluation": null
+  },
+  "closedloop_box06": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/closedloop_box06",
+    "evaluation": null
+  },
+  "final_pipe07": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/final_pipe07",
+    "evaluation": null
+  },
+  "final_box08": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/final_box08",
+    "evaluation": null
+  },
+  "final_box09": {
+    "raw_local_directory": "/home/ache/Coding/rov_localization_main/logs/localization_eval_20261201/final_box09",
+    "evaluation": null
+  }
+}

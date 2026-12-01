@@ -11,6 +11,11 @@ parser.add_argument("--scenario")
 parser.add_argument("--scene-file", type=Path)
 parser.add_argument("--output-dir")
 parser.add_argument("--cloud-stride", type=int, choices=(1, 2, 4, 8), default=1)
+parser.add_argument("--probe-profile", choices=("forward", "sweep", "reverse"), default="forward")
+parser.add_argument("--localization-probe", action="store_true", help="Time-scripted excitation, no truth-based feedback")
+parser.add_argument("--localization-sensors", action="store_true", help="Enable OceanSim FLS and raw IMU")
+parser.add_argument("--record-localization", action="store_true", help="Save sensor-only RGB/range/FLS/IMU and separate truth")
+parser.add_argument("--estimated-localization", action="store_true", help="Disable all navigation truth publishers; localization bridge owns odom/pose/cloud/TF")
 parser.add_argument("--capture", action="store_true", help="Save overview viewport snapshots")
 parser.add_argument("--record-demo", action="store_true", help="Record 5 Hz overview/RGB and read-only semantic telemetry")
 parser.add_argument("--top-view", action="store_true")
@@ -198,11 +203,17 @@ try:
         perspective_view(C)
     rclpy.init()
     node = rclpy.create_node("rov_oceansim")
-    odom_pub = node.create_publisher(Odometry, "/rov/odom", 10)
+    odom_pub = node.create_publisher(Odometry, "/evaluation/truth/odom" if args.estimated_localization else "/rov/odom", 10)
     cloud_pub = node.create_publisher(PointCloud2, "/rov/cloud_world", 10)
     rgb_pub = node.create_publisher(Image, "/rov/rgb", 10)
     from semantic_sensors import SemanticSensors
-    semantic_sensors = SemanticSensors(node)
+    semantic_sensors = SemanticSensors(node, publish_truth=not args.estimated_localization)
+    localization_sensors = None
+    if args.localization_sensors or args.record_localization:
+        from localization_sim_sensors import LocalizationSimSensors
+        localization_sensors = LocalizationSimSensors(node, stage, OUTPUT, args.record_localization)
+        world.reset()  # New Isaac IMU must exist before physics initialization.
+        localization_sensors.initialize()
     clock_pub = node.create_publisher(Clock, "/clock", 10)
     tf_pub = node.create_publisher(TFMessage, "/tf", 10)
     command = {"linear": np.zeros(3), "yaw_rate": 0.0, "received": -float("inf")}
@@ -299,6 +310,17 @@ try:
         angular = robot.get_angular_velocity()
         fresh = time.monotonic() - command["received"] <= C["command_timeout"]
         desired = command["linear"].copy() if fresh else np.zeros(3)
+        if args.localization_probe:
+            probe_t=float(world.current_time)
+            desired=np.array([.08,0.,0.]) if 5<probe_t<22 else (np.array([.05,.03,0.]) if 28<probe_t<40 else np.zeros(3))
+            command["yaw_rate"] = .08 if 22<probe_t<28 else 0.
+            if args.probe_profile=='sweep':
+                desired=np.array([.04,-.025,0.]) if 5<probe_t<28 else np.zeros(3)
+                command["yaw_rate"] = -.06 if 12<probe_t<22 else (.06 if 25<probe_t<35 else 0.)
+            elif args.probe_profile=='reverse':
+                desired=np.array([-.035,-.02,0.]) if 5<probe_t<25 else (np.array([.04,.01,0.]) if 30<probe_t<50 else np.zeros(3))
+                command["yaw_rate"] = .04 if 10<probe_t<20 else (-.04 if 30<probe_t<40 else 0.)
+            fresh=True
         if not np.all(np.isfinite(desired)):
             desired[:] = 0
         speed = np.linalg.norm(desired)
@@ -345,7 +367,10 @@ try:
         tf = TransformStamped(header=odom.header, child_frame_id="base_link")
         tf.transform.translation.x, tf.transform.translation.y, tf.transform.translation.z = map(float, pos)
         tf.transform.rotation = odom.pose.pose.orientation
-        tf_pub.publish(TFMessage(transforms=[tf]))
+        if not args.estimated_localization:
+            tf_pub.publish(TFMessage(transforms=[tf]))
+        if localization_sensors:
+            localization_sensors.publish_imu(stamp.clock)
         if step % 300 == 0:
             progress = {"simulation_seconds": float(t), "position": pos.tolist(),
                         "goal_distance": float(np.linalg.norm(pos-np.array(C["goal"]))),
@@ -368,8 +393,10 @@ try:
                     np.isfinite(raw_depth) & (raw_depth > 0.08) & (raw_depth < 8.0),
                     raw_depth, 0.0).astype(np.float32)
             semantic_sensors.publish(camera, stamp.clock)
+            if localization_sensors:
+                localization_sensors.publish_frame(camera, stamp.clock, pos, quat)
             points = camera._build_pointcloud(stride=args.cloud_stride)
-            if len(points):
+            if len(points) and not args.estimated_localization:
                 cp, cq = camera.get_world_pose(camera_axes="ros")
                 rotation = Gf.Rotation(Gf.Quatd(float(cq[0]), Gf.Vec3d(*map(float, cq[1:]))))
                 matrix = np.array([rotation.TransformDir(Gf.Vec3d(*axis)) for axis in np.eye(3)])
@@ -394,6 +421,7 @@ try:
                 capture_viewport_to_file(get_active_viewport(), str(OUTPUT / f"viewport_{step}.png"))
     if demo_recorder is not None:
         demo_recorder.close()
+    if localization_sensors:localization_sensors.close()
     if not samples:
         samples.append([float(world.current_time), *map(float, pos)])
     result = {

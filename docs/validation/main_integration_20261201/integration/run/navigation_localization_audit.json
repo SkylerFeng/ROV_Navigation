@@ -1,0 +1,16 @@
+{
+  "samples": 843,
+  "alignment": "none; configured launch position only",
+  "position_rmse_m": 0.052934657309517186,
+  "position_max_m": 0.0834201118992754,
+  "rotation_rmse_deg": 0.7069720905849983,
+  "initialization_s": 1.200000063,
+  "max_gap_after_init_s": 0.4000000210000003,
+  "status_counts": {
+    "WAIT_INITIALIZATION": 14,
+    "covariance": 1,
+    "initializing": 4,
+    "TRACKING": 843
+  },
+  "passed": true
+}

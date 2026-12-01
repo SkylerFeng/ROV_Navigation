@@ -1,0 +1,33 @@
+/rov_localization_bridge
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /localization/odom_raw: nav_msgs/msg/Odometry
+    /rov/camera_info: sensor_msgs/msg/CameraInfo
+    /rov/depth_range: sensor_msgs/msg/Image
+    /rov/rgb: sensor_msgs/msg/Image
+    /tf: tf2_msgs/msg/TFMessage
+    /tf_static: tf2_msgs/msg/TFMessage
+  Publishers:
+    /localization/camera_info: sensor_msgs/msg/CameraInfo
+    /localization/cloud_camera: sensor_msgs/msg/PointCloud2
+    /localization/depth_z: sensor_msgs/msg/Image
+    /localization/rgb: sensor_msgs/msg/Image
+    /localization/status: std_msgs/msg/String
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+    /rov/camera_pose: geometry_msgs/msg/PoseStamped
+    /rov/cloud_world: sensor_msgs/msg/PointCloud2
+    /rov/odom: nav_msgs/msg/Odometry
+    /tf_static: tf2_msgs/msg/TFMessage
+  Service Servers:
+    /rov_localization_bridge/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /rov_localization_bridge/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /rov_localization_bridge/get_parameters: rcl_interfaces/srv/GetParameters
+    /rov_localization_bridge/list_parameters: rcl_interfaces/srv/ListParameters
+    /rov_localization_bridge/set_parameters: rcl_interfaces/srv/SetParameters
+    /rov_localization_bridge/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:

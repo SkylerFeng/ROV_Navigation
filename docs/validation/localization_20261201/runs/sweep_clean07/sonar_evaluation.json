@@ -1,0 +1,9 @@
+{
+  "frames": 195,
+  "accepted": 133,
+  "accepted_fraction": 0.6820512820512821,
+  "relative_translation_rmse_m": 0.012926955304440468,
+  "relative_yaw_rmse_deg": 0.3792277065740715,
+  "mode": "diagnostic only; VO initializes matching, correlated observations; not fused",
+  "limits": "Relative accuracy does not establish global observability, drift or recovery."
+}

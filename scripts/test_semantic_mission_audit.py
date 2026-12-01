@@ -81,6 +81,21 @@ class MissionAuditTests(unittest.TestCase):
             self.assertFalse(audit['offline_verified'])
             self.assertFalse(audit['stages'][1]['target_present_in_offline_truth'])
 
+    def test_estimated_localization_uses_physics_for_distance(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory);result=self.fixture(root)
+            (root/'effective_config.json').write_text(json.dumps({'estimated_localization':True}))
+            with patch('builtins.print'):audit=analyze(root,root/'estimated_good')
+            self.assertTrue(audit['offline_verified'])
+            self.assertEqual(audit['trajectory_source'],'simulator_truth_offline')
+            physics=json.loads((root/'sim/run.json').read_text())
+            for row in physics['samples']:row[1]+=2.
+            (root/'sim/run.json').write_text(json.dumps(physics))
+            with patch('builtins.print'):audit=analyze(root,root/'estimated_wrong')
+            self.assertFalse(audit['offline_verified'])
+            self.assertGreater(audit['stages'][0]['independent_sim_position_error_m'],1.)
+            self.assertGreater(audit['stages'][0]['final_target_surface_distance_xy_m'],1.5)
+
     def test_impulse_and_missing_contact_data_are_separate(self):
         self.assertEqual(contact_evidence([]),'no_reports')
         self.assertEqual(contact_evidence([{'max_impulse_norm':.01}]),'penetration_or_impulse_recorded')

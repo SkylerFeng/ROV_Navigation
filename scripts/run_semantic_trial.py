@@ -5,6 +5,8 @@ from run_suite import stop
 ROOT=Path(__file__).resolve().parents[1]
 def main():
     p=argparse.ArgumentParser();p.add_argument('--policy',choices=['rule','qwen','deepseek'],default='rule');p.add_argument('--output',type=Path)
+    p.add_argument('--localization-config',type=Path,default=ROOT/'config/localization/depth_icp.json')
+    p.add_argument('--estimated-localization',action='store_true',help='Use RTAB-Map sensor localization; disable navigation truth')
     p.add_argument('--gui',action='store_true');p.add_argument('--domain',type=int,default=137);p.add_argument('--wall-limit',type=float,default=600)
     p.add_argument('--scene-file',type=Path,default=ROOT/'scenes/pool_platform_semantic.usda')
     p.add_argument('--instruction',help='Resolve a natural-language command with the selected cloud model before launch')
@@ -76,7 +78,7 @@ def main():
     experiment['scene_file']=str(a.scene_file)
     effective={'policy':a.policy,'scene':str(a.scene_file),'model':str(a.model),'task':task,'runtime':runtime,
                'vision':vision,'lighting':lighting,'agent':agent,'providers':providers,'experiment':experiment,'domain':a.domain,'view':a.view,
-               'wall_limit_s':a.wall_limit,'sim_limit_s':task['timeout_sim_s']+10,
+               'estimated_localization':a.estimated_localization,'wall_limit_s':a.wall_limit,'sim_limit_s':task['timeout_sim_s']+10,
                'credential_present':bool(os.getenv(providers[a.policy]['key_env'])) if a.policy!='rule' else None,
                'record_demo':a.record_demo}
     if mission:
@@ -136,11 +138,14 @@ def main():
     # load_experiment accepts config keys, not its own provenance fields.
     experiment_override={k:v for k,v in experiment.items() if k not in ('scenario','scene_file','overrides_file')}
     (snapshots/'experiment.json').write_text(json.dumps(experiment_override,ensure_ascii=False,indent=2)+'\n')
+    if a.estimated_localization:
+        (snapshots/'localization.json').write_text(a.localization_config.read_text())
     sources=[*ROOT.glob('scripts/*semantic*'),*ROOT.glob('config/semantic/*'),ROOT/'scripts/run_sim.py',ROOT/'scripts/tracker.py',ROOT/'scripts/experiment.py',ROOT/'config/scenarios_semantic.json',ROOT/'config/experiments/hydro_components.json',ROOT/'scenes/pool_platform_semantic.usda',ROOT/'scenes/pool_platform_ego.usda',a.scene_file,ROOT/'logs/semantic_detector_lit/train/weights/best.onnx']
     sources += [ROOT/'scripts/navigation_config.py',ROOT/'scripts/navigation.launch.py',ROOT/'scripts/tracking_control.py',ROOT/'scripts/local_map.py',ROOT/'scripts/cloud_inflation.py',*ROOT.glob('config/navigation/*.json')]
     sources += [*ROOT.glob('ros_ws/src/plan_env/src/*.cpp'),*ROOT.glob('ros_ws/src/plan_env/include/**/*.h'),*ROOT.glob('ros_ws/install/plan_env/lib/*.so'),*ROOT.glob('ros_ws/src/plan_manage/src/*.cpp'),*ROOT.glob('ros_ws/src/plan_manage/include/**/*.h'),
                 ROOT/'ros_ws/install/ego_planner/lib/ego_planner/ego_planner_node',
                 *ROOT.glob('ros_ws/install/ego_planner/lib/*.so')]
+    sources += list(ROOT.glob('scripts/*localization*'))+list(ROOT.glob('config/localization/*.json'))
     sources += [a.model,a.overrides,*snapshots.glob('*.json'),ROOT/'scripts/static_collision_prior.py']
     sources += [ROOT/'scripts/underwater_optics.py',ROOT/'scripts/semantic_vision.py']
     sources += [ROOT/'scripts/rov_lighting.py',ROOT/'config/lighting.json']
@@ -154,13 +159,18 @@ def main():
         f=(a.output/(name+'.log')).open('w');streams.append(f)
         process=subprocess.Popen(cmd,env=env,cwd=ROOT,stdout=f,stderr=subprocess.STDOUT,start_new_session=True);children.append(process);return process
     try:
+        if a.estimated_localization:
+            initial=experiment['start']
+            localization=launch('localization',['bash','scripts/start_localization.sh','bridge:=true','database:='+str(a.output/'map.db'),'config:='+str(snapshots/'localization.json'),
+                                  'initial_x:='+str(initial[0]),'initial_y:='+str(initial[1]),'initial_z:='+str(initial[2])])
+            launch('localization_record',['bash',str(ROOT/'scripts/start_localization_record.sh'),str(a.output/'estimate')])
         nav=launch('navigation',['bash','scripts/start_navigation.sh'])
         semantic=launch('semantic',['bash','scripts/start_semantic.sh','--policy',a.policy,'--output',str(a.output/'semantic'),
                                    '--vision-config',str(snapshots/'vision.json'),'--agent-config',str(snapshots/'agent.json'),
                                    '--model',str(a.model),'--task-config',str(snapshots/'task.json'),
                                    '--runtime-config',str(snapshots/'runtime.json'),'--providers-config',str(snapshots/'providers.json'),
                                    *(['--mission-config',str(snapshots/'mission.json'),'--regions-config',str(snapshots/'regions.json')] if mission else [])])
-        sim=launch('simulation',['bash','scripts/start_sim.sh',* ([] if a.gui else ['--headless']),'--scenario','platform_semantic','--scene-file',str(a.scene_file),'--output-dir',str(a.output/'sim'),'--sim-time-limit',str(effective['sim_limit_s']),'--wall-time-limit',str(a.wall_limit),'--view',a.view,*(['--record-demo'] if a.record_demo else [])])
+        sim=launch('simulation',['bash','scripts/start_sim.sh',* ([] if a.gui else ['--headless']),'--scenario','platform_semantic','--scene-file',str(a.scene_file),'--output-dir',str(a.output/'sim'),'--sim-time-limit',str(effective['sim_limit_s']),'--wall-time-limit',str(a.wall_limit),'--view',a.view,*(['--record-demo'] if a.record_demo else []),*(['--estimated-localization','--localization-sensors','--record-localization'] if a.estimated_localization else [])])
         while time.monotonic()-start<a.wall_limit+100:
             result=a.output/'semantic/result.json'
             if result.exists():
@@ -168,7 +178,7 @@ def main():
                 try:sim.wait(timeout=20)
                 except subprocess.TimeoutExpired:pass
                 break
-            if sim.poll() is not None or semantic.poll() is not None or nav.poll() is not None:reason='process_exited';break
+            if sim.poll() is not None or semantic.poll() is not None or nav.poll() is not None or (a.estimated_localization and localization.poll() is not None):reason='process_exited';break
             time.sleep(.5)
         else:reason='wall_timeout'
     finally:

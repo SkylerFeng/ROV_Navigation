@@ -1,0 +1,80 @@
+{
+  "target": {
+    "id": "YellowBox",
+    "category": "box",
+    "color": "yellow",
+    "position": [
+      -3.6,
+      1.55,
+      1.05
+    ],
+    "yaw": 0
+  },
+  "instruction": "找到黄色方块并靠近",
+  "policy": "rule",
+  "scene": "pool_platform_semantic_yellow_box_turn",
+  "runtime_status": "SUCCEEDED",
+  "reason": "visual_identity_range_heading_and_hold_verified",
+  "simulation_seconds": 63.300003301000004,
+  "frames": 313,
+  "path_length_m": 2.4372694839721047,
+  "trajectory_source": "simulator_truth_offline",
+  "estimated_localization": true,
+  "actual_ego_updates": 2,
+  "contact_pairs": 0,
+  "contact_min_separation_m": null,
+  "max_contact_impulse_norm": 0,
+  "physics_mode": "hydrodynamics",
+  "component_model_file": "config/hydrodynamic_components/bluerov_mesh.json",
+  "target_initially_detected": false,
+  "actions": [
+    {
+      "sim_time": 1.600000083,
+      "task_id": "534b09d7fd94",
+      "observation_id": 1,
+      "action": "scan",
+      "reason_code": "observe_unknown"
+    },
+    {
+      "sim_time": 16.70000087,
+      "task_id": "534b09d7fd94",
+      "observation_id": 2,
+      "action": "explore",
+      "candidate_id": "frontier_36_27",
+      "reason_code": "explore_frontier"
+    },
+    {
+      "sim_time": 27.900001455,
+      "task_id": "534b09d7fd94",
+      "observation_id": 3,
+      "action": "scan",
+      "reason_code": "observe_unknown"
+    },
+    {
+      "sim_time": 42.600002221,
+      "task_id": "534b09d7fd94",
+      "observation_id": 4,
+      "action": "approach",
+      "object_id": "obj_003",
+      "candidate_id": "approach_obj_003",
+      "reason_code": "confirmed_target"
+    }
+  ],
+  "target_surface_error_median_m": 0.09923282544927198,
+  "target_surface_error_p95_m": 1.1989614041620518,
+  "llm_calls": 0,
+  "evidence_directory": "logs/localization_eval_20261201/closedloop_box06",
+  "recorded_clock_valid": true,
+  "limitations": [
+    "single trial per scene; not a success-rate estimate",
+    "ideal simulated range; estimated camera/robot pose; truth trajectory offline only",
+    "visible-surface centroid, not complete object reconstruction",
+    "fixture ground truth used offline only",
+    "horizontal surface distance is distance to rotated projected footprint; not optical range"
+  ],
+  "final_target_center_distance_xy_m": 1.1651804272641055,
+  "final_target_surface_distance_xy_m": 0.9158887431717269,
+  "offline_verified": true,
+  "exploration_verified": true,
+  "contact_evidence": "no_reports"
+}

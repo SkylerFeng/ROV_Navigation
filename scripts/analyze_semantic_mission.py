@@ -62,8 +62,10 @@ def analyze(directory,output):
         if scene!='pool_platform_semantic':raise ValueError('Explicit scene truth labels required for mission audit')
         truth_path=ROOT/'config/semantic/evaluation_scene.json'
     truth=json.loads(truth_path.read_text())['objects']
-    points=np.asarray(result['path'],dtype=float)
+    estimated=bool(json.loads((directory/'effective_config.json').read_text()).get('estimated_localization',False)) if (directory/'effective_config.json').exists() else False
+    estimated_points=np.asarray(result['path'],dtype=float)
     samples=np.asarray(run['samples'],dtype=float)
+    points=samples if estimated else estimated_points
     clock_valid=bool(len(points) and result['simulation_seconds']>=0 and np.all(np.diff(points[:,0])>=0) and
                      len(samples) and np.all(np.diff(samples[:,0])>=0))
     contacts=run.get('contacts',[])
@@ -83,11 +85,13 @@ def analyze(directory,output):
         segment=points[(points[:,0]>=start)&(points[:,0]<=end)] if len(points) else np.empty((0,4))
         evidence=stage.get('evidence',{})
         final=evidence.get('position',segment[-1,1:4].tolist() if len(segment) else None)
-        distance=surface_distance_xy(final,target) if final is not None and target is not None else None
         nearest=samples[np.argmin(abs(samples[:,0]-end))] if len(samples) else None
+        physical_final=nearest[1:4] if nearest is not None else None
+        audit_final=physical_final if estimated else final
+        distance=surface_distance_xy(audit_final,target) if audit_final is not None and target is not None else None
         sample_time_error=abs(float(nearest[0])-end) if nearest is not None else None
         sample_position_error=float(np.linalg.norm(nearest[1:4]-final)) if nearest is not None and final is not None else None
-        independent_position_valid=bool(sample_time_error is not None and sample_time_error<=.3 and sample_position_error<=.1)
+        independent_position_valid=bool(sample_time_error is not None and sample_time_error<=.3 and sample_position_error is not None and sample_position_error<=.1)
         detections=[]
         for event in events:
             if not start<=event['sim_time']<=end:continue
@@ -119,13 +123,15 @@ def analyze(directory,output):
             'ordered':bool(ordered),'fresh_stage_completion_evidence':freshness,
             'recorded_runtime_contract_verified':runtime_contract,
             'path_length_m':float(np.linalg.norm(np.diff(segment[:,1:4],axis=0),axis=1).sum()) if len(segment)>1 else 0.,
-            'final_target_surface_distance_xy_m':distance,'target_surface_error_median_m':median,
+            'final_target_surface_distance_xy_m':distance,'estimated_completion_position':final,
+            'independent_sim_completion_position':physical_final.tolist() if physical_final is not None else None,'target_surface_error_median_m':median,
             'independent_sim_sample_time_error_s':sample_time_error,'independent_sim_position_error_m':sample_position_error,
             'first_matching_detection_s':detections[0][0] if detections else None,
             'contact_pairs_conservative_overlap':len(overlapping),'contact_evidence':contact_evidence(overlapping),
             'offline_verified':strict,'llm_calls':stage['llm_calls']})
     complete=bool(len(audit)==len(config['steps']) and all(s['runtime_status']=='SUCCEEDED' for s in audit) and chain_valid)
     verification={'scene':scene,'policy':result['policy'],'runtime_status':result['status'],'reason':result['reason'],
+        'estimated_localization':estimated,'trajectory_source':'simulator_truth_offline' if estimated else 'semantic_path_truth_baseline',
         'planned_steps':len(config['steps']),'completed_steps':mission['completed_steps'],
         'ordered_sequence_completed':complete,'recorded_clock_valid':clock_valid,
         'simulation_seconds':result['simulation_seconds'],
@@ -135,7 +141,7 @@ def analyze(directory,output):
         'offline_verified':bool(result['status']=='SUCCEEDED' and complete and clock_valid and not contacts and all(s['offline_verified'] for s in audit)),
         'stages':audit,'truth_used_offline_only':True,
         'limitations':['Single run per configuration; no success-rate estimate.',
-                      'Ideal range and true robot/camera pose; fixed world Z=1 m.',
+                      'Ideal range, estimated robot/camera pose; independent physics trajectory offline; fixed world Z=1 m.' if estimated else 'Ideal range and true robot/camera pose; fixed world Z=1 m.',
                       'Same projected-footprint distance and 3-D surface-error criteria as single-target audit.',
                       'Per-stage contacts use conservative overlap of aggregated pair lifetimes, not exact contact intervals.',
                       'Objects with the same category/color are not disambiguated; no arbitrary instance relations.']}
