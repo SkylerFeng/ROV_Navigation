@@ -20,6 +20,12 @@ def build(layouts=None, suite_path=None):
         stem='pool_platform_semantic_complex_'+case['name'];scene=ROOT/'scenes'/(stem+'.usda')
         # Metadata properties must be on separate lines for USD grammar.
         lines[1]='(\n defaultPrim = "World"\n subLayers = [@pool_platform_semantic.usda@]\n)'
+        if case.get('demo_overview'):
+            view=case['demo_overview'];center=view['center_xy_m']
+            lines[1]=lines[1][:-1]+(' customLayerData = {\n'
+                f'  double2 demoOverviewCenter = ({float(center[0])}, {float(center[1])})\n'
+                f'  double demoOverviewWidth = {float(view["width_m"])}\n'
+                ' }\n)')
         scene.write_text('\n'.join(lines)+'\n')
         truth={'runtime_access':'forbidden: offline evaluation labels only',
                'objects':[dict(zip(['id','category','color','position','yaw'],o)) for o in case['objects']],

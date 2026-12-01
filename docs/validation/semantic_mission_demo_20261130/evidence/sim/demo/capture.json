@@ -1,0 +1,16 @@
+{
+  "overview_resolution": [
+    1280,
+    720
+  ],
+  "overview_center_xy_m": [
+    -1.0,
+    -0.25
+  ],
+  "overview_width_m": 6.5,
+  "nominal_sim_interval_s": 0.2,
+  "rgb": "Unmodified OceanSim underwater sensor RGB; timestamp is exact.",
+  "overview": "Asynchronous next-render viewport capture; timestamp is request time, not exact exposure.",
+  "debug": "Read-only /rov/semantic/debug; same-frame detections with their own camera.sim_time.",
+  "scope": "Presentation-only; no navigation, sensor, light or physics parameters modified."
+}

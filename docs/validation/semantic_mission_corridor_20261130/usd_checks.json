@@ -1,0 +1,108 @@
+{
+  "objects": [
+    {
+      "id": "YellowPipe",
+      "position": [
+        -3.4,
+        -1.1,
+        1.12
+      ],
+      "collider": true
+    },
+    {
+      "id": "YellowBox",
+      "position": [
+        0.3,
+        0.9,
+        1.05
+      ],
+      "collider": true
+    },
+    {
+      "id": "BluePipe",
+      "position": [
+        4.1,
+        -0.3,
+        1.12
+      ],
+      "collider": true
+    },
+    {
+      "id": "RedBox",
+      "position": [
+        -2.7,
+        1.4,
+        1.05
+      ],
+      "collider": true
+    }
+  ],
+  "added_obstacles": [
+    {
+      "id": "WestLowerBaffle",
+      "collider": true,
+      "position": [
+        -1.5,
+        -0.8,
+        1.16
+      ],
+      "size": [
+        0.24,
+        2.15,
+        1.04
+      ]
+    },
+    {
+      "id": "EastUpperBaffle",
+      "collider": true,
+      "position": [
+        1.8,
+        1.0,
+        1.16
+      ],
+      "size": [
+        0.24,
+        2.1,
+        1.04
+      ]
+    },
+    {
+      "id": "CentralServiceRack",
+      "collider": true,
+      "position": [
+        -0.1,
+        -1.8,
+        1.16
+      ],
+      "size": [
+        0.55,
+        0.45,
+        1.04
+      ]
+    },
+    {
+      "id": "EastEquipmentIsland",
+      "collider": true,
+      "position": [
+        3.25,
+        1.45,
+        1.16
+      ],
+      "size": [
+        0.6,
+        0.5,
+        1.04
+      ]
+    }
+  ],
+  "pool_collider_identical_to_base": true,
+  "pool_mesh_sha256": "c269002c1002e80fd7b2e923fac21aefd187a56655ce3223689490b5ab3f55b2",
+  "water_prim_valid": true,
+  "presentation_metadata": {
+    "demoOverviewCenter": [
+      -0.6,
+      -0.4
+    ],
+    "demoOverviewWidth": 12.2
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "instruction": "先找到黄色管子并在距离它表面一米处停稳，再找到黄色方块并在距离它表面一米处停稳，最后返回黄色管子并在距离它表面一米处停稳。",
+  "status": "SUCCEEDED",
+  "current_step": 3,
+  "total_steps": 3,
+  "completed_steps": 3,
+  "started_s": 0.300000015,
+  "stage_started_s": 134.033340323,
+  "failure_policy": "stop",
+  "steps": [
+    {
+      "index": 1,
+      "step_id": "step_01",
+      "target": {
+        "id": "step_01",
+        "instruction": "Find yellow pipe and hold 1 m from its surface.",
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0,
+        "timeout_sim_s": 420,
+        "search_region": null
+      },
+      "status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "started_s": 0.300000015,
+      "ended_s": 93.300004865,
+      "duration_s": 93.00000485000001,
+      "evidence": {
+        "object_id": "obj_003",
+        "verified": true,
+        "category": "pipe",
+        "color": "yellow",
+        "surface_world": [
+          -2.110830111777979,
+          -1.229616211840093,
+          1.099456004383633
+        ],
+        "position": [
+          -2.673921823501587,
+          -0.03726309537887573,
+          0.999599039554596
+        ],
+        "distance_m": 1.3186274038357462,
+        "speed_m_s": 0.004886462338914753,
+        "heading_error_deg": 1.0166951052220212,
+        "observation_time_s": 93.233338195,
+        "verified_at_s": 93.300004865,
+        "hold_elapsed_s": 2.0000001040000086
+      },
+      "task_id": "4218c83c09f4",
+      "task": {
+        "instruction": "Find yellow pipe and hold 1 m from its surface.",
+        "category": "pipe",
+        "color": "yellow",
+        "depth_m": 1.0,
+        "surface_standoff_m": 1.0,
+        "arrival_tolerance_m": 0.18,
+        "hold_seconds": 2.0,
+        "max_speed_at_completion": 0.045,
+        "max_observation_age_s": 2.0,
+        "detector_confidence": 0.45,
+        "confirmation_frames": 3,
+        "grid_resolution_m": 0.05,
+        "clearance_m": 0.4,
+        "timeout_sim_s": 420,
+        "action_timeout_sim_s": 75
+      },
+      "llm_calls": 7,
+      "frames": 466
+    },
+    {
+      "index": 2,
+      "step_id": "step_02",
+      "target": {
+        "id": "step_02",
+        "instruction": "Find yellow box and hold 1 m from its surface.",
+        "category": "box",
+        "color": "yellow",
+        "surface_standoff_m": 1.0,
+        "timeout_sim_s": 420,
+        "search_region": null
+      },
+      "status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "started_s": 94.600004933,
+      "ended_s": 132.933340266,
+      "duration_s": 38.333335332999994,
+      "evidence": {
+        "object_id": "obj_001",
+        "verified": true,
+        "category": "box",
+        "color": "yellow",
+        "surface_world": [
+          0.308419406839795,
+          -0.6437655690767456,
+          1.0535848320651373
+        ],
+        "position": [
+          -0.7831405401229858,
+          -0.13541647791862488,
+          0.9993165731430054
+        ],
+        "distance_m": 1.2041270349488364,
+        "speed_m_s": 0.0005921381414058517,
+        "heading_error_deg": 3.598247981085428,
+        "observation_time_s": 132.833340261,
+        "verified_at_s": 132.933340266,
+        "hold_elapsed_s": 2.0333334399999785
+      },
+      "task_id": "944d825d85d7",
+      "task": {
+        "instruction": "Find yellow box and hold 1 m from its surface.",
+        "category": "box",
+        "color": "yellow",
+        "depth_m": 1.0,
+        "surface_standoff_m": 1.0,
+        "arrival_tolerance_m": 0.18,
+        "hold_seconds": 2.0,
+        "max_speed_at_completion": 0.045,
+        "max_observation_age_s": 2.0,
+        "detector_confidence": 0.45,
+        "confirmation_frames": 3,
+        "grid_resolution_m": 0.05,
+        "clearance_m": 0.4,
+        "timeout_sim_s": 420,
+        "action_timeout_sim_s": 75
+      },
+      "llm_calls": 2,
+      "frames": 189
+    },
+    {
+      "index": 3,
+      "step_id": "step_03",
+      "target": {
+        "id": "step_03",
+        "instruction": "Find yellow pipe and hold 1 m from its surface.",
+        "category": "pipe",
+        "color": "yellow",
+        "surface_standoff_m": 1.0,
+        "timeout_sim_s": 420,
+        "search_region": null
+      },
+      "status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "started_s": 134.033340323,
+      "ended_s": 157.033341523,
+      "duration_s": 23.000001199999986,
+      "evidence": {
+        "object_id": "obj_003",
+        "verified": true,
+        "category": "pipe",
+        "color": "yellow",
+        "surface_world": [
+          -1.7900407152394684,
+          -1.2774780961238348,
+          1.1069424392081149
+        ],
+        "position": [
+          -0.9358883500099182,
+          -0.2841634750366211,
+          0.9996891021728516
+        ],
+        "distance_m": 1.310057326796377,
+        "speed_m_s": 0.00603025166734623,
+        "heading_error_deg": 0.9089897670598601,
+        "observation_time_s": 157.033341523,
+        "verified_at_s": 157.033341523,
+        "hold_elapsed_s": 2.133333444999977
+      },
+      "task_id": "fa5079f178be",
+      "task": {
+        "instruction": "Find yellow pipe and hold 1 m from its surface.",
+        "category": "pipe",
+        "color": "yellow",
+        "depth_m": 1.0,
+        "surface_standoff_m": 1.0,
+        "arrival_tolerance_m": 0.18,
+        "hold_seconds": 2.0,
+        "max_speed_at_completion": 0.045,
+        "max_observation_age_s": 2.0,
+        "detector_confidence": 0.45,
+        "confirmation_frames": 3,
+        "grid_resolution_m": 0.05,
+        "clearance_m": 0.4,
+        "timeout_sim_s": 420,
+        "action_timeout_sim_s": 75
+      },
+      "llm_calls": 2,
+      "frames": 110
+    }
+  ]
+}

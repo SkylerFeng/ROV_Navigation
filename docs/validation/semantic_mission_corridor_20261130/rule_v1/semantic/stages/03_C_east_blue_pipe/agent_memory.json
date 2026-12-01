@@ -1,0 +1,81 @@
+{
+  "phase": "VERIFY",
+  "coarse_region_xyxy": [
+    2.7,
+    -1.9,
+    5.0,
+    2.0
+  ],
+  "region_name": "东侧巡检区",
+  "effective_region_xyxy": [
+    2.7,
+    -1.9,
+    5.0,
+    2.0
+  ],
+  "alternative_region_index": -1,
+  "search_elapsed_s": 0.0,
+  "search_expansion": 0,
+  "search_events": [],
+  "visited_viewpoints": [],
+  "viewpoint_attempts": {},
+  "region_evidence": {
+    "coverage": 0.023255813953488372,
+    "local_scans": 0,
+    "region": "东侧巡检区",
+    "uninspected_cells": 3402,
+    "productive_viewpoints": 6
+  },
+  "recent_results": [
+    {
+      "tool_id": 1,
+      "action": "scan",
+      "candidate_id": null,
+      "object_id": null,
+      "started_s": 87.966671254,
+      "observation_id": 5,
+      "status": "SUCCEEDED",
+      "reason": "target_observed",
+      "ended_s": 104.733338795,
+      "duration_s": 16.76666754099999
+    },
+    {
+      "tool_id": 2,
+      "action": "approach",
+      "candidate_id": "approach_obj_005",
+      "object_id": "obj_005",
+      "started_s": 104.8333388,
+      "observation_id": 6,
+      "status": "ABORTED",
+      "reason": "target_position_updated",
+      "ended_s": 130.300006795,
+      "duration_s": 25.466667994999995
+    },
+    {
+      "tool_id": 3,
+      "action": "approach",
+      "candidate_id": "approach_obj_005",
+      "object_id": "obj_005",
+      "started_s": 130.433340135,
+      "observation_id": 7,
+      "status": "FAILED",
+      "reason": "no_progress_choose_another_viewpoint",
+      "ended_s": 179.366676021,
+      "duration_s": 48.93333588599998
+    },
+    {
+      "tool_id": 4,
+      "action": "approach",
+      "candidate_id": "approach_obj_005",
+      "object_id": "obj_005",
+      "started_s": 179.400009356,
+      "observation_id": 8,
+      "status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "ended_s": 233.366678837,
+      "duration_s": 53.966669481
+    }
+  ],
+  "consecutive_holds": 0,
+  "max_consecutive_holds": 3
+}

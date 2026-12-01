@@ -1,0 +1,57 @@
+#usda 1.0
+(
+ defaultPrim = "World"
+ subLayers = [@pool_platform_semantic.usda@]
+ customLayerData = {
+  double2 demoOverviewCenter = (-0.6, -0.4)
+  double demoOverviewWidth = 12.2
+ }
+)
+over "World" {
+ over "SemanticObjects" {
+  over "YellowPipe" {
+   double3 xformOp:translate = (-3.4, -1.1, 1.12)
+   float xformOp:rotateZ = 20.0
+  }
+  over "YellowBox" {
+   double3 xformOp:translate = (0.3, 0.9, 1.05)
+   float xformOp:rotateZ = 0.0
+  }
+  over "BluePipe" {
+   double3 xformOp:translate = (4.1, -0.3, 1.12)
+   float xformOp:rotateZ = 65.0
+  }
+  over "RedBox" {
+   double3 xformOp:translate = (-2.7, 1.4, 1.05)
+   float xformOp:rotateZ = 15.0
+  }
+  def Cube "WestLowerBaffle" (prepend apiSchemas = ["PhysicsCollisionAPI"]) {
+   double size = 1
+   color3f[] primvars:displayColor = [(0.25, 0.28, 0.3)]
+   double3 xformOp:translate = (-1.5, -0.8, 1.16)
+   float3 xformOp:scale = (0.24, 2.15, 1.04)
+   uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+  }
+  def Cube "EastUpperBaffle" (prepend apiSchemas = ["PhysicsCollisionAPI"]) {
+   double size = 1
+   color3f[] primvars:displayColor = [(0.25, 0.28, 0.3)]
+   double3 xformOp:translate = (1.8, 1.0, 1.16)
+   float3 xformOp:scale = (0.24, 2.1, 1.04)
+   uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+  }
+  def Cube "CentralServiceRack" (prepend apiSchemas = ["PhysicsCollisionAPI"]) {
+   double size = 1
+   color3f[] primvars:displayColor = [(0.25, 0.28, 0.3)]
+   double3 xformOp:translate = (-0.1, -1.8, 1.16)
+   float3 xformOp:scale = (0.55, 0.45, 1.04)
+   uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+  }
+  def Cube "EastEquipmentIsland" (prepend apiSchemas = ["PhysicsCollisionAPI"]) {
+   double size = 1
+   color3f[] primvars:displayColor = [(0.25, 0.28, 0.3)]
+   double3 xformOp:translate = (3.25, 1.45, 1.16)
+   float3 xformOp:scale = (0.6, 0.5, 1.04)
+   uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+  }
+ }
+}

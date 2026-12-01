@@ -1,0 +1,141 @@
+{
+  "scene": "pool_platform_semantic_complex_mission_cross_pool",
+  "policy": "rule",
+  "runtime_status": "SUCCEEDED",
+  "reason": "all_mission_stages_verified",
+  "planned_steps": 3,
+  "completed_steps": 3,
+  "ordered_sequence_completed": true,
+  "recorded_clock_valid": true,
+  "simulation_seconds": 233.066678822,
+  "path_length_m": 10.272156358029584,
+  "llm_calls": 0,
+  "contact_pairs": 0,
+  "contact_evidence": "no_reports",
+  "max_contact_impulse_norm": 0.0,
+  "offline_verified": true,
+  "stages": [
+    {
+      "index": 1,
+      "step_id": "A_west_yellow_pipe",
+      "target": {
+        "id": "YellowPipe",
+        "category": "pipe",
+        "color": "yellow",
+        "position": [
+          -3.4,
+          -1.1,
+          1.12
+        ],
+        "yaw": 20
+      },
+      "requested_target": {
+        "category": "pipe",
+        "color": "yellow"
+      },
+      "target_present_in_offline_truth": true,
+      "runtime_status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "started_s": 0.300000015,
+      "ended_s": 29.433334868,
+      "duration_s": 29.133334853,
+      "ordered": true,
+      "fresh_stage_completion_evidence": true,
+      "recorded_runtime_contract_verified": true,
+      "path_length_m": 1.1671039096936549,
+      "final_target_surface_distance_xy_m": 1.0855990353826885,
+      "target_surface_error_median_m": 0.015026419306400515,
+      "independent_sim_sample_time_error_s": 4.01289668161553e-10,
+      "independent_sim_position_error_m": 0.00021572914741904313,
+      "first_matching_detection_s": 10.233333867,
+      "contact_pairs_conservative_overlap": 0,
+      "contact_evidence": "no_reports",
+      "offline_verified": true,
+      "llm_calls": 0
+    },
+    {
+      "index": 2,
+      "step_id": "B_central_yellow_box",
+      "target": {
+        "id": "YellowBox",
+        "category": "box",
+        "color": "yellow",
+        "position": [
+          0.3,
+          0.9,
+          1.05
+        ],
+        "yaw": 0
+      },
+      "requested_target": {
+        "category": "box",
+        "color": "yellow"
+      },
+      "target_present_in_offline_truth": true,
+      "runtime_status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "started_s": 30.466668255,
+      "ended_s": 86.800004526,
+      "duration_s": 56.33333627099999,
+      "ordered": true,
+      "fresh_stage_completion_evidence": true,
+      "recorded_runtime_contract_verified": true,
+      "path_length_m": 3.439559445635715,
+      "final_target_surface_distance_xy_m": 1.2626235342025758,
+      "target_surface_error_median_m": 0.006341783642865306,
+      "independent_sim_sample_time_error_s": 0.03333333604457778,
+      "independent_sim_position_error_m": 0.002352106227391342,
+      "first_matching_detection_s": 34.300001788,
+      "contact_pairs_conservative_overlap": 0,
+      "contact_evidence": "no_reports",
+      "offline_verified": true,
+      "llm_calls": 0
+    },
+    {
+      "index": 3,
+      "step_id": "C_east_blue_pipe",
+      "target": {
+        "id": "BluePipe",
+        "category": "pipe",
+        "color": "blue",
+        "position": [
+          4.1,
+          -0.3,
+          1.12
+        ],
+        "yaw": 65
+      },
+      "requested_target": {
+        "category": "pipe",
+        "color": "blue"
+      },
+      "target_present_in_offline_truth": true,
+      "runtime_status": "SUCCEEDED",
+      "reason": "visual_identity_range_heading_and_hold_verified",
+      "started_s": 87.833337914,
+      "ended_s": 233.366678837,
+      "duration_s": 145.533340923,
+      "ordered": true,
+      "fresh_stage_completion_evidence": true,
+      "recorded_runtime_contract_verified": true,
+      "path_length_m": 5.631644972969233,
+      "final_target_surface_distance_xy_m": 1.1223956308324046,
+      "target_surface_error_median_m": 0.015015030871915427,
+      "independent_sim_sample_time_error_s": 0.06666667083038647,
+      "independent_sim_position_error_m": 0.0009208711685305497,
+      "first_matching_detection_s": 104.433338779,
+      "contact_pairs_conservative_overlap": 0,
+      "contact_evidence": "no_reports",
+      "offline_verified": true,
+      "llm_calls": 0
+    }
+  ],
+  "truth_used_offline_only": true,
+  "limitations": [
+    "Single run per configuration; no success-rate estimate.",
+    "Ideal range and true robot/camera pose; fixed world Z=1 m.",
+    "Same projected-footprint distance and 3-D surface-error criteria as single-target audit.",
+    "Per-stage contacts use conservative overlap of aggregated pair lifetimes, not exact contact intervals.",
+    "Objects with the same category/color are not disambiguated; no arbitrary instance relations."
+  ]
+}

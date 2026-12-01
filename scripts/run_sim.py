@@ -12,6 +12,7 @@ parser.add_argument("--scene-file", type=Path)
 parser.add_argument("--output-dir")
 parser.add_argument("--cloud-stride", type=int, choices=(1, 2, 4, 8), default=1)
 parser.add_argument("--capture", action="store_true", help="Save overview viewport snapshots")
+parser.add_argument("--record-demo", action="store_true", help="Record 5 Hz overview/RGB and read-only semantic telemetry")
 parser.add_argument("--top-view", action="store_true")
 parser.add_argument("--view", choices=("top", "perspective"), default="top")
 parser.add_argument("--wall-time-limit", type=float, default=0)
@@ -236,6 +237,11 @@ try:
             pass
     if C["scenario"] == "platform_semantic":
         node.create_subscription(String, "/rov/semantic/status", receive_semantic_status, 10)
+    demo_recorder = None
+    if args.record_demo:
+        from semantic_demo_capture import DemoCapture
+        demo_recorder = DemoCapture(OUTPUT / 'demo', world, C)
+        node.create_subscription(String, '/rov/semantic/debug', demo_recorder.receive_debug, 1)
     arrival_since = None
     blocked_since = None
     arrival_tolerance = args.arrival_tolerance if args.arrival_tolerance is not None else C.get("goal_tolerance", .3)
@@ -380,10 +386,14 @@ try:
             history.append(tuple(map(float, pos)))
             history = history[-2000:]
             visualization.update(history, pos)
+            if demo_recorder is not None:
+                demo_recorder.capture(float(t), camera._uw_frame, pos, quat)
             # Debug overlays are viewport-only, not part of the sensor scene.
             if args.capture and step in (120, 600, 1800, 3600):
                 from omni.kit.viewport.utility import capture_viewport_to_file, get_active_viewport
                 capture_viewport_to_file(get_active_viewport(), str(OUTPUT / f"viewport_{step}.png"))
+    if demo_recorder is not None:
+        demo_recorder.close()
     if not samples:
         samples.append([float(world.current_time), *map(float, pos)])
     result = {

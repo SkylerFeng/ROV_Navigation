@@ -1,0 +1,31 @@
+{
+  "source_run": "/home/ache/Coding/rov_navigation/logs/semantic_mission_corridor_20261130/qwen_v1",
+  "audit": "/home/ache/Coding/rov_navigation/logs/semantic_mission_corridor_20261130/qwen_v1_audit/audit.json",
+  "output_resolution": [
+    1920,
+    1080
+  ],
+  "encoded_fps": 15,
+  "nominal_capture_hz": 5,
+  "frame_interpolation": false,
+  "source_sim_time_range_s": [
+    0.23333334550261497,
+    169.03334214910865
+  ],
+  "source_recorded_frames": 845,
+  "missing_source_frames": [],
+  "overview_timestamps": "Asynchronous viewport capture request times; sensor timestamps separately displayed.",
+  "presentation_changes": "Overview gamma 0.62 and offline target labels/obstacle outlines only; detector images unmodified apart from box/text overlay.",
+  "videos": [
+    {
+      "file": "mission_demo_1x_1080p.mp4",
+      "speed_relative_to_sim_time": 1,
+      "bytes": 7631795
+    },
+    {
+      "file": "mission_demo_2x_1080p.mp4",
+      "speed_relative_to_sim_time": 2,
+      "bytes": 4968202
+    }
+  ]
+}

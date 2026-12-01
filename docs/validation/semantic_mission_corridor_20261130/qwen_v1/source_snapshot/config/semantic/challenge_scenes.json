@@ -1,0 +1,78 @@
+[
+  {
+    "name": "sluice_slalom",
+    "description": "Staggered vertical screens across the pool force a change of side before reaching an occluded blue pipe.",
+    "target_id": "BluePipe",
+    "objects": [
+      ["YellowPipe", "pipe", "yellow", [-3.18, 1.24, 1.12], 25],
+      ["BluePipe", "pipe", "blue", [3.6, -0.25, 1.12], 65],
+      ["YellowBox", "box", "yellow", [2.0, 1.35, 1.05], 10],
+      ["RedBox", "box", "red", [-2.8, -1.0, 1.05], 15]
+    ],
+    "obstacles": [
+      {"name": "InletLowerScreen", "position": [-0.75, -0.85, 1.16], "size": [0.24, 2.7, 1.04]},
+      {"name": "OutletUpperScreen", "position": [1.2, 1.1, 1.16], "size": [0.26, 2.65, 1.04]},
+      {"name": "PipeScreen", "position": [2.7, 0.47, 1.16], "size": [0.25, 1.12, 1.04]},
+      {"name": "RackNorth", "position": [3.7, 1.35, 1.16], "size": [0.65, 0.44, 1.04]},
+      {"name": "RackSouth", "position": [2.0, -2.55, 1.16], "size": [0.64, 0.46, 1.04]}
+    ],
+    "instruction": "找到蓝色管子，不要黄色管子，停在距离蓝色管子表面一米的位置。",
+    "search_region": "东侧设备区",
+    "trial": {
+      "task_config": "config/semantic/stability_task.json",
+      "overrides": "config/experiments/hydro_components_fine_pool.json",
+      "model": "artifacts/detectors/hardening_20261116/best.onnx",
+      "navigation_config": "config/navigation/profiles/stability_circular.json"
+    }
+  },
+  {
+    "name": "occluded_service_bay",
+    "description": "A red box is hidden inside a service bay with a staggered entry, a nearby pipe and a second equipment island.",
+    "target_id": "RedBox",
+    "objects": [
+      ["YellowPipe", "pipe", "yellow", [-4.75, 1.35, 1.12], 0],
+      ["BluePipe", "pipe", "blue", [-0.8, 1.25, 1.12], 20],
+      ["YellowBox", "box", "yellow", [-3.1, -1.22, 1.05], 0],
+      ["RedBox", "box", "red", [-4.65, 0.25, 1.05], 10]
+    ],
+    "obstacles": [
+      {"name": "BayFront", "position": [-3.65, 0.4, 1.16], "size": [0.25, 1.65, 1.04]},
+      {"name": "BayWing", "position": [-3.98, -0.46, 1.16], "size": [0.88, 0.24, 1.04]},
+      {"name": "OffsetScreen", "position": [-2.75, 0.83, 1.16], "size": [0.24, 0.7, 1.04]},
+      {"name": "CounterRack", "position": [-0.4, -0.65, 1.16], "size": [0.65, 0.4, 1.04]}
+    ],
+    "instruction": "找到红色方块，在距离它表面一米的位置停住。",
+    "search_region": "西侧设备区",
+    "trial": {
+      "task_config": "config/semantic/stability_task.json",
+      "overrides": "config/experiments/hydro_components_fine_pool.json",
+      "model": "artifacts/detectors/hardening_20261116/best.onnx",
+      "navigation_config": "config/navigation/profiles/stability_circular.json"
+    }
+  },
+  {
+    "name": "wrong_hint_split_rack",
+    "description": "The west-side yellow box is behind split racks. An incorrect east-side hint leads past a yellow pipe and two equipment islands.",
+    "target_id": "YellowBox",
+    "objects": [
+      ["YellowPipe", "pipe", "yellow", [1.03, 0.82, 1.12], 25],
+      ["BluePipe", "pipe", "blue", [-2.22, -1.7, 1.12], 0],
+      ["YellowBox", "box", "yellow", [-4.68, 0.5, 1.05], 0],
+      ["RedBox", "box", "red", [0.18, 1.4, 1.05], 20]
+    ],
+    "obstacles": [
+      {"name": "WestSplitRack", "position": [-3.59, 0.67, 1.16], "size": [0.25, 1.36, 1.04]},
+      {"name": "WestRackFoot", "position": [-4.17, -0.60, 1.16], "size": [0.74, 0.32, 1.04]},
+      {"name": "EastIslandA", "position": [2.0, 0.95, 1.16], "size": [0.34, 1.24, 1.04]},
+      {"name": "EastIslandB", "position": [2.75, -1.1, 1.16], "size": [0.66, 0.48, 1.04]}
+    ],
+    "instruction": "请寻找黄色方块，不要黄色管子，停在离它表面一米的位置。",
+    "search_region": "东侧设备区",
+    "trial": {
+      "task_config": "config/semantic/stability_task.json",
+      "overrides": "config/experiments/hydro_components_fine_pool.json",
+      "model": "artifacts/detectors/hardening_20261116/best.onnx",
+      "navigation_config": "config/navigation/profiles/stability_circular.json"
+    }
+  }
+]

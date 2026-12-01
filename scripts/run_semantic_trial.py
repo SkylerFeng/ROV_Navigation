@@ -23,6 +23,7 @@ def main():
     p.add_argument('--model',type=Path,default=ROOT/'logs/semantic_detector_lit/train/weights/best.onnx')
     p.add_argument('--env-file',type=Path,help='Local credentials; never copied into results')
     p.add_argument('--view',choices=['top','perspective'],default='perspective')
+    p.add_argument('--record-demo',action='store_true',help='Record overview frames, sensor RGB and read-only debug telemetry')
     p.add_argument('--check-config',action='store_true',help='Validate and print effective config without starting Isaac or calling API')
     a=p.parse_args()
     if not a.check_config and a.output is None:p.error('--output is required unless --check-config is used')
@@ -76,7 +77,8 @@ def main():
     effective={'policy':a.policy,'scene':str(a.scene_file),'model':str(a.model),'task':task,'runtime':runtime,
                'vision':vision,'lighting':lighting,'agent':agent,'providers':providers,'experiment':experiment,'domain':a.domain,'view':a.view,
                'wall_limit_s':a.wall_limit,'sim_limit_s':task['timeout_sim_s']+10,
-               'credential_present':bool(os.getenv(providers[a.policy]['key_env'])) if a.policy!='rule' else None}
+               'credential_present':bool(os.getenv(providers[a.policy]['key_env'])) if a.policy!='rule' else None,
+               'record_demo':a.record_demo}
     if mission:
         effective['mission']=mission;effective['sim_limit_s']=mission['timeout_sim_s']+10
         effective['first_stage_task']=stage_task(task,mission['steps'][0])
@@ -142,6 +144,7 @@ def main():
     sources += [a.model,a.overrides,*snapshots.glob('*.json'),ROOT/'scripts/static_collision_prior.py']
     sources += [ROOT/'scripts/underwater_optics.py',ROOT/'scripts/semantic_vision.py']
     sources += [ROOT/'scripts/rov_lighting.py',ROOT/'config/lighting.json']
+    if a.record_demo:sources.append(ROOT/'scripts/semantic_demo_capture.py')
     if a.mission_config:sources.append(a.mission_config)
     if experiment.get('static_collision_prior'):
         sources += [ROOT/experiment['static_collision_prior'],(ROOT/experiment['static_collision_prior']).with_suffix('.json')]
@@ -157,7 +160,7 @@ def main():
                                    '--model',str(a.model),'--task-config',str(snapshots/'task.json'),
                                    '--runtime-config',str(snapshots/'runtime.json'),'--providers-config',str(snapshots/'providers.json'),
                                    *(['--mission-config',str(snapshots/'mission.json'),'--regions-config',str(snapshots/'regions.json')] if mission else [])])
-        sim=launch('simulation',['bash','scripts/start_sim.sh',* ([] if a.gui else ['--headless']),'--scenario','platform_semantic','--scene-file',str(a.scene_file),'--output-dir',str(a.output/'sim'),'--sim-time-limit',str(effective['sim_limit_s']),'--wall-time-limit',str(a.wall_limit),'--view',a.view])
+        sim=launch('simulation',['bash','scripts/start_sim.sh',* ([] if a.gui else ['--headless']),'--scenario','platform_semantic','--scene-file',str(a.scene_file),'--output-dir',str(a.output/'sim'),'--sim-time-limit',str(effective['sim_limit_s']),'--wall-time-limit',str(a.wall_limit),'--view',a.view,*(['--record-demo'] if a.record_demo else [])])
         while time.monotonic()-start<a.wall_limit+100:
             result=a.output/'semantic/result.json'
             if result.exists():

@@ -1,0 +1,28 @@
+{
+  "regression_tests_passed": 153,
+  "usd_checks_passed": true,
+  "layout_geometry_passed": true,
+  "archive_reaudit_identical": {
+    "rule_v1": true,
+    "qwen_v1": true
+  },
+  "videos_fully_decoded": [
+    {
+      "file": "mission_demo_1x_1080p.mp4",
+      "decoded_frames": 2685,
+      "fps": 15.0,
+      "duration_s": 179.0,
+      "bytes": 7631795,
+      "sha256": "4ecd58bab7059c2a4a7f5f04f5c98212e3adc66fb811f7379d4d2c98975dc767"
+    },
+    {
+      "file": "mission_demo_2x_1080p.mp4",
+      "decoded_frames": 1418,
+      "fps": 15.0,
+      "duration_s": 94.53333333333333,
+      "bytes": 4968202,
+      "sha256": "82707cdfd3fe6d822b015a72789ee709cf49c7dfcead9d13e5e78eba446b8c22"
+    }
+  ],
+  "git_commit_or_push_performed": false
+}

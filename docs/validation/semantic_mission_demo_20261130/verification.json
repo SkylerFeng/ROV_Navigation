@@ -1,0 +1,37 @@
+{
+  "regression_tests_passed": 153,
+  "recording_smoke_check": "Real Isaac run, all recorded overview/RGB frames saved",
+  "real_qwen_mission_completed": true,
+  "per_stage_offline_verified": [
+    true,
+    true,
+    true
+  ],
+  "contact_reports": 0,
+  "archived_evidence_reaudit_identical": true,
+  "recorded_frames": 786,
+  "debug_snapshots": 311,
+  "git_commit_or_push_performed_this_turn": false,
+  "videos_fully_decoded": [
+    {
+      "file": "mission_demo_1x_1080p.mp4",
+      "decoded_frames": 2508,
+      "fps": 15.0,
+      "duration_s": 167.2,
+      "width": 1920,
+      "height": 1080,
+      "bytes": 8776165,
+      "sha256": "c6eb89365cb4b0cc23184eee0ee73da2e02c585e742e02af649e11c9416ac541"
+    },
+    {
+      "file": "mission_demo_2x_1080p.mp4",
+      "decoded_frames": 1329,
+      "fps": 15.0,
+      "duration_s": 88.6,
+      "width": 1920,
+      "height": 1080,
+      "bytes": 5524173,
+      "sha256": "3e93aa843a08067f7d6487a87a0674c7cde48c3f2f75f5735e3787165407b7c3"
+    }
+  ]
+}

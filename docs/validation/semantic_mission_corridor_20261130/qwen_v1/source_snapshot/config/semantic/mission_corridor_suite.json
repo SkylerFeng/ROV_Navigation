@@ -1,0 +1,10 @@
+[
+  {
+    "name": "mission_cross_pool",
+    "scene": "scenes/pool_platform_semantic_complex_mission_cross_pool.usda",
+    "instruction": "先在西侧找到黄色管子并停靠，再在中央找到黄色方块并停靠，最后在东侧找到蓝色管子并停靠。各保持距目标表面一米。",
+    "search_region": "西侧巡检区",
+    "task_config": "config/semantic/complex_task.json",
+    "wall_limit": 850
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "name": "mission_cross_pool",
+    "description": "West-to-east three-object inspection; alternating screens require a northern then southern passage. No target is revisited.",
+    "objects": [
+      ["YellowPipe", "pipe", "yellow", [-3.4, -1.1, 1.12], 20],
+      ["YellowBox", "box", "yellow", [0.3, 0.9, 1.05], 0],
+      ["BluePipe", "pipe", "blue", [4.1, -0.3, 1.12], 65],
+      ["RedBox", "box", "red", [-2.7, 1.4, 1.05], 15]
+    ],
+    "obstacles": [
+      {"name": "WestLowerBaffle", "position": [-1.5, -0.8, 1.16], "size": [0.24, 2.15, 1.04]},
+      {"name": "EastUpperBaffle", "position": [1.8, 1.0, 1.16], "size": [0.24, 2.1, 1.04]},
+      {"name": "CentralServiceRack", "position": [-0.1, -1.8, 1.16], "size": [0.55, 0.45, 1.04]},
+      {"name": "EastEquipmentIsland", "position": [3.25, 1.45, 1.16], "size": [0.6, 0.5, 1.04]}
+    ],
+    "instruction": "先在西侧找到黄色管子并停靠，再在中央找到黄色方块并停靠，最后在东侧找到蓝色管子并停靠。各保持距目标表面一米。",
+    "search_region": "西侧巡检区",
+    "demo_overview": {"center_xy_m": [-0.6, -0.4], "width_m": 12.2}
+  }
+]
